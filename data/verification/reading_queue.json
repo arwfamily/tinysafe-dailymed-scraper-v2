@@ -1,9 +1,9 @@
 {
-"generated": "2026-11-23",
-"count": 293,
+"generated": "2026-11-30",
+"count": 359,
 "by_reason": {
-"label_changed": 232,
-"never_checked": 61
+"label_changed": 261,
+"never_checked": 98
 },
 "labels": [
 {
@@ -329,6 +329,13 @@
 "had_older_check": true
 },
 {
+"setid": "1379276d-4bdc-49d9-aeaa-5b109b00a1f3",
+"spl_version": "1",
+"name": "Cerave Developed With Dermatologists Ultra-light Hydrating Sunscreen Broad Spectrum SPF 50 Body And Face Water Resistant Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
 "setid": "13badac4-e310-9589-e063-6394a90ab06b",
 "spl_version": "4",
 "name": "Itp Daily Bawse Clean, Tinted Sunscreen Serum SPF 28 On The Glow Lotion",
@@ -346,6 +353,27 @@
 "setid": "13f40485-b98e-e804-e063-6394a90af2af",
 "spl_version": "3",
 "name": "Illuminating SPF 50 Plus Drops Broad Spectrum Sunscreen Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "14bfdad1-a7c6-4655-9e3b-dc3473fe1fd5",
+"spl_version": "1",
+"name": "Seaweed Bath Co Active Sport Defense SPF 50 Tropical Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "1590f239-af56-a09e-e063-6294a90a3810",
+"spl_version": "4",
+"name": "Etude Sun-prise Mild Airy Finish Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "16ca3790-9973-4a04-a43c-e0f7b384f147",
+"spl_version": "7",
+"name": "Perfecting Bb Beauty Balm Natural Tint SPF 30 Lotion",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -406,6 +434,13 @@
 "had_older_check": true
 },
 {
+"setid": "1f4ea14a-0253-4743-bf57-1f3d777488e0",
+"spl_version": "1",
+"name": "Eltamd Uv Mineral Invisible Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
 "setid": "1f91ba30-87b2-4bc9-bf1f-ca61ec355eb0",
 "spl_version": "3",
 "name": "Smart Care Sport Sunscreen SPF 50 Aerosol, Spray",
@@ -448,6 +483,13 @@
 "had_older_check": true
 },
 {
+"setid": "22f9044a-f54c-b34b-e063-6394a90a88ee",
+"spl_version": "2",
+"name": "Target Up And Up SPF 50 Mineral Zinc Oxide Sunscreen Spray",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "235a9430-b445-8d5c-e063-6394a90a9354",
 "spl_version": "4",
 "name": "Banana Boat Lotion",
@@ -472,6 +514,13 @@
 "setid": "247a323f-9a08-4717-8553-ebc9c519817b",
 "spl_version": "3",
 "name": "Kinesys Pro Sport Clear Mineral Sunscreen Stick Broad Spectrum SPF45 Stick",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "25abc744-5b62-acb4-e063-6394a90af110",
+"spl_version": "5",
+"name": "Etude Sunprise Mild Airy Finish Sunstick Stick",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -581,6 +630,13 @@
 "had_older_check": true
 },
 {
+"setid": "2f07df5b-dbd4-494c-a7cf-55843fb4d7c2",
+"spl_version": "4",
+"name": "Practical Alchemy Hydrating SPF 30 Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "303d5d5a-4c7a-1e23-e063-6294a90a0e58",
 "spl_version": "2",
 "name": "Vertra Ehukai Beige Sunscreen Face Stick Broad Spectrum SPF 38 Stick",
@@ -614,6 +670,13 @@
 "name": "Sun Juice Body Mist Sunscreen SPF30 - Coconut Cream Paradiso Spray",
 "reason": "never_checked",
 "had_older_check": false
+},
+{
+"setid": "32be4eb3-f106-182d-e063-6394a90aa484",
+"spl_version": "5",
+"name": "Lifeguard (Sunscreen) Cream",
+"reason": "label_changed",
+"had_older_check": true
 },
 {
 "setid": "32d78048-d281-1d80-e063-6394a90aec19",
@@ -654,6 +717,13 @@
 "setid": "364e9bac-85c4-afbd-e063-6394a90aba82",
 "spl_version": "6",
 "name": "Skin Medicinals Sm Clear Broad Spectrum SPF 50 Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "3778547e-11a8-3b30-e063-6394a90ab5b1",
+"spl_version": "2",
+"name": "Environ Skin Care Rad Shield Mineral Sunscreen SPF 30 Cream",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -742,6 +812,13 @@
 "had_older_check": true
 },
 {
+"setid": "414d7c6d-76d9-42f6-9644-6f4da3732ae5",
+"spl_version": "3",
+"name": "Next Cell Medical Soothing Complex (Calming Lotion Broad Spectrum SPF 25 Sunscreen) Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "4391728b-dfe7-3ffb-e063-6394a90a240e",
 "spl_version": "2",
 "name": "By The Beach Suncare (SPF 30 Suncare Malon Daze) Cream",
@@ -805,6 +882,13 @@
 "had_older_check": true
 },
 {
+"setid": "45a3ce12-15fe-4040-95da-ac8513a39fb9",
+"spl_version": "2",
+"name": "Face Reality Daily SPF 30 Plus Sunscreen SPF 30 Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "46fa88a3-b187-41da-9373-005182ec1083",
 "spl_version": "14",
 "name": "Daywear Multi-Protection Antii-Oxidant 24H-Moisture Creme Broad Spectrum SPF 15 Normal/Combination Skin Cream",
@@ -824,6 +908,13 @@
 "name": "Zinc Oxide 20% Cream",
 "reason": "never_checked",
 "had_older_check": false
+},
+{
+"setid": "47d1a39e-f645-c33d-e063-6394a90ad1ef",
+"spl_version": "2",
+"name": "Cabanaclear Illuminating SPF 50 Lotion",
+"reason": "label_changed",
+"had_older_check": true
 },
 {
 "setid": "47d6ad8b-1081-ee21-e063-6294a90a0e63",
@@ -876,10 +967,17 @@
 },
 {
 "setid": "4c9d5dfd-d790-fffc-e063-6294a90a4d30",
-"spl_version": "2",
+"spl_version": "4",
 "name": "Hydroscreen Cream",
 "reason": "label_changed",
 "had_older_check": true
+},
+{
+"setid": "4cdf676e-9558-4006-9294-9f13003857d5",
+"spl_version": "2",
+"name": "Natural Mineral Formula Lotion",
+"reason": "never_checked",
+"had_older_check": false
 },
 {
 "setid": "4e0450ca-147a-91d7-e063-6394a90ae73b",
@@ -890,7 +988,7 @@
 },
 {
 "setid": "4edac8d8-523f-8b8b-e063-6294a90a1a25",
-"spl_version": "4",
+"spl_version": "5",
 "name": "Celimax Pore Skin Clarifying Daily Sunscreen Cream",
 "reason": "label_changed",
 "had_older_check": true
@@ -959,9 +1057,23 @@
 "had_older_check": true
 },
 {
+"setid": "5190c6a6-3a7b-4afe-957f-fb664853bd99",
+"spl_version": "2",
+"name": "No7 Protect And Perfect Intense Advanced Day Cream SPF 30 Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "5354c383-08f0-4b89-b36a-96a35f47be3c",
 "spl_version": "4",
 "name": "Zeus Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "5488fd8c-7ef2-22c2-e063-6394a90aff3c",
+"spl_version": "2",
+"name": "Fhf Elevated Shade 100% Mineral Sunscreen (Sunscreen) Lotion",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -1090,6 +1202,13 @@
 "name": "Esfolio Hyaluronic Protection Sunscreen Cream",
 "reason": "label_changed",
 "had_older_check": true
+},
+{
+"setid": "5d21d9a0-ebc3-46be-e063-6394a90ae592",
+"spl_version": "1",
+"name": "Curel Lotion",
+"reason": "never_checked",
+"had_older_check": false
 },
 {
 "setid": "5d3125a2-3577-fd75-e063-6294a90a792d",
@@ -1372,6 +1491,13 @@
 "had_older_check": false
 },
 {
+"setid": "60216547-7b63-dd29-e063-6294a90ad9c1",
+"spl_version": "1",
+"name": "Tiir Solution",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
 "setid": "602af698-329b-7faa-e063-6294a90a8f35",
 "spl_version": "1",
 "name": "Coppertone Daily Protect Sunscreen SPF 50 Lotion",
@@ -1386,9 +1512,107 @@
 "had_older_check": false
 },
 {
-"setid": "6067fd5d-a94b-443f-e063-6294a90a084f",
+"setid": "60618540-5396-0c22-e063-6394a90af7d7",
 "spl_version": "1",
+"name": "Melao Mineral Sunscreen SPF50 Stick",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "6067fd5d-a94b-443f-e063-6294a90a084f",
+"spl_version": "2",
 "name": "Zecu Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "6072ddf4-a5a4-0bf6-e063-6394a90ae320",
+"spl_version": "1",
+"name": "Puralta Daily Defense Sheer Mineral Sunscreen SPF30 Cream",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60805be9-41f4-10ea-e063-6394a90a866e",
+"spl_version": "2",
+"name": "Ilia Super Serum Skin Tint SPF 40 St3 Balos Lotion Ilia Super Serum Skin Tint SPF 40 St13.5 Rialto Lotion Ilia Super Serum Skin Tint SPF 40 St2 Tulum Lotion Ilia Super Serum Skin Tint SPF 40 St1 Rendezvous Lotion Ilia Super Serum Skin Tint SPF 40 St2.5 Sombrio Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "608ff8c8-e468-5b24-e063-6294a90a0f2a",
+"spl_version": "1",
+"name": "Coppertone Complete Sunscreen SPF 50 Spray",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "6091d68f-3fe2-aea1-e063-6394a90ac5fd",
+"spl_version": "1",
+"name": "Coppertone Glow Shimmer Sunscreen SPF 30 Aerosol, Spray",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "6093d28a-44ca-00df-e063-6294a90ad793",
+"spl_version": "1",
+"name": "Coppertone Kids Sport Mineral Pure And Simple Sunscreen SPF 50 Spray",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60ade42c-86c8-966f-e063-6394a90af9db",
+"spl_version": "1",
+"name": "Lakerain Beef Tallow And Zincsun Balm Cream",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60b65942-8596-70e0-e063-6394a90ab20c",
+"spl_version": "1",
+"name": "Coppertone Tanning Shimmer Sunscreen SPF 15 Aerosol",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60b814fc-4e93-abe3-e063-6294a90aeb2a",
+"spl_version": "1",
+"name": "Coppertone Kids Sport Sunscreen SPF 50 Spray",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60c0408d-21dc-2614-e063-6394a90a460c",
+"spl_version": "1",
+"name": "Sarah Creal Brilliant Repair Shield SPF 50 Vacation Lotion Sarah Creal Brilliant Repair Shield SPF 50 Staycation Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60ddc6ec-dd1e-a067-e063-6394a90a8b7a",
+"spl_version": "1",
+"name": "Cabanaglaze Hydrating Face Body Milk SPF 30 Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60e15c78-569b-02d8-e063-6394a90aa8af",
+"spl_version": "2",
+"name": "Ilia Super Serum Skin Tint SPF 40 St6 Ora Lotion Ilia Super Serum Skin Tint SPF 40 St4 Formosa Lotion Ilia Super Serum Skin Tint SPF 40 St6.5 Kai Lotion Ilia Super Serum Skin Tint SPF 40 St5 Bom Bom Lotion Ilia Super Serum Skin Tint SPF 40 St.5 Skye Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60e2a5e4-b0c4-3090-e063-6394a90abed4",
+"spl_version": "1",
+"name": "Ilia Super Serum Skin Tint SPF 40 St8 Shela Lotion Ilia Super Serum Skin Tint SPF 40 St7 Diaz Lotion Ilia Super Serum Skin Tint SPF 40 St9.5 Baikal Lotion Ilia Super Serum Skin Tint SPF 40 St9 Paloma Lotion Ilia Super Serum Skin Tint SPF 40 St10 Porto Ferro Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60e7c8a4-b3fa-c4ec-e063-6294a90af20d",
+"spl_version": "1",
+"name": "Ilia Super Serum Skin Tint SPF 40 St11.5 Morgat Lotion Ilia Super Serum Skin Tint SPF 40 St11 Matira Lotion Ilia Super Serum Skin Tint SPF 40 St14.5 Honopu Lotion Ilia Super Serum Skin Tint SPF 40 St14 Dominica Lotion Ilia Super Serum Skin Tint SPF 40 St15 Porto Covo Lotion",
 "reason": "never_checked",
 "had_older_check": false
 },
@@ -1398,6 +1622,97 @@
 "name": "Kinesys Broad Spectrum SPF 30 Alcohol-Free Sunscreen - Mango Scent Spray",
 "reason": "label_changed",
 "had_older_check": true
+},
+{
+"setid": "60e947ff-1158-6194-e063-6294a90ab576",
+"spl_version": "1",
+"name": "Ilia Super Serum Skin Tint SPF 40 St16.5 Jardin Lotion Ilia Super Serum Skin Tint SPF 40 St13 Kamari Lotion Ilia Super Serum Skin Tint SPF 40 St16 Pavones Lotion Ilia Super Serum Skin Tint SPF 40 St17.5 Perissa Lotion Ilia Super Serum Skin Tint SPF 40 St17 Miho Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60ed32c5-74ce-784c-e063-6294a90a601d",
+"spl_version": "1",
+"name": "Mt Solar Mist Glow Spray",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60f33240-595f-0bf4-e063-6394a90ac139",
+"spl_version": "1",
+"name": "Coppertone Daily Protect SPF 50 Sunscreen SPF 50 Spray",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60f4d525-6061-d1fa-e063-6294a90acd90",
+"spl_version": "1",
+"name": "Coppertone Sport Sunscreen SPF 50 Aerosol, Spray",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60f4eede-8ebf-6aca-e063-6394a90a9063",
+"spl_version": "1",
+"name": "Ilia Super Serum Skin Tint SPF 40 St12.5 Ramla Bay Lotion Ilia Super Serum Skin Tint SPF 40 St12.75 Papakolea Lotion Ilia Super Serum Skin Tint SPF 40 St12 Kokkini Lotion Ilia Super Serum Skin Tint SPF 40 St18 Roque Lotion Ilia Super Serum Skin Tint SPF 40 St19 Lovina Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60f7875f-01ea-d9a1-e063-6394a90a5ef3",
+"spl_version": "1",
+"name": "Cerave Am Facial Moisturizing SPF 50 UVA And UVB Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60f8aa9e-2b43-0386-e063-6294a90a6aea",
+"spl_version": "1",
+"name": "Cerave Developed With Dermatologists Am Facial Moisturizing Broad Spectrum SPF 50 Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60f8bd5a-f45d-0851-e063-6394a90a5edf",
+"spl_version": "1",
+"name": "Olay Super Cream With Sunscreen Broad Spectrum SPF 30 Fragrance Free Cream",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "60fbb04c-5892-6591-e063-6294a90a5f52",
+"spl_version": "1",
+"name": "SPF 30 Sunscreen Multi Shield Serum Cream",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "6107fb8a-6361-e9a7-e063-6294a90a573f",
+"spl_version": "1",
+"name": "Avobenzone, Homosalate, Octisalate Spray",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "610ae21f-d2ff-24fc-e063-6394a90a7b96",
+"spl_version": "1",
+"name": "365 Whole Foods Market Tinted Moisturizing Facial SPF 30 Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "610c1496-6081-08c6-e063-6394a90a4796",
+"spl_version": "1",
+"name": "Daily Prevention Clear Solar Gel Bs SPF 30 Cream",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "610c2c4e-cf80-74e8-e063-6294a90a6fd1",
+"spl_version": "1",
+"name": "365 Whole Foods Market Moisturizing Facial SPF 30 Lotion",
+"reason": "never_checked",
+"had_older_check": false
 },
 {
 "setid": "616d35a1-a139-1974-e053-2a91aa0a20b6",
@@ -1410,6 +1725,13 @@
 "setid": "616d35f6-63d2-3d26-e053-2991aa0a5b44",
 "spl_version": "7",
 "name": "Banana Boat Stick",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "618f58b7-2f29-4dff-8c3a-4fdbe1eb8ce4",
+"spl_version": "2",
+"name": "Face Reality Brilliant Defense Sunscreen SPF 50 Cream",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -1428,9 +1750,23 @@
 "had_older_check": true
 },
 {
+"setid": "6742e089-565a-40bc-8ffa-ec06e7986028",
+"spl_version": "3",
+"name": "Yse Beauty Instant Glow Trio Kit",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "67ba9f32-bbf4-4c14-9e97-08f1cb7d3996",
 "spl_version": "4",
 "name": "Obagi Skintrinsiq Firming Protocol Kit",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "724bbb91-e273-4926-9ad6-a1657ffe4cd8",
+"spl_version": "2",
+"name": "Ahava Brightening Broad Spectrum SPF 20 Cream",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -1456,6 +1792,13 @@
 "had_older_check": true
 },
 {
+"setid": "84f0f1dd-13f2-49f5-89b3-fab175ac2564",
+"spl_version": "6",
+"name": "Obagi 360 Hydrafactor Moisturizing Broad Spectrum SPF 30 Sunscreen Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "87ce977a-0ed2-451e-a0ac-976caf7424cc",
 "spl_version": "3",
 "name": "Brownkind Sheer Facial Sunscreen SPF 40 Cream",
@@ -1468,6 +1811,20 @@
 "name": "Banana Boat Lotion",
 "reason": "label_changed",
 "had_older_check": true
+},
+{
+"setid": "8c502e11-6e97-46d6-8775-1bbafaeb18f8",
+"spl_version": "2",
+"name": "Face Reality Power Mineral Sunscreen SPF 50 Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "8d6d8564-9c76-4f43-8173-de8d9360521d",
+"spl_version": "1",
+"name": "Jordan Harper Barefaced Tinted SPF 50 Lotion",
+"reason": "never_checked",
+"had_older_check": false
 },
 {
 "setid": "8e4953cd-8612-46cc-967b-56d3ac48cfbc",
@@ -1519,6 +1876,13 @@
 "had_older_check": true
 },
 {
+"setid": "98a7896e-4b03-4184-ac2e-6b49e47c0bc4",
+"spl_version": "4",
+"name": "Impeccable Skin - Ivory Cream Impeccable Skin - Buff Cream Impeccable Skin - Sand Cream Impeccable Skin - Tan Cream Impeccable Skin - Bronze Cream Impeccable Skin - Nude Cream Impeccable Skin - Mocha Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "9948f5b8-43bd-1c99-e053-2a95a90a6121",
 "spl_version": "9",
 "name": "Blue Lizard Baby SPF 50 Stick",
@@ -1561,6 +1925,13 @@
 "had_older_check": true
 },
 {
+"setid": "9ded7e68-76a1-4c0b-9fa0-0ce75c6fcf77",
+"spl_version": "2",
+"name": "No7 Restore And Renew Face And Neck Multi Action Day Cream Sunscreen Broad Spectrum SPF 30 Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "a29e5a69-d17e-45ef-8dde-e99c6e4a2b22",
 "spl_version": "9",
 "name": "City Sunscreen Serum Broad Spectrum SPF 30 Supergoop Cream",
@@ -1578,6 +1949,13 @@
 "setid": "a57bcf44-580d-520e-e053-2a95a90a6923",
 "spl_version": "13",
 "name": "Clear Smart Shine Control Sunscreen Broad Spectrum SPF 25 Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "a7d69691-cecc-798e-e053-2a95a90a995f",
+"spl_version": "4",
+"name": "Defense Total High Protection SPF 50 No Color Daily Non-Greasy Face Protection Lotion",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -1620,6 +1998,13 @@
 "setid": "b00148c0-7545-104a-e053-2995a90a0bde",
 "spl_version": "4",
 "name": "Banana Boat Ultra Defense Clear Sunscreen Broad Spectrum SPF 100 Spray",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "b0844331-d277-4cfb-957a-d8f949883684",
+"spl_version": "3",
+"name": "Yse Beauty The Roadies Packable Am Routine Kit",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -1701,9 +2086,44 @@
 "had_older_check": true
 },
 {
+"setid": "b7c5cedd-ff68-74de-e053-2a95a90a3796",
+"spl_version": "8",
+"name": "Sheer Tint SPF 45 (Broad Spectrum) Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "b89d687a-7b36-4643-9817-765d4710ca60",
 "spl_version": "2",
 "name": "I.C. Industrial Sunscreen Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "b942ac60-adf4-4850-a788-24ad7bab058e",
+"spl_version": "1",
+"name": "Seaweed Bath Co Sensitive Quick Dry SPF 50 Fragrance Free Aerosol, Spray",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "bfce2865-8d7c-4586-b8a2-b9ea7c462af4",
+"spl_version": "3",
+"name": "No7 Future Renew Damage Reversal Day Cream Sunscreen Broad Spectrum SPF 25 Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "c0d229c8-ff22-47ca-9aed-8e3bdebc3fb1",
+"spl_version": "4",
+"name": "Sun Shield Mineral Broad Spectrum SPF 50 Sunscreen Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "c0e66377-ac95-4c84-9443-e1c67f3a61f8",
+"spl_version": "2",
+"name": "No7 Future Renew Damage Reversal Day Cream Sunscreen Broad Spectrum SPF 25 Cream",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -1799,6 +2219,13 @@
 "had_older_check": true
 },
 {
+"setid": "d3638e92-3a36-4725-8028-021a55483543",
+"spl_version": "1",
+"name": "Seaweed Bath Co Tropical Face SPF 50 Coconut Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
 "setid": "d4133b2c-54e1-43de-98b4-7908a52f0905",
 "spl_version": "12",
 "name": "Redness Solutions Daily Protective Base Broad Spectrum SPF 15 Cream",
@@ -1851,6 +2278,13 @@
 "setid": "d8c7b82d-6151-2199-e053-2a95a90a6c20",
 "spl_version": "6",
 "name": "Sunscreen Broad Spectrum SPF 30 Light Tropical Scent Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "d915cb28-2813-5a38-e053-2a95a90a45c6",
+"spl_version": "7",
+"name": "Coppertone Waterbabies Sunscreen SPF 50 Lotion",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -2037,6 +2471,20 @@
 "had_older_check": true
 },
 {
+"setid": "f4f96910-595c-4ed6-83a1-0c04a8b6f5e8",
+"spl_version": "1",
+"name": "Daily Mineral Face Sunscreen Cream",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "f5153504-4178-4103-8370-4ebfd438fba6",
+"spl_version": "2",
+"name": "No7 Protect And Perfect Intense Advanced Fragrance Free Day Cream SPF 30 Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "f57bc089-405b-cdcd-e053-2995a90a9d12",
 "spl_version": "4",
 "name": "Coretex Professional Outdoor Skin Protection Wallet Kit",
@@ -2056,6 +2504,20 @@
 "name": "Dmge Extremolyte Daily Face Sunscreen SPF 50 Lotion",
 "reason": "never_checked",
 "had_older_check": false
+},
+{
+"setid": "fd0465aa-df1e-ce1c-e053-6294a90a2302",
+"spl_version": "5",
+"name": "Lbel Defense Total Sunscreen For Face And Body SPF 50 Emulsion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "ff95a7b7-3cb4-41b0-866d-69361354a0bc",
+"spl_version": "4",
+"name": "Obagi Medical Physical Defense Broad Spectrum Mineral Sunscreen SPF 50 By Suzanobagimd Cream",
+"reason": "label_changed",
+"had_older_check": true
 }
 ]
 }

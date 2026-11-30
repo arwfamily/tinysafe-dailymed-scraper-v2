@@ -1,5 +1,5 @@
 {
- "built_on": "2026-11-23",
+ "built_on": "2026-11-30",
  "products_examined": 14131,
  "seeded_uniis": 23,
  "how_to_promote": "add the NAME to UV_FILTERS in scripts/resolve_uniis.py; the next run resolves it from DailyMed. Never paste the UNII by hand — let the resolver confirm it.",
@@ -126,7 +126,7 @@
     "ae76149e-29eb-5ee4-e053-2995a90a7957",
     "ae761576-fa56-2eea-e053-2a95a90a79c4",
     "ab7a0c8d-ab13-5f97-e053-2995a90aac34",
-    "aa878b4e-ec8c-1cf4-e053-2a95a90a86f6"
+    "aa878b4e-ec89-1cf4-e053-2a95a90a86f6"
    ]
   },
   {
@@ -865,8 +865,8 @@
     "TL2TJE8QTX": 2
    },
    "example_setids": [
-    "9619fedb-c1a6-4c4c-8bdb-b971b19f63f6",
-    "a7382d84-1d5f-4d09-962f-b26f265af65e"
+    "a7382d84-1d5f-4d09-962f-b26f265af65e",
+    "9619fedb-c1a6-4c4c-8bdb-b971b19f63f6"
    ]
   },
   {
@@ -2464,62 +2464,6 @@
    ]
   },
   {
-   "unii": "789U1901C5",
-   "name": "COPPER",
-   "name_variants": [
-    "COPPER"
-   ],
-   "product_count": 1,
-   "co_occurs_with_seeds": {
-    "TL2TJE8QTX": 1
-   },
-   "example_setids": [
-    "9619fedb-c1a6-4c4c-8bdb-b971b19f63f6"
-   ]
-  },
-  {
-   "unii": "9DLQ4CIU6V",
-   "name": "PROLINE",
-   "name_variants": [
-    "PROLINE"
-   ],
-   "product_count": 1,
-   "co_occurs_with_seeds": {
-    "TL2TJE8QTX": 1
-   },
-   "example_setids": [
-    "9619fedb-c1a6-4c4c-8bdb-b971b19f63f6"
-   ]
-  },
-  {
-   "unii": "9NEZ333N27",
-   "name": "SODIUM",
-   "name_variants": [
-    "SODIUM"
-   ],
-   "product_count": 1,
-   "co_occurs_with_seeds": {
-    "TL2TJE8QTX": 1
-   },
-   "example_setids": [
-    "9619fedb-c1a6-4c4c-8bdb-b971b19f63f6"
-   ]
-  },
-  {
-   "unii": "FB3DQM32F2",
-   "name": "COLLAGEN ALPHA-1(I) CHAIN BOVINE",
-   "name_variants": [
-    "COLLAGEN ALPHA-1(I) CHAIN BOVINE"
-   ],
-   "product_count": 1,
-   "co_occurs_with_seeds": {
-    "TL2TJE8QTX": 1
-   },
-   "example_setids": [
-    "9619fedb-c1a6-4c4c-8bdb-b971b19f63f6"
-   ]
-  },
-  {
    "unii": "7THJ3EG9SY",
    "name": "CHOLINE HYDROXIDE",
    "name_variants": [
@@ -2671,6 +2615,62 @@
    },
    "example_setids": [
     "a7382d84-1d5f-4d09-962f-b26f265af65e"
+   ]
+  },
+  {
+   "unii": "789U1901C5",
+   "name": "COPPER",
+   "name_variants": [
+    "COPPER"
+   ],
+   "product_count": 1,
+   "co_occurs_with_seeds": {
+    "TL2TJE8QTX": 1
+   },
+   "example_setids": [
+    "9619fedb-c1a6-4c4c-8bdb-b971b19f63f6"
+   ]
+  },
+  {
+   "unii": "9DLQ4CIU6V",
+   "name": "PROLINE",
+   "name_variants": [
+    "PROLINE"
+   ],
+   "product_count": 1,
+   "co_occurs_with_seeds": {
+    "TL2TJE8QTX": 1
+   },
+   "example_setids": [
+    "9619fedb-c1a6-4c4c-8bdb-b971b19f63f6"
+   ]
+  },
+  {
+   "unii": "9NEZ333N27",
+   "name": "SODIUM",
+   "name_variants": [
+    "SODIUM"
+   ],
+   "product_count": 1,
+   "co_occurs_with_seeds": {
+    "TL2TJE8QTX": 1
+   },
+   "example_setids": [
+    "9619fedb-c1a6-4c4c-8bdb-b971b19f63f6"
+   ]
+  },
+  {
+   "unii": "FB3DQM32F2",
+   "name": "COLLAGEN ALPHA-1(I) CHAIN BOVINE",
+   "name_variants": [
+    "COLLAGEN ALPHA-1(I) CHAIN BOVINE"
+   ],
+   "product_count": 1,
+   "co_occurs_with_seeds": {
+    "TL2TJE8QTX": 1
+   },
+   "example_setids": [
+    "9619fedb-c1a6-4c4c-8bdb-b971b19f63f6"
    ]
   },
   {
