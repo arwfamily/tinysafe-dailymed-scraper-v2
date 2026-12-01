@@ -1,0 +1,256 @@
+{
+ "accepted": {
+  "iswododecane": {
+   "name": "iswododecane",
+   "kind": "INCI",
+   "inci": "ISODODECANE",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "typo of isododecane",
+   "read_b": {
+    "name": "iswododecane",
+    "kind": "INCI",
+    "inci": "ISODODECANE",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "typo of isododecane"
+   }
+  },
+  "BENZIMIDAZOLE": {
+   "name": "BENZIMIDAZOLE",
+   "kind": "INCI",
+   "inci": "BENZIMIDAZOLE DIAMOND AMIDOETHYL UREA CARBAMOYL PROPYL POLYMETHYLSILSESQUIOXANE",
+   "plant": null,
+   "category": null,
+   "confidence": "low",
+   "note": "label context: listed right after \"diamond powder\"; truncated FDA substance name of the diamond silsesquioxane particle, not plain benzimidazole (fixed by coordinator)",
+   "read_b": {
+    "name": "BENZIMIDAZOLE",
+    "kind": "INCI",
+    "inci": "BENZIMIDAZOLE",
+    "plant": null,
+    "category": null,
+    "confidence": "low",
+    "note": "exists verbatim, but on a sunscreen label may be a fragment of phenylbenzimidazole sulfonic acid"
+   }
+  },
+  "isodecane": {
+   "name": "isodecane",
+   "kind": "INCI",
+   "inci": "ISODODECANE",
+   "plant": null,
+   "category": null,
+   "confidence": "low",
+   "note": "isodecane not in CosIng; probably typo of isododecane",
+   "read_b": {
+    "name": "isodecane",
+    "kind": "INCI",
+    "inci": "ISODODECANE",
+    "plant": null,
+    "category": null,
+    "confidence": "low",
+    "note": "isodecane not in CosIng; probably typo of isododecane (could also be isohexadecane)"
+   }
+  },
+  "Simmondsia Chinensia (Jojoba) Seed Oil": {
+   "name": "Simmondsia Chinensia (Jojoba) Seed Oil",
+   "kind": "INCI",
+   "inci": "SIMMONDSIA CHINENSIS (JOJOBA) SEED OIL",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "typo chinensia",
+   "read_b": {
+    "name": "Simmondsia Chinensia (Jojoba) Seed Oil",
+    "kind": "INCI",
+    "inci": "SIMMONDSIA CHINENSIS (JOJOBA) SEED OIL",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "typo chinensia"
+   }
+  },
+  "PISUM SATIVUM WHOLE": {
+   "name": "PISUM SATIVUM WHOLE",
+   "kind": "PLANT",
+   "inci": null,
+   "plant": "Pisum sativum",
+   "category": null,
+   "confidence": "high",
+   "note": "whole pea; preparation unspecified",
+   "read_b": {
+    "name": "PISUM SATIVUM WHOLE",
+    "kind": "PLANT",
+    "inci": null,
+    "plant": "Pisum sativum",
+    "category": null,
+    "confidence": "high",
+    "note": "whole pea plant; no matching INCI preparation"
+   }
+  },
+  "Ethylhexyl Methosycrylene": {
+   "name": "Ethylhexyl Methosycrylene",
+   "kind": "INCI",
+   "inci": "ETHYLHEXYL METHOXYCRYLENE",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "typo",
+   "read_b": {
+    "name": "Ethylhexyl Methosycrylene",
+    "kind": "INCI",
+    "inci": "ETHYLHEXYL METHOXYCRYLENE",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "typo"
+   }
+  },
+  "Emblica Officinalis (Amla) Oil": {
+   "name": "Emblica Officinalis (Amla) Oil",
+   "kind": "NO_COSING",
+   "inci": null,
+   "plant": null,
+   "category": "plant-derived",
+   "confidence": "high",
+   "note": "no amla oil INCI in CosIng (Phyllanthus emblica); likely an oil infusion",
+   "read_b": {
+    "name": "Emblica Officinalis (Amla) Oil",
+    "kind": "NO_COSING",
+    "inci": null,
+    "plant": "Phyllanthus emblica",
+    "category": "plant-derived",
+    "confidence": "high",
+    "note": "no CosIng entry for amla/emblica oil (only fruit/seed extracts, powders)"
+   }
+  },
+  "Vacation Water": {
+   "name": "Vacation Water",
+   "kind": "NOT_INGREDIENT",
+   "inci": null,
+   "plant": null,
+   "category": null,
+   "confidence": "low",
+   "note": "brand-styled name (likely just water/fragrance blend); not identifiable",
+   "read_b": {
+    "name": "Vacation Water",
+    "kind": "NOT_INGREDIENT",
+    "inci": null,
+    "plant": null,
+    "category": null,
+    "confidence": "low",
+    "note": "brand/marketing phrase; may simply mean water (AQUA)"
+   }
+  },
+  "tert-butyl alcohol": {
+   "name": "tert-butyl alcohol",
+   "kind": "INCI",
+   "inci": "T-BUTYL ALCOHOL",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "synonym",
+   "read_b": {
+    "name": "tert-butyl alcohol",
+    "kind": "INCI",
+    "inci": "T-BUTYL ALCOHOL",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "same substance"
+   }
+  },
+  "Steareth-62": {
+   "name": "Steareth-62",
+   "kind": "NO_COSING",
+   "inci": null,
+   "plant": null,
+   "category": "emulsifier",
+   "confidence": "low",
+   "note": "Steareth-62 not in CosIng; may be a typo of another steareth",
+   "read_b": {
+    "name": "Steareth-62",
+    "kind": "NO_COSING",
+    "inci": null,
+    "plant": null,
+    "category": "emulsifier",
+    "confidence": "low",
+    "note": "no Steareth-62 in CosIng; likely typo (Steareth-2 or -21?)"
+   }
+  },
+  "Acrylamidodimethyltaurate/VP copolymer": {
+   "name": "Acrylamidodimethyltaurate/VP copolymer",
+   "kind": "INCI",
+   "inci": "AMMONIUM ACRYLOYLDIMETHYLTAURATE/VP COPOLYMER",
+   "plant": null,
+   "category": null,
+   "confidence": "low",
+   "note": "salt not stated; ammonium form is the common copolymer (sodium form is a crosspolymer)",
+   "read_b": {
+    "name": "Acrylamidodimethyltaurate/VP copolymer",
+    "kind": "INCI",
+    "inci": "AMMONIUM ACRYLOYLDIMETHYLTAURATE/VP COPOLYMER",
+    "plant": null,
+    "category": null,
+    "confidence": "low",
+    "note": "misspelled and salt omitted; ammonium form is the only VP copolymer in CosIng"
+   }
+  },
+  "Polydroxystearic acid": {
+   "name": "Polydroxystearic acid",
+   "kind": "INCI",
+   "inci": "POLYHYDROXYSTEARIC ACID",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "typo",
+   "read_b": {
+    "name": "Polydroxystearic acid",
+    "kind": "INCI",
+    "inci": "POLYHYDROXYSTEARIC ACID",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "typo"
+   }
+  },
+  "Behenimonium methosulfate": {
+   "name": "Behenimonium methosulfate",
+   "kind": "INCI",
+   "inci": "BEHENTRIMONIUM METHOSULFATE",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "typo",
+   "read_b": {
+    "name": "Behenimonium methosulfate",
+    "kind": "INCI",
+    "inci": "BEHENTRIMONIUM METHOSULFATE",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "typo"
+   }
+  },
+  "Aloe Barbadenesis Leaf Extract": {
+   "name": "Aloe Barbadenesis Leaf Extract",
+   "kind": "INCI",
+   "inci": "ALOE BARBADENSIS LEAF EXTRACT",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "typo",
+   "read_b": {
+    "name": "Aloe Barbadenesis Leaf Extract",
+    "kind": "INCI",
+    "inci": "ALOE BARBADENSIS LEAF EXTRACT",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "typo"
+   }
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "METHYL ALPHA-IONONE ISOMERS": {
+  "inci": "METHYL ALPHA-IONONE ISOMERS",
+  "job": "fragrance",
+  "secondary": null,
+  "override": false,
+  "reason": "Aroma chemical; EU-listed fragrance allergen",
+  "confidence": "high",
+  "read_b": {
+   "inci": "METHYL ALPHA-IONONE ISOMERS",
+   "job": "fragrance",
+   "secondary": null,
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "CLADONIA RANGIFERINA EXTRACT": {
+  "inci": "CLADONIA RANGIFERINA EXTRACT",
+  "job": "skin_conditioning",
+  "secondary": null,
+  "override": false,
+  "reason": "Lichen extract used as a skin-conditioning additive",
+  "confidence": "high",
+  "read_b": {
+   "inci": "CLADONIA RANGIFERINA EXTRACT",
+   "job": "skin_conditioning",
+   "secondary": null,
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "HYDROGENATED PALM ACID": {
+  "inci": "HYDROGENATED PALM ACID",
+  "job": "opacifier",
+  "secondary": "emulsion_stabiliser",
+  "override": false,
+  "reason": "Stearic/palmitic fatty acid blend; whitens and adds body to the cream (readers split opacifier/emulsion_stabiliser; opacifier matches CosIng OPACIFYING)",
+  "confidence": "low",
+  "read_b": {
+   "inci": "HYDROGENATED PALM ACID",
+   "job": "emulsion_stabiliser",
+   "secondary": "opacifier",
+   "override": true,
+   "reason": "Stearic/palmitic fatty acid blend; in a leave-on emulsion it mainly acts as co-emulsifier/consistency factor, opacity is a side effect",
+   "confidence": "low"
+  }
+ }
+}
