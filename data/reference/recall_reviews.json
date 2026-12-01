@@ -818,6 +818,38 @@
     "why": "LA MER The SPF 18 Fluid Tint, Broad Spectrum SPF 18, 1.7 fl oz/50 ml, Max Huber Research Labs: this label's name, firm, SPF, size and avobenzone 3% (shade Dark 04; subpotent avobenzone, 2013, terminated) - 2026-11-02 audit + blind second read",
     "reviewed": "2026-11-02"
    }
+  },
+  "6093d28a-44ca-00df-e063-6294a90ad793": {
+   "D-0010-2022": {
+    "verdict": "not_this_product",
+    "why": "this label's NDC product code is 66800-0288; the recalled Pure & Simple sprays carry UPC 0 72140 02880/02881/02882 (NDC product codes 2880/2881/2882), which are other filings; recall lots expired 2023"
+   },
+   "D-0011-2022": {
+    "verdict": "not_this_product",
+    "why": "this label's NDC product code is 66800-0288; the recalled Pure & Simple sprays carry UPC 0 72140 02880/02881/02882 (NDC product codes 2880/2881/2882), which are other filings; recall lots expired 2023"
+   },
+   "D-0012-2022": {
+    "verdict": "not_this_product",
+    "why": "this label's NDC product code is 66800-0288; the recalled Pure & Simple sprays carry UPC 0 72140 02880/02881/02882 (NDC product codes 2880/2881/2882), which are other filings; recall lots expired 2023"
+   },
+   "D-0015-2022": {
+    "verdict": "not_this_product",
+    "why": "this label's NDC product code is 66800-0288; the recalled Pure & Simple sprays carry UPC 0 72140 02880/02881/02882 (NDC product codes 2880/2881/2882), which are other filings; recall lots expired 2023"
+   },
+   "D-0016-2022": {
+    "verdict": "not_this_product",
+    "why": "this label's NDC product code is 66800-0288; the recalled Pure & Simple sprays carry UPC 0 72140 02880/02881/02882 (NDC product codes 2880/2881/2882), which are other filings; recall lots expired 2023"
+   },
+   "D-0017-2022": {
+    "verdict": "not_this_product",
+    "why": "this label's NDC product code is 66800-0288; the recalled Pure & Simple sprays carry UPC 0 72140 02880/02881/02882 (NDC product codes 2880/2881/2882), which are other filings; recall lots expired 2023"
+   }
+  },
+  "aff2a6af-ef52-b6b3-e053-2a95a90afede": {
+   "D-0512-2025": {
+    "verdict": "same_product",
+    "why": "recalling firm Kabana Skin Care is this label's labeler; item b) Tint Free Mineral Formula, Broad Spectrum SPF 30, 25% zinc oxide matches this label's name, SPF and active strength"
+   }
   }
  }
 }

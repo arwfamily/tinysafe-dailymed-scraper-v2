@@ -1,14 +1,14 @@
 {
  "release_id": "us-2026-11-30",
  "git_tag": "us-data-2026-11-30",
- "released": "2026-11-30T23:18:38+00:00",
+ "released": "2026-12-01T00:47:50+00:00",
  "schema_version": "1.0.0",
  "rules_version": "v3.13 · 2026-10-25",
  "source": {
   "register": "FDA DailyMed (SPL)",
   "collected": "2026-11-30",
-  "scraper_commit": "12700e74f152e0d1fce8176a844e2aa93efa4172",
-  "run_id": "46522302114"
+  "scraper_commit": null,
+  "run_id": null
  },
  "definitions": {
   "us_all": "Every label FDA DailyMed lists as a sunscreen drug. Out of scope, with the reason recorded in the master: SPF makeup (BB/CC creams, foundations, cushions, concealers, makeup powders, and primers or setting products not named as sunscreens; scripts/scope_rules.py), SPF lip products, diaper creams, calamine, and zinc-oxide products with no sun claim. Tinted sunscreens and tinted moisturizers are sunscreens. Labels that left DailyMed stay, with status 'discontinued'. A label DailyMed failed to serve this week keeps its last fully read record (fetch_status 'carried_forward').",
@@ -44,8 +44,8 @@
    "label_verified_share": 0.9351,
    "inactives_7_or_fewer": 340,
    "recalls": {
-    "labels_matched": 46,
-    "labels_needs_review": 4
+    "labels_matched": 47,
+    "labels_needs_review": 2
    }
   },
   "us_mineral": {
@@ -74,8 +74,8 @@
    "label_verified_share": 0.9213,
    "inactives_7_or_fewer": 107,
    "recalls": {
-    "labels_matched": 15,
-    "labels_needs_review": 4
+    "labels_matched": 16,
+    "labels_needs_review": 2
    }
   },
   "us_baby_kids": {
@@ -102,7 +102,7 @@
    "inactives_7_or_fewer": 31,
    "recalls": {
     "labels_matched": 11,
-    "labels_needs_review": 1
+    "labels_needs_review": 0
    }
   }
  },
@@ -119,15 +119,15 @@
  "files": {
   "us_all.jsonl": {
    "rows": 9555,
-   "sha256": "18e6e6bc9963b19c0e4ada72a9a7b0851ea4d6519706fdddf28b907f252efebe"
+   "sha256": "ef35ee0a27ddb11d8ef5845b710120664edbbd6a5fd6fe56baf60b6729af645f"
   },
   "us_mineral.jsonl": {
    "rows": 5195,
-   "sha256": "c6aac02e22a010ec4ed5169b3f662cd47d0a0c85a3ce7bfb264509e7270882e9"
+   "sha256": "f70f0b7e980a3a63ed43b7723849f2edf8a0b9e9266d8d8f1d8b0630dac76882"
   },
   "us_baby_kids.jsonl": {
    "rows": 587,
-   "sha256": "690ab9819ca592f63f223894a180179761634f796bd621e79b664ee44c490029"
+   "sha256": "2a6a3f9e1f8cac41ca56272f335f341065cd3d0b0ccb00eee97e757db9e1f6c6"
   },
   "us_out_of_scope.jsonl": {
    "rows": 4887,
