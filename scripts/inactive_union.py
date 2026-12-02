@@ -407,6 +407,12 @@ def _latin(name):
     return latin, parts
 
 
+_CHEM_FIRST = {"SODIUM", "POTASSIUM", "CALCIUM", "MAGNESIUM", "DISODIUM", "TRISODIUM", "TETRASODIUM", "AMMONIUM",
+               "ALUMINUM", "ALUMINIUM", "ZINC", "IRON", "COPPER", "PEG", "PPG", "POLYGLYCERYL", "GLYCERYL", "CETYL",
+               "STEARYL", "CETEARYL", "ISOPROPYL", "HYDROGENATED", "HYDROLYZED", "POLYSORBATE", "STEARETH",
+               "CETEARETH", "LAURETH", "TEA", "DEA", "MEA", "LAURYL", "LAUROYL", "COCO", "COCAMIDOPROPYL"}
+
+
 def same_display(filed, printed):
     """True when `filed` (a structured SPL name) is another name for `printed`."""
     # two colorants with different Colour Index numbers are different ingredients, however alike
@@ -416,6 +422,14 @@ def same_display(filed, printed):
     if _cf and _cp and not (_cf & _cp):
         return False
     if _diff_brackets(filed, printed):
+        return False
+    # different numbers name different ingredients: Polysorbate 80 is not Polysorbate 60, PEG-100
+    # stearate not PEG-40 stearate (a kit's toner and cleanser lost names to its sunscreen's;
+    # 2026-12-02 audit). Colour Index codes are compared above.
+    # (outside brackets: "Polyquaternium-51 (... 3:7)" is Polyquaternium-51)
+    _nf = set(re.findall(r"(?<!\d)\d{1,4}(?!\d)", re.sub(r"\([^()]*\)?", " ", filed or "")))
+    _np = set(re.findall(r"(?<!\d)\d{1,4}(?!\d)", re.sub(r"\([^()]*\)?", " ", printed or "")))
+    if _nf and _np and _nf != _np:
         return False
     if same(filed, printed):
         return True
@@ -428,6 +442,11 @@ def same_display(filed, printed):
     lf, pf = _latin(filed)
     lp, pp = _latin(printed)
     if not lf or not lp:
+        return False
+    # a salt or a polymer is not a binomial: "SODIUM LAUROYL OAT AMINO ACIDS" is not "Sodium
+    # Lauryl Sulfate" (2026-12-02 audit); the same salt spelled two ways still is ("Cetyl Dimetehicone")
+    if (lf[0] in _CHEM_FIRST or lp[0] in _CHEM_FIRST) and not (
+            len(lf) >= 2 and len(lp) >= 2 and lf[0] == lp[0] and (lf[1] == lp[1] or (len(lf) == len(lp) == 2))):
         return False
     # same genus + species ("DAUCUS CAROTA SUBSP. SATIVUS SEED" ~ "Daucus Carota Sativa (Carrot) Seed Extract");
     # if both name a plant part, the parts must overlap

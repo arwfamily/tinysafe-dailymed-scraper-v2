@@ -575,6 +575,9 @@ _AGE_RX = re.compile(
     r"(?:\s+(?:under|below|younger\s+than|less\s+than)\s+(?:the\s+age\s+of\s+)?"
     r"(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)(?:\s*(?:years?|yrs?|months?))?(?:\s+of\s+age|\s+old)?)?"
     r"|for\s+adults?\s+(?:use\s+)?only|adults\s+only"
+    # "CHOKING HAZARD. Has removable cap. Not for children under 3 years." (Blistex; 2026-12-02 audit)
+    r"|not\s+for\s+(?:children|kids|babies|infants)\s+(?:under|below|younger\s+than|less\s+than)\s+(?:the\s+age\s+of\s+)?"
+    r"(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)(?:\s*(?:years?|yrs?|months?))?(?:\s+of\s+age|\s+old)?"
     r"|not\s+formulated\s+(?:to\s+be\s+(?:applied|used)\s+)?(?:to|for|on)\s+children"
     r"|suitable\s+for\s+children\s*\(?\s*(?:[1-9]|1[0-7])\s*\+?\s*(?:years?|yrs?)?\s*(?:old|and\s+(?:up|older))?\s*\)?"
     r"|adults?\s+(?:1[2-9]|2[01])\s*(?:years?\s+)?(?:of\s+age\s+)?(?:and|or)\s+(?:older|over)"
@@ -654,6 +657,8 @@ def inactives_blocks(text):
 
 
 INACTIVES_BLOCKS = {}  # the "Inactives:" lists a kit's prescribing information prints, current label only
+FRAGRANCE_COMPANY = {}  # words before "Fragrance" that name a company on the label, not a scent
+_FRAG_CO = re.compile(r"\b((?:[A-Z][A-Za-z]+\s){1,3})(?:Fragrance|FRAGRANCE)\s*,?\s*(?:Manufactur\w*|Inc\b|INC\b|LLC\b|Ltd\b|LTD\b|Corp\w*|CORP\w*|Co\.|CO\.|Company|COMPANY|Laborator\w*|LABORATOR\w*)")
 LABEL_WORDS = {}     # every word of the current label text, for matching a recall's product words
 if os.path.exists(_LT):
     import gzip as _gz0
@@ -670,6 +675,11 @@ if os.path.exists(_LT):
             _ib = inactives_blocks(_d.get("text") or "")
             if _ib:
                 INACTIVES_BLOCKS[_d["setid"]] = _ib
+            # a company named "<X> Fragrance Manufacturing, Inc." among the label's firms, not a scent
+            # ("Custom Analytics Fragrance Manufacturing INC"; 2026-12-02 audit)
+            _fc = {m.group(1).upper() for m in _FRAG_CO.finditer(_d.get("text") or "")}
+            if _fc:
+                FRAGRANCE_COMPANY[_d["setid"]] = _fc
         if not _c or _CANVER.get(_d["setid"]) != str(_d.get("spl_version")):
             continue
         _v = sorted({int(m.group(1) or m.group(2)) for m in _SPFRX.finditer(_BOILRX.sub(" ", _d.get("text") or ""))
@@ -1062,6 +1072,10 @@ def flags(eng, meta, shown, struct, acts, organic, c, thin, treason, twins=()):
     if re.search(r"spray|powder", art_form):
         claim = True
         applied = False
+    if _pf.get("form") and str(_pf.get("spl_version")) == str(c.get("spl_version")) and re.search(r"spray|powder", _pf["form"], re.I):
+        # two readers: the package says it is sprayed ("Shake before spraying. Spray into hands"),
+        # where the filing says lotion (Spa de Soleil; 2026-12-02 audit)
+        claim, applied, rollon = True, False, None
     if not rollon and (SPRAY.search(form) or (claim and not applied)):
         add("spray_powder", [])
         if "talc" in fl:
@@ -1075,7 +1089,10 @@ def flags(eng, meta, shown, struct, acts, organic, c, thin, treason, twins=()):
         # the labeler's own name ("Tru Fragrance & Beauty LLC"), not a scent (Solar Dew; 2026-10-25 final audit)
         _lab = re.search(r"\[([^\]]*)\]\s*$", c.get("title") or "")
         if _lab and re.search(r"(?i)FRAGRANCE", _lab.group(1)) and (sc.strip().split() or [""])[-1].upper() in _lab.group(1).upper():
-            continue      # "NO Artificial Fragrance" is not a named scent (Earth Mama; 2026-10-24 final audit)
+            continue
+        if any(sc.strip().upper() == f.strip() or f.strip().endswith(" " + sc.strip().upper()) or sc.strip().upper().endswith(f.strip())
+               for f in FRAGRANCE_COMPANY.get(c.get("setid"), ())):
+            continue      # a company on the label ("Custom Analytics Fragrance Manufacturing INC"; 2026-12-02 audit)      # "NO Artificial Fragrance" is not a named scent (Earth Mama; 2026-10-24 final audit)
         if not any(f in fl for f in ("fragrance", "essential_oil")) and not (c.get("product_count") or 1) > 1:
             # quote the scent only when it reads as one ("Fun Melon"), not as list words
             inci = re.search(r"(?i)ATE\b|ENE\b|OL\b|ICONE|ACID|EXTRACT|WAX|GLYCOL|SALICYLATE|SUNSCREEN|SPRAY|"
@@ -2161,7 +2178,12 @@ def build(run_date):
         _ffc_pkg = bool(art and art.get("readable") and art.get("fragrance_free_claim") and len(art.get("inactives") or []) >= 5)
         if _ffc_pkg:
             _FR3 = {"fragrance", "eu_fragrance_allergen", "essential_oil"}
-            _al = art["inactives"]
+            _al = list(art["inactives"])
+            # a kit's other products print their own lists (Obagi Nu-Derm's cleanser and toner print
+            # fragrance; the fragrance-free claim is the sunscreen's; 2026-12-02 audit)
+            _krf = KIT_READS.get(sid)
+            if _krf and str(_krf.get("spl_version")) == str(ver):
+                _al += [x for _pr in _krf.get("products") or [] for x in _pr.get("inactives") or [] if x]
             _in_pkg = lambda x: any(x == y or _same_display(x, y) or _same_display(y, x) for y in _al)  # noqa: E731
             if not any(_FR3 & set(eng.flags(y)[0]) for y in _al):
                 _sh = [x for x in shown if _in_pkg(x) or not (_FR3 & set(eng.flags(x)[0]))]

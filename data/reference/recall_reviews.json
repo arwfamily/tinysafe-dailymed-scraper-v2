@@ -850,6 +850,30 @@
     "verdict": "same_product",
     "why": "recalling firm Kabana Skin Care is this label's labeler; item b) Tint Free Mineral Formula, Broad Spectrum SPF 30, 25% zinc oxide matches this label's name, SPF and active strength"
    }
+  },
+  "39a5a3be-f9a7-4fa1-e054-00144ff88e88": {
+   "D-1365-2022": {
+    "verdict": "same_product",
+    "manual": true,
+    "why": "Family Dollar storage-temperature recall, SKU line \"BB KIDS SUN SCREEN MIST SPRAY SPF 100 6 OZ\": Banana Boat Kids Max Protect & Play clear spray SPF 100, NET WT 6 oz, filing current since before 2022 (sold at specific Family Dollar stores 04/30-06/10/2022); monthly audit + blind second reader agree",
+    "reviewed": "2026-12-02"
+   }
+  },
+  "b6861830-fdad-3829-e053-2a95a90a0971": {
+   "D-0013-2022": {
+    "verdict": "same_product",
+    "manual": true,
+    "why": "recall UPC 0 72140 02870 1 is the UPC printed on this filing's can (read by the monthly audit and a blind second reader); Sport Mineral spray SPF 50, zinc oxide 24.08%, 5 oz (benzene, lots TN008KU/TN008KV)",
+    "reviewed": "2026-12-02"
+   }
+  },
+  "53ee9b7d-9dff-7121-e063-6394a90ad38f": {
+   "D-1365-2022": {
+    "verdict": "not_this_product",
+    "manual": true,
+    "why": "filing first published 2026-10-27 (version 1), four years after the 2022 Family Dollar storage recall; the SKU matches the Banana Boat Kids SPF 100 spray filing 39a5a3be",
+    "reviewed": "2026-12-02"
+   }
   }
  }
 }

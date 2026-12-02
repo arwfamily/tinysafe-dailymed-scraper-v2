@@ -240,3 +240,21 @@ if __name__ == "__main__":
         if name.startswith("test_"):
             fn()
             print("ok", name)
+
+
+def test_audit_2026_12_02_rules():
+    # a printed choking-hazard age limit (Blistex lip kits)
+    assert M.age_limit("PACKAGE WARNING CHOKING HAZARD. Has removable cap. Not for children under 3 years.") == \
+        "Not for children under 3 years"
+    assert M.age_limit("Not for children under 6 months.") is None
+    # a company named "... Fragrance Manufacturing INC" is not a scent
+    t = "DERMOPERFECTION SKINCARE SERVICES, LLC Custom Analytics Fragrance Manufacturing INC Fallien Cosmeceuticals Ltd."
+    assert {m.group(1).strip().split()[-1] for m in M._FRAG_CO.finditer(t)} == {"Analytics"}
+    assert not list(M._FRAG_CO.finditer("Fun Melon Fragrance. Inactive ingredients"))
+    # different numbers, or a salt read as a binomial, are different ingredients
+    from inactive_union import same_display
+    assert not same_display("polysorbate 80", "polysorbate 60")
+    assert not same_display("PEG-100 stearate", "PEG-40 stearate")
+    assert not same_display("sodium lauroyl oat amino acids", "sodium lauryl sulfate")
+    assert same_display("1,2-hexanediol", "1,2 hexanediol") and same_display("Yellow 5 (CI 19140)", "FD&C Yellow No. 5")
+    assert same_display("DAUCUS CAROTA SUBSP. SATIVUS SEED", "Daucus Carota Sativa (Carrot) Seed Extract")
