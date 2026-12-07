@@ -1,6 +1,6 @@
 {
- "built_on": "2026-11-30",
- "products_examined": 14131,
+ "built_on": "2026-12-07",
+ "products_examined": 14113,
  "seeded_uniis": 23,
  "how_to_promote": "add the NAME to UV_FILTERS in scripts/resolve_uniis.py; the next run resolves it from DailyMed. Never paste the UNII by hand — let the resolver confirm it.",
  "candidates": [
@@ -54,8 +54,8 @@
     "9e46328d-1d10-350b-e053-2995a90ad27e",
     "9b571d4e-03c8-5a37-e053-2a95a90add36",
     "3bbcb812-feff-3b00-e054-00144ff88e88",
-    "6f666277-c4c0-45ce-a478-9db2f21461a6",
-    "7eee940a-96c6-4d37-9991-fa84b1b4f02b"
+    "7eee940a-96c6-4d37-9991-fa84b1b4f02b",
+    "6f666277-c4c0-45ce-a478-9db2f21461a6"
    ]
   },
   {
@@ -105,8 +105,8 @@
    },
    "example_setids": [
     "3bbcb812-feff-3b00-e054-00144ff88e88",
-    "6f666277-c4c0-45ce-a478-9db2f21461a6",
     "7eee940a-96c6-4d37-9991-fa84b1b4f02b",
+    "6f666277-c4c0-45ce-a478-9db2f21461a6",
     "22a9f2ae-4035-4ede-b324-771da0551444",
     "7711e9f8-dedd-420c-bc6a-b940005f9899"
    ]
@@ -123,8 +123,8 @@
    },
    "example_setids": [
     "bfea294b-b9bc-77a3-e053-2995a90a28c4",
-    "ae76149e-29eb-5ee4-e053-2995a90a7957",
     "ae761576-fa56-2eea-e053-2a95a90a79c4",
+    "ae76149e-29eb-5ee4-e053-2995a90a7957",
     "ab7a0c8d-ab13-5f97-e053-2995a90aac34",
     "aa878b4e-ec89-1cf4-e053-2a95a90a86f6"
    ]
@@ -139,18 +139,18 @@
    "co_occurs_with_seeds": {
     "SOI2LOH54Z": 2,
     "15FIX9V2JP": 4,
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
+    "4Y5P7MUD51": 2,
     "4X49Y0596W": 2,
     "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 2,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2,
     "TL2TJE8QTX": 1
    },
    "example_setids": [
     "1aaf5942-ff13-ee07-e063-6394a90acd28",
     "18018314-4ef4-7731-e063-6294a90a4e6a",
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "9619fedb-c1a6-4c4c-8bdb-b971b19f63f6"
    ]
   },
@@ -255,17 +255,17 @@
    "product_count": 4,
    "co_occurs_with_seeds": {
     "15FIX9V2JP": 3,
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
+    "4Y5P7MUD51": 3,
     "4X49Y0596W": 2,
     "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 3,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2,
     "95OOS7VE0Y": 1
    },
    "example_setids": [
     "524384e9-b3f8-4c13-e063-6394a90a8973",
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "eb68c3ab-7835-1a1c-e053-2995a90a0d66"
    ]
   },
@@ -281,8 +281,8 @@
    },
    "example_setids": [
     "fe274cab-a945-4379-a92c-c8f18bd63c1e",
-    "0d65128b-8eb7-440b-870a-7e3be18152b3",
     "e3f7cd1d-a5cd-4baf-a62b-c55e5768ccf2",
+    "0d65128b-8eb7-440b-870a-7e3be18152b3",
     "5d0feba6-f5c7-4b46-8da1-8effcc98c8ec"
    ]
   },
@@ -324,49 +324,25 @@
    ]
   },
   {
-   "unii": "0A5MM307FC",
-   "name": "CARBOMER HOMOPOLYMER, UNSPECIFIED TYPE",
+   "unii": "6DC9Q167V3",
+   "name": "PROPYLENE GLYCOL",
    "name_variants": [
-    "CARBOMER HOMOPOLYMER, UNSPECIFIED TYPE"
+    "PROPYLENE GLYCOL"
    ],
    "product_count": 3,
    "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
+    "4Y5P7MUD51": 3,
     "15FIX9V2JP": 2,
     "4X49Y0596W": 2,
     "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 3,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2,
     "95OOS7VE0Y": 1
    },
    "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "eb68c3ab-7835-1a1c-e053-2995a90a0d66"
-   ]
-  },
-  {
-   "unii": "023C2WHX2V",
-   "name": "TROMETHAMINE",
-   "name_variants": [
-    "TROMETHAMINE"
-   ],
-   "product_count": 3,
-   "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
-    "15FIX9V2JP": 3,
-    "4X49Y0596W": 2,
-    "PWZ1720CBH": 3,
-    "4Y5P7MUD51": 3,
-    "376KTP06K8": 1,
-    "ANQ870JD20": 1,
-    "9YQ9DI1W42": 1
-   },
-   "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
-    "ec83846f-11c0-8f59-e053-2995a90ab9d2",
-    "e6937dda-afe6-4f65-83e8-1a5a6ba15390"
    ]
   },
   {
@@ -377,39 +353,39 @@
    ],
    "product_count": 3,
    "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
+    "4Y5P7MUD51": 3,
     "15FIX9V2JP": 2,
     "4X49Y0596W": 2,
     "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 3,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2,
     "95OOS7VE0Y": 1
    },
    "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "eb68c3ab-7835-1a1c-e053-2995a90a0d66"
    ]
   },
   {
-   "unii": "6DC9Q167V3",
-   "name": "PROPYLENE GLYCOL",
+   "unii": "0A5MM307FC",
+   "name": "CARBOMER HOMOPOLYMER, UNSPECIFIED TYPE",
    "name_variants": [
-    "PROPYLENE GLYCOL"
+    "CARBOMER HOMOPOLYMER, UNSPECIFIED TYPE"
    ],
    "product_count": 3,
    "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
+    "4Y5P7MUD51": 3,
     "15FIX9V2JP": 2,
     "4X49Y0596W": 2,
     "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 3,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2,
     "95OOS7VE0Y": 1
    },
    "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "eb68c3ab-7835-1a1c-e053-2995a90a0d66"
    ]
   },
@@ -421,18 +397,42 @@
    ],
    "product_count": 3,
    "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
+    "4Y5P7MUD51": 3,
     "15FIX9V2JP": 2,
     "4X49Y0596W": 2,
     "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 3,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2,
     "95OOS7VE0Y": 1
    },
    "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "eb68c3ab-7835-1a1c-e053-2995a90a0d66"
+   ]
+  },
+  {
+   "unii": "023C2WHX2V",
+   "name": "TROMETHAMINE",
+   "name_variants": [
+    "TROMETHAMINE"
+   ],
+   "product_count": 3,
+   "co_occurs_with_seeds": {
+    "4Y5P7MUD51": 3,
+    "15FIX9V2JP": 3,
+    "4X49Y0596W": 2,
+    "PWZ1720CBH": 3,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2,
+    "376KTP06K8": 1,
+    "ANQ870JD20": 1,
+    "9YQ9DI1W42": 1
+   },
+   "example_setids": [
+    "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
+    "e6937dda-afe6-4f65-83e8-1a5a6ba15390"
    ]
   },
   {
@@ -443,17 +443,17 @@
    ],
    "product_count": 3,
    "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
+    "4Y5P7MUD51": 3,
     "15FIX9V2JP": 2,
     "4X49Y0596W": 2,
     "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 3,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2,
     "95OOS7VE0Y": 1
    },
    "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
     "eb68c3ab-7835-1a1c-e053-2995a90a0d66"
    ]
   },
@@ -469,8 +469,8 @@
    },
    "example_setids": [
     "a84278ef-350b-6ebb-e053-2995a90ac6d5",
-    "0a8e1c7f-f7cc-43e7-956e-48524777012e",
-    "a445f16a-2b6c-a220-e053-2995a90ac12a"
+    "a445f16a-2b6c-a220-e053-2995a90ac12a",
+    "0a8e1c7f-f7cc-43e7-956e-48524777012e"
    ]
   },
   {
@@ -547,143 +547,23 @@
    ]
   },
   {
-   "unii": "0RBV727H71",
-   "name": "LINOLENIC ACID",
+   "unii": "I670DAL4SZ",
+   "name": "CHLORPHENESIN",
    "name_variants": [
-    "LINOLENIC ACID"
+    "CHLORPHENESIN"
    ],
    "product_count": 2,
    "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
+    "4Y5P7MUD51": 2,
     "15FIX9V2JP": 2,
     "4X49Y0596W": 2,
     "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 2
-   },
-   "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
-    "ec83846f-11c0-8f59-e053-2995a90ab9d2"
-   ]
-  },
-  {
-   "unii": "71DD5V995L",
-   "name": "CARBOMER COPOLYMER TYPE A (ALLYL PENTAERYTHRITOL CROSSLINKED)",
-   "name_variants": [
-    "CARBOMER COPOLYMER TYPE A (ALLYL PENTAERYTHRITOL CROSSLINKED)"
-   ],
-   "product_count": 2,
-   "co_occurs_with_seeds": {
     "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
-    "15FIX9V2JP": 2,
-    "4X49Y0596W": 2,
-    "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 2
+    "G63QQF2NOX": 2
    },
    "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
-    "ec83846f-11c0-8f59-e053-2995a90ab9d2"
-   ]
-  },
-  {
-   "unii": "Z47NNT4J11",
-   "name": "POLY(METHYL METHACRYLATE; 450000 MW)",
-   "name_variants": [
-    "POLY(METHYL METHACRYLATE; 450000 MW)"
-   ],
-   "product_count": 2,
-   "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
-    "15FIX9V2JP": 2,
-    "4X49Y0596W": 2,
-    "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 2
-   },
-   "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
-    "ec83846f-11c0-8f59-e053-2995a90ab9d2"
-   ]
-  },
-  {
-   "unii": "B697894SGQ",
-   "name": "POLYETHYLENE GLYCOL 400",
-   "name_variants": [
-    "POLYETHYLENE GLYCOL 400"
-   ],
-   "product_count": 2,
-   "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
-    "15FIX9V2JP": 2,
-    "4X49Y0596W": 2,
-    "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 2
-   },
-   "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
-    "ec83846f-11c0-8f59-e053-2995a90ab9d2"
-   ]
-  },
-  {
-   "unii": "9KJL21T0QJ",
-   "name": "LINOLEIC ACID",
-   "name_variants": [
-    "LINOLEIC ACID"
-   ],
-   "product_count": 2,
-   "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
-    "15FIX9V2JP": 2,
-    "4X49Y0596W": 2,
-    "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 2
-   },
-   "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
-    "ec83846f-11c0-8f59-e053-2995a90ab9d2"
-   ]
-  },
-  {
-   "unii": "ETJ7Z6XBU4",
-   "name": "SILICON DIOXIDE",
-   "name_variants": [
-    "SILICON DIOXIDE"
-   ],
-   "product_count": 2,
-   "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
-    "15FIX9V2JP": 2,
-    "4X49Y0596W": 2,
-    "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 2
-   },
-   "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
-    "ec83846f-11c0-8f59-e053-2995a90ab9d2"
-   ]
-  },
-  {
-   "unii": "QN83US2B0N",
-   "name": "ASCORBYL PALMITATE",
-   "name_variants": [
-    "ASCORBYL PALMITATE"
-   ],
-   "product_count": 2,
-   "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
-    "15FIX9V2JP": 2,
-    "4X49Y0596W": 2,
-    "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 2
-   },
-   "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
-    "ec83846f-11c0-8f59-e053-2995a90ab9d2"
+    "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e"
    ]
   },
   {
@@ -694,16 +574,56 @@
    ],
    "product_count": 2,
    "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
+    "4Y5P7MUD51": 2,
     "15FIX9V2JP": 2,
     "4X49Y0596W": 2,
     "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 2
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2
    },
    "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
-    "ec83846f-11c0-8f59-e053-2995a90ab9d2"
+    "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e"
+   ]
+  },
+  {
+   "unii": "Z47NNT4J11",
+   "name": "POLY(METHYL METHACRYLATE; 450000 MW)",
+   "name_variants": [
+    "POLY(METHYL METHACRYLATE; 450000 MW)"
+   ],
+   "product_count": 2,
+   "co_occurs_with_seeds": {
+    "4Y5P7MUD51": 2,
+    "15FIX9V2JP": 2,
+    "4X49Y0596W": 2,
+    "PWZ1720CBH": 2,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2
+   },
+   "example_setids": [
+    "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e"
+   ]
+  },
+  {
+   "unii": "ETJ7Z6XBU4",
+   "name": "SILICON DIOXIDE",
+   "name_variants": [
+    "SILICON DIOXIDE"
+   ],
+   "product_count": 2,
+   "co_occurs_with_seeds": {
+    "4Y5P7MUD51": 2,
+    "15FIX9V2JP": 2,
+    "4X49Y0596W": 2,
+    "PWZ1720CBH": 2,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2
+   },
+   "example_setids": [
+    "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e"
    ]
   },
   {
@@ -714,36 +634,116 @@
    ],
    "product_count": 2,
    "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
+    "4Y5P7MUD51": 2,
     "15FIX9V2JP": 2,
     "4X49Y0596W": 2,
     "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 2
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2
    },
    "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
-    "ec83846f-11c0-8f59-e053-2995a90ab9d2"
+    "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e"
    ]
   },
   {
-   "unii": "I670DAL4SZ",
-   "name": "CHLORPHENESIN",
+   "unii": "71DD5V995L",
+   "name": "CARBOMER COPOLYMER TYPE A (ALLYL PENTAERYTHRITOL CROSSLINKED)",
    "name_variants": [
-    "CHLORPHENESIN"
+    "CARBOMER COPOLYMER TYPE A (ALLYL PENTAERYTHRITOL CROSSLINKED)"
    ],
    "product_count": 2,
    "co_occurs_with_seeds": {
-    "5A68WGF6WM": 2,
-    "G63QQF2NOX": 2,
+    "4Y5P7MUD51": 2,
     "15FIX9V2JP": 2,
     "4X49Y0596W": 2,
     "PWZ1720CBH": 2,
-    "4Y5P7MUD51": 2
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2
    },
    "example_setids": [
-    "e99d92c4-8768-9c0a-e053-2a95a90a609e",
-    "ec83846f-11c0-8f59-e053-2995a90ab9d2"
+    "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e"
+   ]
+  },
+  {
+   "unii": "B697894SGQ",
+   "name": "POLYETHYLENE GLYCOL 400",
+   "name_variants": [
+    "POLYETHYLENE GLYCOL 400"
+   ],
+   "product_count": 2,
+   "co_occurs_with_seeds": {
+    "4Y5P7MUD51": 2,
+    "15FIX9V2JP": 2,
+    "4X49Y0596W": 2,
+    "PWZ1720CBH": 2,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2
+   },
+   "example_setids": [
+    "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e"
+   ]
+  },
+  {
+   "unii": "QN83US2B0N",
+   "name": "ASCORBYL PALMITATE",
+   "name_variants": [
+    "ASCORBYL PALMITATE"
+   ],
+   "product_count": 2,
+   "co_occurs_with_seeds": {
+    "4Y5P7MUD51": 2,
+    "15FIX9V2JP": 2,
+    "4X49Y0596W": 2,
+    "PWZ1720CBH": 2,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2
+   },
+   "example_setids": [
+    "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e"
+   ]
+  },
+  {
+   "unii": "0RBV727H71",
+   "name": "LINOLENIC ACID",
+   "name_variants": [
+    "LINOLENIC ACID"
+   ],
+   "product_count": 2,
+   "co_occurs_with_seeds": {
+    "4Y5P7MUD51": 2,
+    "15FIX9V2JP": 2,
+    "4X49Y0596W": 2,
+    "PWZ1720CBH": 2,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2
+   },
+   "example_setids": [
+    "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e"
+   ]
+  },
+  {
+   "unii": "9KJL21T0QJ",
+   "name": "LINOLEIC ACID",
+   "name_variants": [
+    "LINOLEIC ACID"
+   ],
+   "product_count": 2,
+   "co_occurs_with_seeds": {
+    "4Y5P7MUD51": 2,
+    "15FIX9V2JP": 2,
+    "4X49Y0596W": 2,
+    "PWZ1720CBH": 2,
+    "5A68WGF6WM": 2,
+    "G63QQF2NOX": 2
+   },
+   "example_setids": [
+    "ec83846f-11c0-8f59-e053-2995a90ab9d2",
+    "e99d92c4-8768-9c0a-e053-2a95a90a609e"
    ]
   },
   {
@@ -1811,6 +1811,25 @@
    ]
   },
   {
+   "unii": "R0ZB2556P8",
+   "name": "TOCOPHEROL",
+   "name_variants": [
+    "TOCOPHEROL"
+   ],
+   "product_count": 1,
+   "co_occurs_with_seeds": {
+    "4Y5P7MUD51": 1,
+    "15FIX9V2JP": 1,
+    "4X49Y0596W": 1,
+    "PWZ1720CBH": 1,
+    "5A68WGF6WM": 1,
+    "G63QQF2NOX": 1
+   },
+   "example_setids": [
+    "ec83846f-11c0-8f59-e053-2995a90ab9d2"
+   ]
+  },
+  {
    "unii": "H4N855PNZ1",
    "name": ".ALPHA.-TOCOPHEROL",
    "name_variants": [
@@ -1846,25 +1865,6 @@
    },
    "example_setids": [
     "e99d92c4-8768-9c0a-e053-2a95a90a609e"
-   ]
-  },
-  {
-   "unii": "R0ZB2556P8",
-   "name": "TOCOPHEROL",
-   "name_variants": [
-    "TOCOPHEROL"
-   ],
-   "product_count": 1,
-   "co_occurs_with_seeds": {
-    "4Y5P7MUD51": 1,
-    "15FIX9V2JP": 1,
-    "4X49Y0596W": 1,
-    "PWZ1720CBH": 1,
-    "5A68WGF6WM": 1,
-    "G63QQF2NOX": 1
-   },
-   "example_setids": [
-    "ec83846f-11c0-8f59-e053-2995a90ab9d2"
    ]
   },
   {

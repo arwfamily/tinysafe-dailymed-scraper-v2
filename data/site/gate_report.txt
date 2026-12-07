@@ -1,59 +1,82 @@
-[UNII] 23 search seeds (resolved 2026-11-30)
+[UNII] 23 search seeds (resolved 2026-12-07)
 [UNII] 3 unresolved, NOT searched: DIOXYBENZONE, CINOXATE, TROLAMINE SALICYLATE
 package Broad Spectrum not shown (second reader disagrees): 34
 {
  "headline": {
-  "read": 9359,
-  "booster": 1277,
-  "recall": 33,
+  "read": 9343,
+  "booster": 1260,
+  "recall": 34,
   "audit": {
-   "date": "2026-11-02",
+   "date": "2026-12-02",
    "checked": 300,
-   "labels_with_high": 9,
-   "rate": 0.03,
+   "labels_with_high": 22,
+   "rate": 0.0733,
    "ci95": [
-    0.0159,
-    0.056
+    0.0489,
+    0.1085
    ],
    "by_field": {
-    "warnings|medium": 9,
-    "inactive_ingredients|low": 19,
-    "actives|medium": 1,
-    "warnings|high": 6,
-    "inactive_ingredients|medium": 4,
-    "warnings|low": 12,
-    "name|low": 1,
-    "recalls|high": 2,
-    "broad_spectrum|medium": 1,
+    "warnings|low": 15,
+    "inactive_ingredients|low": 18,
+    "warnings|medium": 18,
+    "warnings|high": 14,
+    "inactive_ingredients|medium": 6,
+    "actives|high": 4,
+    "recalls|high": 3,
+    "spf|high": 2,
+    "name|medium": 1,
     "broad_spectrum|high": 1,
-    "photo|medium": 1
+    "name|low": 1,
+    "actives|low": 1,
+    "broad_spectrum|medium": 1
    },
    "high_setids": [
-    "2abf69c5-07d7-252d-e063-6394a90a292b",
-    "d915cb28-2813-5a38-e053-2a95a90a45c6",
-    "9641b71a-81f2-4157-801b-162188392a91",
-    "800e4a24-0172-e2a6-e053-2991aa0a7637",
-    "b31837f7-721f-484e-89d5-4ad84ad0f400",
-    "b3190e6c-5eee-4ac8-e053-2a95a90afa29",
-    "c75f3010-d399-492b-910e-6552ba75bc1b",
-    "41de09dc-544f-9780-e063-6394a90acd27",
-    "e71b29e5-8495-42c1-84f6-431fea422512"
+    "4ebe65c3-c1b9-3496-e054-00144ff88e88",
+    "04950fb9-06a3-4998-a8e4-2bffa288623c",
+    "351a20df-bd8a-8ea6-e063-6294a90abaaf",
+    "2669183c-7a5e-037e-e054-00144ff88e88",
+    "0b3832a4-d438-442d-8814-c9d3ed228d29",
+    "20ae82ae-bc8f-89d1-e063-6394a90afff2",
+    "53ee9b7d-9dff-7121-e063-6394a90ad38f",
+    "efdfe5b6-dfd6-475f-a696-1559488d58c9",
+    "7b2d15c1-b9e1-4347-b138-9883f78822b3",
+    "d0f5a60c-5ace-4bd3-8506-84a2a88f00ce",
+    "492c44e3-4369-4367-939b-def1fd87de01",
+    "3ca914e2-cd53-42bf-e063-6294a90a7082",
+    "8e295d3d-2748-4f93-9425-de56b5d066d2",
+    "f3d3eee2-a5d9-113b-e053-2995a90a7057",
+    "f66f6b73-3119-593d-e053-2995a90a7003",
+    "39a5a3be-f9a7-4fa1-e054-00144ff88e88",
+    "18442ef1-06a8-4fb1-bcb4-f75361254224",
+    "707c6ed3-221f-4406-b586-0f7cb3f931a1",
+    "9a8a932e-c3dc-44ae-91e6-b9e3f5b21ee3",
+    "2b445250-ab56-4ed1-9ea3-186817d47090",
+    "69000c7d-20e4-42da-add4-190b839cb715",
+    "b6861830-fdad-3829-e053-2a95a90a0971"
    ],
-   "audit": "audit4",
-   "note": "raw reviewer count 9/300; 5 real after review (1.7%, 95% 0.7-3.8%), each confirmed by a blind second reader: 'Labelled water resistant' shown from a package note that said the label is not water resistant (rule fix: a reader's note that the package does not claim it, or only quotes the directions, no longer counts; 55 labels lost the unsupported flag); an Obagi-C Rx kit missing its serum's printed fragrance (rule fix: a kit's 'Inactives:' lists are read for fragrance; 2 kits); Soodox '7 years to adult' age limit (package_facts); 2 missed recalls recorded by review (Cicatricure Scar Cream D-0070-2019 by its UPC; La Mer The SPF 18 Fluid Tint D-814/815/816-2013). 4 were not data errors: two earlier package reads the reviewer did not have show fragrance-free with no fragrance (Coppertone Waterbabies, Walgreens Kids), Broad Spectrum (Zinc Five-O Kids) and calendula printed (California Baby Summer Blend). All 5 fixed the same day.",
-   "note_public": "5 were real errors on review, and we corrected them."
+   "audit": "audit5",
+   "note": "raw reviewer count 22/300; 9 real after review (3.0%, 95% 1.6-5.6%), each confirmed by a blind second reader: 3 Blistex lip kits missing the printed 'Not for children under 3 years' (rule fix: the age-limit reader now reads 'Not for children under N'; 7 labels gained the age limit); a false 'Contains fragrance' from a manufacturer's name 'Custom Analytics Fragrance Manufacturing INC' (rule fix: a company named '... Fragrance Manufacturing/Inc' is not a scent; 3 labels); Obagi Nu-Derm kit missing its cleanser's and toner's fragrance and oat (rule fixes: a kit's other products' lists count against a sunscreen's fragrance-free claim; ingredient names with different numbers (Polysorbate 80/60, PEG-100/PEG-40 stearate) or a salt read as a plant binomial (sodium lauroyl oat amino acids / sodium lauryl sulfate) are no longer taken as the same name; 155 labels gained printed names, 24 of them a warning; checked across the database, no label lost a warning it should keep); 2 missed recalls recorded by review (Banana Boat Kids SPF 100 spray, Family Dollar D-1365-2022; Coppertone Sport Mineral spray D-0013-2022 by its printed UPC 0 72140 02870 1); Glow Baby Super Lit lotion shown as a spray and Spa de Soleil Natural SPF 30 (printed 'Shake before spraying') not shown as one (package_facts form; rule: a two-reader package form of spray now sets the spray warning). 9 not data errors: earlier package reads the reviewer lacked (d'Alba stick actives, BadaBOOM Broad Spectrum, True Natural and Baby Bum fragrance-free lists), the standard 6-month line (CoTZ), an aerosol foam the site does not treat as a spray (Ultrasol), turmeric oil warned as fragrance not essential oil (Kinship), two-product filings shown at the lower SPF (Ocean Potion, Shiseido Vital Perfection). 4 unverifiable: Alba Kids spray (current Drug Facts text prints octinoxate 7.5%, the only image is 2015 artwork), The Cellin BB (filing and its own carton print different actives), Eezysun (oils only in the coded list, no artwork), a 2026 Banana Boat filing vs a 2022 store recall. All 9 fixed the same day.",
+   "note_public": "9 were real errors on review, and we corrected them."
   }
  },
  "gate": {
-  "active_labels": 9359,
-  "active_labels_before": 9353,
+  "active_labels": 9343,
+  "active_labels_before": 9359,
   "left_by_reviewed_scope_rule": 1,
   "explained_labels_losing_other_warnings": 0,
   "explained_examples": [],
-  "unchanged_labels_losing_inactives": 0,
+  "unchanged_labels_losing_inactives": 1,
   "unchanged_labels_losing_flags": 0,
-  "examples": [],
+  "examples": [
+   {
+    "id": "47fd415f-819e-bbb8-e063-6394a90a2c6a",
+    "lost_inactives": [
+     "NEOPENTYL GLYCOL"
+    ]
+   }
+  ],
   "versions_on_both_sides": true
  }
 }
-wrote data/site/sunnytime_db.json
+QUALITY GATE FAILED:
+  1 unchanged labels lost inactives, 0 lost flags

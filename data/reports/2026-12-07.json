@@ -1,0 +1,824 @@
+{
+ "run_date": "2026-12-07",
+ "all_labels": {
+  "metadata": 6,
+  "new": 35,
+  "reformulated": 2,
+  "delisted": 53
+ },
+ "baby_labels": {
+  "new": 1,
+  "reformulated": 1,
+  "delisted": 4
+ },
+ "baby_population_live": 578,
+ "new_baby_decisions": [
+  {
+   "setid": "60f49bd8-95c4-88a1-e063-6294a90a88e1",
+   "decision": "include",
+   "stage": "auto",
+   "reason": "auto-rule v1: baby/kids word in product name, sunscreen, not a kit",
+   "decided_on": "2026-12-07",
+   "title": "ATTITUDE SUNLY KIDS MINERAL SUNSCREEN STICK SPF 50 UNSCENTED (ZINC OXIDE) STICK [9055-7588 QU&EACUTE;BEC INC. DBA ATTITUDE]",
+   "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60f49bd8-95c4-88a1-e063-6294a90a88e1"
+  }
+ ],
+ "review_queue": 0,
+ "changes": [
+  {
+   "setid": "1e9efb61-06ad-4d2d-a81d-46aba72f7514",
+   "change": "metadata",
+   "product": "ALWAYS LIQUID FOUNDATION MAKEUP SUNSCREEN BROAD SPECTRUM SPF 15 - SOFT IVORY (HOMOSALATE, OCTISALATE, ZINC OXIDE) LIQUID",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e9efb61-06ad-4d2d-a81d-46aba72f7514",
+   "baby": false
+  },
+  {
+   "setid": "383aabdf-3feb-4407-9d85-27c11cb3e78c",
+   "change": "metadata",
+   "product": "ALWAYS LIQUID FOUNDATION MAKEUP SUNSCREEN BROAD SPECTRUM SPF 15 - NATURAL (HOMOSALATE, OCTISALATE, ZINC OXIDE) LIQUID",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=383aabdf-3feb-4407-9d85-27c11cb3e78c",
+   "baby": false
+  },
+  {
+   "setid": "3617d26e-a94c-4665-988b-95dbbc527017",
+   "change": "metadata",
+   "product": "ALWAYS LIQUID FOUNDATION MAKEUP SUNSCREEN BROAD SPECTRUM SPF 15 - NATURAL TAN (HOMOSALATE, OCTISALATE, ZINC OXIDE) LIQUID",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3617d26e-a94c-4665-988b-95dbbc527017",
+   "baby": false
+  },
+  {
+   "setid": "4585b1c8-e477-44d7-a3ad-a9efc3d699b7",
+   "change": "metadata",
+   "product": "ALWAYS LIQUID FOUNDATION MAKEUP SUNSCREEN BROAD SPECTRUM SPF 15 - SHELL (HOMOSALATE, OCTISALATE, ZINC OXIDE) LIQUID",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4585b1c8-e477-44d7-a3ad-a9efc3d699b7",
+   "baby": false
+  },
+  {
+   "setid": "62031860-2e28-4b25-82bd-29b874b24d84",
+   "change": "metadata",
+   "product": "ALWAYS LIQUID FOUNDATION MAKEUP SUNSCREEN BROAD SPECTRUM SPF 15 - IVORY (HOMOSALATE, OCTISALATE, ZINC OXIDE) LIQUID",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62031860-2e28-4b25-82bd-29b874b24d84",
+   "baby": false
+  },
+  {
+   "setid": "8f551854-09fe-4c7a-9fec-219bdf318ea7",
+   "change": "new",
+   "product": "MINERAL SUN DROPS - TINTED (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8f551854-09fe-4c7a-9fec-219bdf318ea7",
+   "baby": false,
+   "label_date": "20261120",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "04a42897-8006-4e47-b57b-e6c825845eaf",
+   "change": "new",
+   "product": "SEAWEED BATH CO. INVISIBLE MINERAL SPF 50 (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=04a42897-8006-4e47-b57b-e6c825845eaf",
+   "baby": false,
+   "label_date": "20261130",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "ffc421e1-26eb-44e7-b03c-5fab761a51b2",
+   "change": "metadata",
+   "product": "ALWAYS LIQUID FOUNDATION MAKEUP SUNSCREEN BROAD SPECTRUM SPF 15- BISQUE (HOMOSALATE, OCTISALATE, ZINC OXIDE) LIQUID",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ffc421e1-26eb-44e7-b03c-5fab761a51b2",
+   "baby": false
+  },
+  {
+   "setid": "6014e705-94e5-5975-e063-6394a90a2206",
+   "change": "new",
+   "product": "TINTED MINERAL SUNSCREEN (TITANIUM DIOXIDE, ZINC OXIDE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6014e705-94e5-5975-e063-6394a90a2206",
+   "baby": false,
+   "label_date": "20261112",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "6016647a-79a8-85e3-e063-6394a90afc66",
+   "change": "new",
+   "product": "LIP SUNSCREEN (TITANIUM DIOXIDE, ZINC OXIDE) STICK",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6016647a-79a8-85e3-e063-6394a90afc66",
+   "baby": false,
+   "label_date": "20261112",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "5f5e0458-cc1a-856c-e063-6294a90a9480",
+   "change": "new",
+   "product": "NEUTROGENA ULTRA SHEER TINTED LIQUID SUNSCREEN SPF 50 MEDIUM (TITANIUM DIOXIDE, ZINC OXIDE) LOTION NEUTROGENA ULTRA SHEER TINTED LIQUID SUNSCREEN SPF 50 MEDIUM DEEP (TITANIUM DIOXIDE, ZINC OXIDE) LOTION NEUTROGENA ULTRA SHEER TINTED LIQUID SUNSCREEN SPF 50 LIGHT (TITANIUM DIOXIDE, ZINC OXIDE) LOTION NEUTROGENA ULTRA SHEER TINTED LIQUID SUNSCREEN SPF 50 LIGHT MEDIUM (TITANIUM DIOXIDE, ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5f5e0458-cc1a-856c-e063-6294a90a9480",
+   "baby": false,
+   "label_date": "20261125",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "61859ac9-cf8e-9803-e063-6294a90a4981",
+   "change": "new",
+   "product": "SPF 30 SUNSCREEN MULTI SHIELD SERUM (BEMOTRIZINOL AND ZINC OXIDE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61859ac9-cf8e-9803-e063-6294a90a4981",
+   "baby": false,
+   "label_date": "20261130",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "b6861830-fdad-3829-e053-2a95a90a0971",
+   "change": "reformulated",
+   "product": "COPPERTONE SPORT MINERAL SUNSCREEN SPF 50 (ZINC OXIDE) AEROSOL, SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b6861830-fdad-3829-e053-2a95a90a0971",
+   "baby": false,
+   "added": [
+    "WATER",
+    "BEESWAX",
+    "ETHYLHEXYL PELARGONATE",
+    "DIMETHICONE"
+   ],
+   "removed": [
+    "SYNTHETIC BEESWAX",
+    "DIMETHICONE 1000"
+   ],
+   "confidence": "high"
+  },
+  {
+   "setid": "5de74240-50db-e759-e063-6394a90add27",
+   "change": "new",
+   "product": "POOLBAR LONDON HYDRATING MINERAL FACE CREAM - 50 (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5de74240-50db-e759-e063-6394a90add27",
+   "baby": false,
+   "label_date": "20261027",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "618166ff-3e76-5a7d-e063-6294a90a855d",
+   "change": "new",
+   "product": "CYZONE CYPLAY CREAMY LIP BALM HIDRATANTE EN BARRA PARA LABIOS 24H FPS 12 CARAMEL ICE (OCTINOXATE, ZINC OXIDE) STICK CYZONE CYPLAY CREAMY LIP BALM HIDRATANTE EN BARRA PARA LABIOS 24H FPS 12 BERRY ICE (OCTINOXATE, ZINC OXIDE) STICK CYZONE CYPLAY CREAMY LIP BALM HIDRATANTE EN BARRA PARA LABIOS 24H FPS 12 CHERRY ICE (OCTINOXATE, ZINC OXIDE) STICK CYZONE CYPLAY CREAMY LIP BALM HIDRATANTE EN BARRA PARA LABIOS 24H FPS 12 POMELO ICE (OCTINOXATE, ZINC OXIDE) STICK CYZONE CYPLAY CREAMY LIP BALM HIDRATANTE EN BARRA PARA LABIOS 24H FPS 12 STRAWBERRY ICE (OCTINOXATE, ZINC OXIDE) STICK CYZONE CYPLAY CREAMY LIP BALM HIDRATANTE EN BARRA PARA LABIOS 24H FPS 12 VAINILLA ICE (OCTINOXATE, ZINC OXIDE) STICK CYZONE CYPLAY CREAMY LIP BALM HIDRATANTE EN BARRA PARA LABIOS 24H FPS 12 WATERMELON ICE (OCTINOXATE, ZINC OXIDE) STICK",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=618166ff-3e76-5a7d-e063-6294a90a855d",
+   "baby": false,
+   "label_date": "20261130",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "5dbf6d80-26b8-8ce1-e063-6394a90ae2c8",
+   "change": "new",
+   "product": "POOLBAR LONDON 30 MINERAL (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5dbf6d80-26b8-8ce1-e063-6394a90ae2c8",
+   "baby": false,
+   "label_date": "20261027",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "5dfa02b6-6d35-81df-e063-6294a90a718a",
+   "change": "new",
+   "product": "POOLBAR LONDON 50 MINERAL (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5dfa02b6-6d35-81df-e063-6294a90a718a",
+   "baby": false,
+   "label_date": "20261027",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "60f3b27e-6add-7af8-e063-6394a90a360e",
+   "change": "new",
+   "product": "ATTITUDE SUNLY MINERAL SUNSCREEN STICK SPF 50 UNSCENTED (ZINC OXIDE) STICK",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60f3b27e-6add-7af8-e063-6394a90a360e",
+   "baby": false,
+   "label_date": "20261123",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "60f49bd8-95c4-88a1-e063-6294a90a88e1",
+   "change": "new",
+   "product": "ATTITUDE SUNLY KIDS MINERAL SUNSCREEN STICK SPF 50 UNSCENTED (ZINC OXIDE) STICK",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60f49bd8-95c4-88a1-e063-6294a90a88e1",
+   "baby": true,
+   "label_date": "20261130",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "5f5ead61-715b-213b-e063-6394a90a82a6",
+   "change": "new",
+   "product": "THE DEWY DAY N8N (TITANIUM DIOXIDE, ZINC OXIDE) LOTION THE DEWY DAY N8W (TITANIUM DIOXIDE, ZINC OXIDE) LOTION THE DEWY DAY N6W (TITANIUM DIOXIDE, ZINC OXIDE) LOTION THE DEWY DAY N7N (TITANIUM DIOXIDE, ZINC OXIDE) LOTION THE DEWY DAY N7W (TITANIUM DIOXIDE, ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5f5ead61-715b-213b-e063-6394a90a82a6",
+   "baby": false,
+   "label_date": "20261201",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "60f4d6ea-a6a8-5a3b-e063-6394a90ac281",
+   "change": "new",
+   "product": "ATTITUDE SUNLY TINTED MINERAL SUNSCREEN STICK SPF 50 UNSCENTED (ZINC OXIDE) STICK",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60f4d6ea-a6a8-5a3b-e063-6394a90ac281",
+   "baby": false,
+   "label_date": "20261130",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "6158a4b8-da28-5ee1-e063-6394a90a9718",
+   "change": "new",
+   "product": "LBEL SOLUTIONS PRO HIALURON BALM BALSAMO LABIAL HIDRATANTE FPS 20 HYDRATING LIP BALM SPF 20 CORAL UNIVERSEL (OCTINOXATE, ZINC OXIDE) STICK LBEL SOLUTIONS PRO HIALURON BALM BALSAMO LABIAL HIDRATANTE FPS 20 HYDRATING LIP BALM SPF 20 ROSE UNIVERSEL (OCTINOXATE, ZINC OXIDE) STICK LBEL SOLUTIONS PRO HIALURON BALM BALSAMO LABIAL HIDRATANTE FPS 20 HYDRATING LIP BALM SPF 20 ROSE CREME (OCTINOXATE, ZINC OXIDE) STICK LBEL SOLUTIONS PRO HIALURON BALM BALSAMO LABIAL HIDRATANTE FPS 20 HYDRATING LIP BALM SPF 20 CHERRY GLAZE (OCTINOXATE, ZINC OXIDE) STICK LBEL SOLUTIONS PRO HIALURON BALM BALSAMO LABIAL HIDRATANTE FPS 20 HYDRATING LIP BALM SPF 20 NUDE CARAMEL (OCTINOXATE, ZINC OXIDE) STICK LBEL SOLUTIONS PRO HIALURON BALM BALSAMO LABIAL HIDRATANTE FPS 20 HYDRATING LIP BALM SPF 20 ROUGE RASPBERRY (OCTINOXATE, ZINC OXIDE) STICK LBEL SOLUTIONS PRO HIALURON BALM BALSAMO LABIAL HIDRATANTE FPS 20 HYDRATING LIP BALM SPF 20 NUDE UNIVERSEL (OCTINOXATE, ZINC OXIDE) STICK LBEL SOLUTIONS PRO HIALURON BALM BALSAMO LABIAL HIDRATANTE FPS 20 HYDRATING LIP BALM SPF 20 MOCHA LATTE (OCTINOXATE, ZINC OXIDE) STICK LBEL SOLUTIONS PRO HIALURON BALM BALSAMO LABIAL HIDRATANTE FPS 20 HYDRATING LIP BALM SPF 20 BERRY UNIVERSEL (OCTINOXATE, ZINC OXIDE) STICK",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6158a4b8-da28-5ee1-e063-6394a90a9718",
+   "baby": false,
+   "label_date": "20261128",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "606d6835-d66e-47fa-e063-6294a90a1031",
+   "change": "new",
+   "product": "PRIMALLY PURE LAVENDER MINT SUNSCREEN SPF 30 (ZINC OXIDE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606d6835-d66e-47fa-e063-6294a90a1031",
+   "baby": false,
+   "label_date": "20261116",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "67d1cbd3-e280-468d-b1f3-2e0bc2618ffe",
+   "change": "new",
+   "product": "DERMAKA SPF 40 MINERAL SUNSCREEN TINTED (TITANIUM DIOXIDE, ZINC OXIDE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67d1cbd3-e280-468d-b1f3-2e0bc2618ffe",
+   "baby": false,
+   "label_date": "20261201",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "75291ce4-f772-49f5-a447-0ac466eb5544",
+   "change": "new",
+   "product": "DERMAKA SPF 40 MINERAL SUNSCREEN UNTINTED (TITANIUM DIOXIDE, ZINC OXIDE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75291ce4-f772-49f5-a447-0ac466eb5544",
+   "baby": false,
+   "label_date": "20261201",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "c4bd1ca6-fec1-42b5-83f8-1e91ffbd9a1c",
+   "change": "new",
+   "product": "REVIF SUNSCREEN SPF 50 (AVOBENZONE, OCTINOXATE, OCTOCRYLENE, OXYBENZONE, TITANIUM DIOXIDE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c4bd1ca6-fec1-42b5-83f8-1e91ffbd9a1c",
+   "baby": false,
+   "label_date": "20260619",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "6179fcbc-e9e1-d9c3-e063-6294a90a516b",
+   "change": "new",
+   "product": "CATCHYOUNG REJUVENATING CREAM (OCTINOXATE, TITANIUM DIOXIDE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6179fcbc-e9e1-d9c3-e063-6294a90a516b",
+   "baby": false,
+   "label_date": "20261129",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "6196bcab-b9a5-538a-e063-6394a90af047",
+   "change": "new",
+   "product": "LOREAL PARIS AGE PERFECT ROSY TONE SPF 30 RENEW AND REVIVE HEALTHY TONE VISIBLY YOUNGER-LOOKING SKIN (AVOBENZONE, HOMOSALATE, OCTISALATE AND OCTOCRYLENE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6196bcab-b9a5-538a-e063-6394a90af047",
+   "baby": false,
+   "label_date": "20261201",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "619727b4-a45f-c86e-e063-6294a90a4519",
+   "change": "new",
+   "product": "CERAVE DEVELOPED WITH DERMATOLOGISTS ULTRA-LIGHT HYDRATING SUNSCREEN BROAD SPECTRUM SPF 30 BODY AND FACE WATER RESISTANT 80 MINUTES (AVOBENZONE, BEMOTRIZINOL, HOMOSALATE, OCTISALATE, AND OCTOCRYLENE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=619727b4-a45f-c86e-e063-6294a90a4519",
+   "baby": false,
+   "label_date": "20261201",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "61980aa3-95f8-85f6-e063-6394a90ad2d0",
+   "change": "new",
+   "product": "LOREAL PARIS REVITALIFT TRIPLE POWER LZR ANTI AGING DAY CREAM BROAD SPECTRUM SPF 30 (OCTOCRYLENE, HOMOSALATE, OCTISALATE, AND AVOBENZONE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61980aa3-95f8-85f6-e063-6394a90ad2d0",
+   "baby": false,
+   "label_date": "20261201",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "a06c681f-a3fd-4726-9a17-f13834d5c893",
+   "change": "new",
+   "product": "DAILY PREVENTION NOURISHING LIP BALM (AVOBENZONE, OCTISALATE, OCTOCRYLENE SUNSCREEN) GEL",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a06c681f-a3fd-4726-9a17-f13834d5c893",
+   "baby": false,
+   "label_date": "20261202",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "6182a362-903e-04a3-e063-6294a90a5873",
+   "change": "new",
+   "product": "UNSEEN SUNSCREEN INVISIBLE DARK SPOT CORRECTING SERUM SPF 60 (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) LIQUID",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6182a362-903e-04a3-e063-6294a90a5873",
+   "baby": false,
+   "label_date": "20261130",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "618552d6-ca97-3723-e063-6294a90ac4b3",
+   "change": "new",
+   "product": "SOUTH BEACH SPF LIP GLOSS VANILLA BEACH (AVOBENZONE, OCTINOXATE, OCTOCRYLENE) GEL",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=618552d6-ca97-3723-e063-6294a90ac4b3",
+   "baby": false,
+   "label_date": "20261130",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "6189f21e-e8c4-4b09-e063-6294a90a4d93",
+   "change": "new",
+   "product": "DIVE IN 5D HYALURONIC ACID SUN SERUM (AVOBENZONE, HOMOSALATE, OCTISALATE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6189f21e-e8c4-4b09-e063-6294a90a4d93",
+   "baby": false,
+   "label_date": "20261130",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "618e66b1-862e-02a3-e063-6294a90a2d4f",
+   "change": "new",
+   "product": "DIVE IN 5D HYALURONIC ACID SUNSCREEN (AVOBENZONE, HOMOSALATE, OCTISALATE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=618e66b1-862e-02a3-e063-6294a90a2d4f",
+   "baby": false,
+   "label_date": "20261201",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "85757f87-a613-4f94-8668-60c309ed1d57",
+   "change": "new",
+   "product": "SEAWEED BATH CO TROPICAL QUICK DRY SPF 50 COCONUT (HOMOSALATE, OCTOCRYLENE, OCTISALATE, AND AVOBENZONE) AEROSOL, SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=85757f87-a613-4f94-8668-60c309ed1d57",
+   "baby": false,
+   "label_date": "20261130",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "5d58c67e-cea3-1424-e063-6394a90a66cf",
+   "change": "new",
+   "product": "30 CLEAR (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5d58c67e-cea3-1424-e063-6394a90a66cf",
+   "baby": false,
+   "label_date": "20261027",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "5dbdc279-3c33-0479-e063-6394a90abbe1",
+   "change": "new",
+   "product": "POOLBAR LONDON 50 CLEAR (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5dbdc279-3c33-0479-e063-6394a90abbe1",
+   "baby": false,
+   "label_date": "20261027",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "5dd148a9-86b5-b946-e063-6394a90a510a",
+   "change": "new",
+   "product": "POOLBAR LONDON 50 ORIGINAL (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5dd148a9-86b5-b946-e063-6394a90a510a",
+   "baby": false,
+   "label_date": "20261027",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "613df6de-2784-0377-e063-6394a90a12e5",
+   "change": "new",
+   "product": "MT SOLAR MIST INVISIBLE (OCTOCRYLENE10%,OCTISALATE 5%,AVOBENZONE 3%,HOMOSALATE 0.5%,) SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=613df6de-2784-0377-e063-6394a90a12e5",
+   "baby": false,
+   "label_date": "20261127",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "5fc6d83d-6bb4-f7c6-e063-6394a90a434a",
+   "change": "new",
+   "product": "NEUTROGENA BEACH DEFENSE SUNSCREEN BROAD SPECTRUM SPF 50 COCONUT CRAZE (AVOBENZONE, HOMOSALATE, OCTISALATE, AND OCTOCRYLENE) SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5fc6d83d-6bb4-f7c6-e063-6394a90a434a",
+   "baby": false,
+   "label_date": "20261111",
+   "found_by": "unii_search"
+  },
+  {
+   "setid": "c05388dc-4282-ee79-e053-2a95a90a376a",
+   "change": "reformulated",
+   "product": "COPPERTONE KIDS SUNSCREEN SPF 50 (AVOBENZONE 3%, HOMOSALATE 10%, OCTISALATE 5%, OCTOCRYLENE 5%) SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c05388dc-4282-ee79-e053-2a95a90a376a",
+   "baby": true,
+   "added": [
+    "ISOBUTANE",
+    "ACRYLATES/OCTYLACRYLAMIDE COPOLYMER (75000 MW)"
+   ],
+   "removed": [
+    "ACRYLATES CROSSPOLYMER-6",
+    "ASCORBYL PALMITATE"
+   ],
+   "confidence": "high"
+  },
+  {
+   "setid": "166ea884-7ac9-47ad-a037-7a379f0e677e",
+   "change": "new",
+   "product": "DURVMED DURVMED BROAD SPECTRUM DEWORMER (PRAZIQUANTEL AND PYRANTEL PAMOATE) TABLET",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=166ea884-7ac9-47ad-a037-7a379f0e677e",
+   "baby": false,
+   "label_date": "20261119",
+   "found_by": "title_enumeration"
+  },
+  {
+   "setid": "0e87b791-6ac1-dd60-e063-6394a90a658c",
+   "change": "delisted",
+   "product": "ELTA MD UV AOX EYE (ZINC OXIDE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0e87b791-6ac1-dd60-e063-6394a90a658c",
+   "baby": false
+  },
+  {
+   "setid": "f1aa4a6b-3be5-4da8-93c0-f195c68da945",
+   "change": "delisted",
+   "product": "SMART CARE SPORT ULTRA SUNSCREEN SPF 50 (TITANIUM DIOXIDE, ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1aa4a6b-3be5-4da8-93c0-f195c68da945",
+   "baby": false
+  },
+  {
+   "setid": "b5939cc9-4eab-5f73-e053-2995a90a7a7b",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST2 TULUM) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5939cc9-4eab-5f73-e053-2995a90a7a7b",
+   "baby": false
+  },
+  {
+   "setid": "b594bc81-d164-bda7-e053-2995a90a69ad",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST3 BALOS) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b594bc81-d164-bda7-e053-2995a90a69ad",
+   "baby": false
+  },
+  {
+   "setid": "b594d426-a79e-19e9-e053-2995a90aa665",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST4 FORMOSA) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b594d426-a79e-19e9-e053-2995a90aa665",
+   "baby": false
+  },
+  {
+   "setid": "b595a378-3285-bea2-e053-2995a90aedbf",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST10 PORTO FERRO) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b595a378-3285-bea2-e053-2995a90aedbf",
+   "baby": false
+  },
+  {
+   "setid": "b594f910-f1bc-2bcf-e053-2995a90aebee",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST5 BOM BOM) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b594f910-f1bc-2bcf-e053-2995a90aebee",
+   "baby": false
+  },
+  {
+   "setid": "b595ca2c-177e-b357-e053-2995a90a54f6",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST13 KAMARI) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b595ca2c-177e-b357-e053-2995a90a54f6",
+   "baby": false
+  },
+  {
+   "setid": "b595bcc6-a1ab-25c9-e053-2995a90a87aa",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST12 KOKKINI) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b595bcc6-a1ab-25c9-e053-2995a90a87aa",
+   "baby": false
+  },
+  {
+   "setid": "b595b5f0-dd3d-79ef-e053-2a95a90ad9fb",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST11 MATIRA) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b595b5f0-dd3d-79ef-e053-2a95a90ad9fb",
+   "baby": false
+  },
+  {
+   "setid": "b595db16-7969-726f-e053-2995a90ab783",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST14 DOMINICA) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b595db16-7969-726f-e053-2995a90ab783",
+   "baby": false
+  },
+  {
+   "setid": "b595db16-796c-726f-e053-2995a90ab783",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST15 PORTO COVO) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b595db16-796c-726f-e053-2995a90ab783",
+   "baby": false
+  },
+  {
+   "setid": "b959e3c3-ca92-ee41-e053-2a95a90a6064",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST0.5 SKYE) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b959e3c3-ca92-ee41-e053-2a95a90a6064",
+   "baby": false
+  },
+  {
+   "setid": "b595f1e9-36f7-615d-e053-2a95a90abb1c",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST16 PAVONES) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b595f1e9-36f7-615d-e053-2a95a90abb1c",
+   "baby": false
+  },
+  {
+   "setid": "b595f875-b774-f847-e053-2995a90a2886",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST17 MIHO) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b595f875-b774-f847-e053-2995a90a2886",
+   "baby": false
+  },
+  {
+   "setid": "b97dc2ac-dd6d-403d-e053-2995a90a0d9c",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST2.5 SOMBRIO) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b97dc2ac-dd6d-403d-e053-2995a90a0d9c",
+   "baby": false
+  },
+  {
+   "setid": "b97f5589-069d-7e93-e053-2a95a90a19a9",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST6.5 KAI) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b97f5589-069d-7e93-e053-2a95a90a19a9",
+   "baby": false
+  },
+  {
+   "setid": "b97f7fe9-c06e-7c11-e053-2a95a90a6a6d",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST9.5 BAIKAL) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b97f7fe9-c06e-7c11-e053-2a95a90a6a6d",
+   "baby": false
+  },
+  {
+   "setid": "b97f7fe9-c070-7c11-e053-2a95a90a6a6d",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST11.5 MORGAT) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b97f7fe9-c070-7c11-e053-2a95a90a6a6d",
+   "baby": false
+  },
+  {
+   "setid": "b97f9d4d-6bdb-6823-e053-2995a90a5143",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST12.5 RAMLA BAY) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b97f9d4d-6bdb-6823-e053-2995a90a5143",
+   "baby": false
+  },
+  {
+   "setid": "b97fa903-4a0f-064e-e053-2a95a90a1c61",
+   "change": "delisted",
+   "product": "ILIA SUPER SERUM SKIN TINT (ST12.75 PAPAKOLEA) (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b97fa903-4a0f-064e-e053-2a95a90a1c61",
+   "baby": false
+  },
+  {
+   "setid": "3fc90114-4cdf-273e-e054-00144ff8d46c",
+   "change": "delisted",
+   "product": "MISSHA M PERFECT COVER BB SPF42 NO29 (OCTINOXATE, ZINC OXIDE, TITANIUM DIOXIDE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3fc90114-4cdf-273e-e054-00144ff8d46c",
+   "baby": false
+  },
+  {
+   "setid": "3d196cf3-eddd-21d7-e054-00144ff88e88",
+   "change": "delisted",
+   "product": "MISSHA M PERFECT COVER BB SPF42 NO23 (OCTINOXATE, ZINC OXIDE, TITANIUM DIOXIDE) CREAM MISSHA M PERFECT COVER BB SPF42 NO21 (OCTINOXATE, ZINC OXIDE, TITANIUM DIOXIDE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3d196cf3-eddd-21d7-e054-00144ff88e88",
+   "baby": false
+  },
+  {
+   "setid": "dc7913d5-58f2-3077-e053-2a95a90a1627",
+   "change": "delisted",
+   "product": "BANANA BOAT MINERAL SENSITIVE SPF 50 (TITANIUM DIOXIDE, ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc7913d5-58f2-3077-e053-2a95a90a1627",
+   "baby": false
+  },
+  {
+   "setid": "dc783438-b28f-b7f4-e053-2a95a90a3d65",
+   "change": "delisted",
+   "product": "BANANA BOAT MINERAL SENSITIVE FACE SPF50 (TITANIUM DIOXIDE, ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc783438-b28f-b7f4-e053-2a95a90a3d65",
+   "baby": false
+  },
+  {
+   "setid": "dc7701b5-0c73-b4df-e053-2a95a90a0f1b",
+   "change": "delisted",
+   "product": "BANANA BOAT KIDS MINERAL PROTECTION SPF50 (TITANIUM DIOXIDE,ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc7701b5-0c73-b4df-e053-2a95a90a0f1b",
+   "baby": true
+  },
+  {
+   "setid": "dc79790f-e2bc-5414-e053-2a95a90a9e7a",
+   "change": "delisted",
+   "product": "BANANA BOAT SPORT MINERAL SPF 50 (TITANIUM DIOXIDE, ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc79790f-e2bc-5414-e053-2a95a90a9e7a",
+   "baby": false
+  },
+  {
+   "setid": "441a46f0-ecda-4448-e054-00144ff88e88",
+   "change": "delisted",
+   "product": "BANANA BOAT (TITANIUM DIOXIDE, ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=441a46f0-ecda-4448-e054-00144ff88e88",
+   "baby": true
+  },
+  {
+   "setid": "604e7a49-7986-11ee-e053-2a91aa0a1bee",
+   "change": "delisted",
+   "product": "MISSHA M PERFECT COVER BB CREAM SPF42 (NO. 25) (ZINC OXIDE, TITANIUM DIOXIDE, OCTINOXATE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=604e7a49-7986-11ee-e053-2a91aa0a1bee",
+   "baby": false
+  },
+  {
+   "setid": "95862d15-d977-7276-e053-2995a90ab690",
+   "change": "delisted",
+   "product": "MISSHA M PERFECT COVER BB NO 31 (ZINC OXIDE, TITANIUM DIOXIDE, OCTINOXATE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95862d15-d977-7276-e053-2995a90ab690",
+   "baby": false
+  },
+  {
+   "setid": "c4e16cec-c7db-4e5e-9d05-5d7afdb79091",
+   "change": "delisted",
+   "product": "MISSHA M PERFECT COVER BB NO 27 (ZINC OXIDE, TITANIUM DIOXIDE, OCTINOXATE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c4e16cec-c7db-4e5e-9d05-5d7afdb79091",
+   "baby": false
+  },
+  {
+   "setid": "6a81522e-f4d9-4013-8563-f50f01ff6326",
+   "change": "delisted",
+   "product": "MISSHA M PERFECT COVER BB NO 23 (ZINC OXIDE, TITANIUM DIOXIDE, OCTINOXATE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6a81522e-f4d9-4013-8563-f50f01ff6326",
+   "baby": false
+  },
+  {
+   "setid": "95846b5e-5b72-26bc-e053-2a95a90ae0f7",
+   "change": "delisted",
+   "product": "MISSHA M PERFECT COVER BB NO 13 (ZINC OXIDE, TITANIUM DIOXIDE, OCTINOXATE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=95846b5e-5b72-26bc-e053-2a95a90ae0f7",
+   "baby": false
+  },
+  {
+   "setid": "4c20e273-f0c3-1f5d-e054-00144ff8d46c",
+   "change": "delisted",
+   "product": "LIGHTENING HIGH SUN PROTECTION CREAM (OCTOCRYLENE, TITANIUM DIOXIDE, AVOBENZONE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c20e273-f0c3-1f5d-e054-00144ff8d46c",
+   "baby": false
+  },
+  {
+   "setid": "1f91ba30-87b2-4bc9-bf1f-ca61ec355eb0",
+   "change": "delisted",
+   "product": "SMART CARE SPORT SUNSCREEN SPF 50 (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) AEROSOL, SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1f91ba30-87b2-4bc9-bf1f-ca61ec355eb0",
+   "baby": false
+  },
+  {
+   "setid": "b62329d7-29e9-d111-e053-2a95a90aab06",
+   "change": "delisted",
+   "product": "CARDINAL HEALTH LEADER SPORT SUNSCREEN SPF 30 (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b62329d7-29e9-d111-e053-2a95a90aab06",
+   "baby": false
+  },
+  {
+   "setid": "764401f3-4219-6e9b-e053-2991aa0a3ed2",
+   "change": "delisted",
+   "product": "BANANA BOAT (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=764401f3-4219-6e9b-e053-2991aa0a3ed2",
+   "baby": true
+  },
+  {
+   "setid": "7678467a-9da3-1b51-e053-2991aa0a568f",
+   "change": "delisted",
+   "product": "BANANA BOAT (AVOBENZONE, HOMOSALATE, OCTOCRYLENE) SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7678467a-9da3-1b51-e053-2991aa0a568f",
+   "baby": false
+  },
+  {
+   "setid": "0acd9110-4ba5-227a-e063-6294a90ad942",
+   "change": "delisted",
+   "product": "NEUTROGENA BOOST YOUR SKINS VITALS TEAM REGENERATE (AVOBENZONE, HOMOSALATE, OCTISALATE, AND OCTOCRYLENE) KIT",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0acd9110-4ba5-227a-e063-6294a90ad942",
+   "baby": false
+  },
+  {
+   "setid": "7961ff9f-75db-4977-e053-2a91aa0ae628",
+   "change": "delisted",
+   "product": "BANANA BOAT (AVOBENZONE, HOMOSALATE, OCTOCRYLENE) SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7961ff9f-75db-4977-e053-2a91aa0ae628",
+   "baby": false
+  },
+  {
+   "setid": "8a1c9a3c-394e-9122-e053-2995a90acb23",
+   "change": "delisted",
+   "product": "BANANA BOAT LIGHT AS AIR FACE SUNSCREEN UVA UVB BROAD SPECTRUM SPF 50 (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a1c9a3c-394e-9122-e053-2995a90acb23",
+   "baby": false
+  },
+  {
+   "setid": "8a21acbe-2f3d-cf78-e053-2a95a90a77f6",
+   "change": "delisted",
+   "product": "BANANA BOAT (AVOBENZONE, HOMOSALATE, OCTISALATE, OCTOCRYLENE) SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a21acbe-2f3d-cf78-e053-2a95a90a77f6",
+   "baby": false
+  },
+  {
+   "setid": "8b889b75-07ac-4276-e053-2a95a90a69c6",
+   "change": "delisted",
+   "product": "BANANA BOAT (AVOBENZONE, HOMOSALATE, OCTOCRYLENE) SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8b889b75-07ac-4276-e053-2a95a90a69c6",
+   "baby": false
+  },
+  {
+   "setid": "9751a700-5d51-357b-e053-2a95a90af66c",
+   "change": "delisted",
+   "product": "BANANA BOAT ULTRA SPORT SUNSCREEN BROAD SPECTRUM SPF 15 (AVOBENZONE,HOMOSALATE,OCTISALATE,OCTOCRYLENE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9751a700-5d51-357b-e053-2a95a90af66c",
+   "baby": false
+  },
+  {
+   "setid": "dc757b03-7e7d-b362-e053-2a95a90a8446",
+   "change": "delisted",
+   "product": "BANANA BOAT SPORT ULTRA FACE SPF30 (AVOBENZONE,HOMOSALATE,OCTISALATE,OCTOCRYLENE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc757b03-7e7d-b362-e053-2a95a90a8446",
+   "baby": false
+  },
+  {
+   "setid": "e53509bf-6bb7-2db7-e053-2a95a90aae18",
+   "change": "delisted",
+   "product": "BANANA BOAT PROTECTION PLUS VITAMINS SUNSCREEN UVA/UVB BORAD SPECTRUM SPF 30 (AVOBENZONE,HOMOSALATE,OCTISALATE,OCTOCRYLENE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e53509bf-6bb7-2db7-e053-2a95a90aae18",
+   "baby": false
+  },
+  {
+   "setid": "e5f9d56d-a80e-221c-e053-2a95a90aae92",
+   "change": "delisted",
+   "product": "BANANA BOAT PROTECTION PLUS VITAMINS SUNSCREEN UVA/UVB BORAD SPECTRUM SPF 30 (AVOBENZONE,HOMOSALATE,OCTISALATE,OCTOCRYLENE) AEROSOL, SPRAY",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e5f9d56d-a80e-221c-e053-2a95a90aae92",
+   "baby": false
+  },
+  {
+   "setid": "864a372c-f3ce-42cd-a600-09ea3a176efd",
+   "change": "delisted",
+   "product": "BULLET LINE (LIP BALM SPF 15) STICK",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=864a372c-f3ce-42cd-a600-09ea3a176efd",
+   "baby": false
+  },
+  {
+   "setid": "29445885-f466-46fb-bbc9-6c9d8e250c25",
+   "change": "delisted",
+   "product": "NO7 LIFT AND LUMINATE TRIPLE ACTION DAY CREAM SPF 30 (AVOBENZONE,OCTISALATE, OCTOCRYLENE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=29445885-f466-46fb-bbc9-6c9d8e250c25",
+   "baby": false
+  },
+  {
+   "setid": "c32e790c-1369-1dcc-e053-2995a90ab602",
+   "change": "delisted",
+   "product": "TROPICAL SUNSCREEN LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c32e790c-1369-1dcc-e053-2995a90ab602",
+   "baby": false
+  },
+  {
+   "setid": "1c4a6ee0-5a44-49ba-b050-fbbebc19c591",
+   "change": "delisted",
+   "product": "NO7 LIFT AND LUMINATE TRIPLE ACTION FRAGRANCE FREE DAY CREAM SPF 30 (AVOBENZONE, OCTISALATE, OCTOCRYLENE) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c4a6ee0-5a44-49ba-b050-fbbebc19c591",
+   "baby": false
+  },
+  {
+   "setid": "4cdf676e-9558-4006-9294-9f13003857d5",
+   "change": "delisted",
+   "product": "NATURAL MINERAL FORMULA (ZINC OXIDE) LOTION",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4cdf676e-9558-4006-9294-9f13003857d5",
+   "baby": false
+  },
+  {
+   "setid": "efa5c501-273c-5e97-e053-2995a90a865b",
+   "change": "delisted",
+   "product": "BOB KIDS SUN BALM SPF 40 (ZINC OXIDE 23%) CREAM",
+   "dailymed": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=efa5c501-273c-5e97-e053-2995a90a865b",
+   "baby": true
+  }
+ ],
+ "printed_list_changes": [],
+ "needs_transcription": [
+  {
+   "setid": "0d82121d-1dc2-cd99-e063-6394a90aa766",
+   "title": "ATTITUDE SUNLY KIDS MINERAL SUNSCREEN STICK UNSCENTED SPF 30 (ZINC OXIDE) STICK [9055-7588 QUEBEC INC. DBA ATTITUDE]",
+   "why": "label image changed since transcription"
+  },
+  {
+   "setid": "0d85b0a1-3705-2829-e063-6394a90a0ed7",
+   "title": "ATTITUDE SUNLY TINTED MINERAL SUNSCREEN FACE STICK UNSCENTED SPF 30 (ZINC OXIDE) STICK [9055-7588 QUEBEC INC. DBA ATTITUDE]",
+   "why": "label image changed since transcription"
+  },
+  {
+   "setid": "5d233008-96a5-44e6-e063-6294a90a9aaa",
+   "title": "ORGANIC KIDS SUNSCREEN (ZINC OXIDE SUNSCREEN) CREAM [VEGANIC SKN LIMITED]",
+   "why": "image-only list not transcribed yet"
+  },
+  {
+   "setid": "60b814fc-4e93-abe3-e063-6294a90aeb2a",
+   "title": "COPPERTONE KIDS SPORT SUNSCREEN SPF 50 (AVOBENZONE 3%, HOMOSALATE 10%, OCTISALATE 5%, OCTOCRYLENE 5%) SPRAY [BEIERSDORF INC]",
+   "why": "image-only list not transcribed yet"
+  },
+  {
+   "setid": "60f49bd8-95c4-88a1-e063-6294a90a88e1",
+   "title": "ATTITUDE SUNLY KIDS MINERAL SUNSCREEN STICK SPF 50 UNSCENTED (ZINC OXIDE) STICK [9055-7588 QU&EACUTE;BEC INC. DBA ATTITUDE]",
+   "why": "image-only list not transcribed yet"
+  },
+  {
+   "setid": "c05388dc-4282-ee79-e053-2a95a90a376a",
+   "title": "COPPERTONE KIDS SUNSCREEN SPF 50 (AVOBENZONE 3%, HOMOSALATE 10%, OCTISALATE 5%, OCTOCRYLENE 5%) SPRAY [BEIERSDORF INC.]",
+   "why": "label image changed since transcription"
+  }
+ ]
+}

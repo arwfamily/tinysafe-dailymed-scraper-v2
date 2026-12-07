@@ -1021,6 +1021,16 @@
    }
   ]
  },
+ "60f49bd8-95c4-88a1-e063-6294a90a88e1": {
+  "title": "ATTITUDE SUNLY KIDS MINERAL SUNSCREEN STICK SPF 50 UNSCENTED (ZINC OXIDE) STICK [9055-7588 QU&EACUTE;BEC INC. DBA ATTITUDE]",
+  "spl_version": "1",
+  "images": [
+   {
+    "name": "16511-01.jpg",
+    "sha1_original": "82e6d090bf883bcc689b8653ddbfed0d0bdec9fe"
+   }
+  ]
+ },
  "61fc5ec4-094c-f4c9-e053-2a91aa0aab29": {
   "title": "J0832212 JASON KIDS SUNSCREEN SPF45 (HOMOSALATE, OCTYL SALICYLATE, OCTOCRYLENE, AVOBENZONE) LOTION [THE HAIN CELESTIAL GROUP, INC.]",
   "spl_version": "4",
@@ -1615,15 +1625,11 @@
  },
  "c05388dc-4282-ee79-e053-2a95a90a376a": {
   "title": "COPPERTONE KIDS SUNSCREEN SPF 50 (AVOBENZONE 3%, HOMOSALATE 10%, OCTISALATE 5%, OCTOCRYLENE 5%) SPRAY [BEIERSDORF INC.]",
-  "spl_version": "5",
+  "spl_version": "6",
   "images": [
    {
-    "name": "Kids Spray Moana.jpg",
-    "sha1_original": "800c32470f2aafb8082a246ae7a77714ab701df3"
-   },
-   {
-    "name": "Kids Spray SPF 50.jpg",
-    "sha1_original": "ef5e045671f33a183e8d21fe3d0260727a11dc2e"
+    "name": "072140038199_CP KIDS (Sport) TWN PCK SPF50 312G 5.5OZ SprayLowRes.jpg",
+    "sha1_original": "9a10bd9941b4c2be4cb5f86af87915b91a5334d4"
    }
   ]
  },
@@ -1973,11 +1979,15 @@
  },
  "e1f4208b-3f24-4e01-b53f-c1778ea5c1b3": {
   "title": "GARNIER OMBRELLE SPF 60 UVA UVB KIDS WET N PROTECT SUNSCREEN PROTECTION EVEN ON WET SKIN HYPOALLERGENIC WATER/SWEAT RESISTANT 80 MINUTES QUICK ABSORPTION (HOMOSALATE, OCTOCRYLENE, OXYBENZONE, OCTISALATE, AVOBENZONE AND DROMETRIZOLE TRISILOXANE) LOTION [L'OREAL USA PRODUCTS INC]",
-  "spl_version": "6",
+  "spl_version": "7",
   "images": [
    {
-    "name": "Garnier Ombrelle SPF 60 Kids Wet'N Protect Sunscreen Lotion.jpg",
+    "name": "200mL.jpg",
     "sha1_original": "9604fcec78e364455eb062bbb1bb537670cb9e81"
+   },
+   {
+    "name": "300mL.jpg",
+    "sha1_original": "14c905f602cdf6e2a9fd11c0f0b5b938341569b2"
    }
   ]
  },
