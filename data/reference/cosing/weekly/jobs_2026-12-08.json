@@ -1,0 +1,162 @@
+{
+ "CRATAEGUS OXYACANTHA EXTRACT": {
+  "inci": "CRATAEGUS OXYACANTHA EXTRACT",
+  "job": "skin_conditioning",
+  "secondary": null,
+  "override": false,
+  "reason": "",
+  "confidence": "high",
+  "read_b": {
+   "inci": "CRATAEGUS OXYACANTHA EXTRACT",
+   "job": "skin_conditioning",
+   "secondary": null,
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "POLYACRYLATE-1 CROSSPOLYMER": {
+  "inci": "POLYACRYLATE-1 CROSSPOLYMER",
+  "job": "film_former",
+  "secondary": "thickener",
+  "override": false,
+  "reason": "",
+  "confidence": "low",
+  "read_b": {
+   "inci": "POLYACRYLATE-1 CROSSPOLYMER",
+   "job": "film_former",
+   "secondary": "thickener",
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "MYRISTOYL OCTAPEPTIDE-1": {
+  "inci": "MYRISTOYL OCTAPEPTIDE-1",
+  "job": "skin_conditioning",
+  "secondary": null,
+  "override": false,
+  "reason": "",
+  "confidence": "high",
+  "read_b": {
+   "inci": "MYRISTOYL OCTAPEPTIDE-1",
+   "job": "skin_conditioning",
+   "secondary": null,
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "SARCOTHALIA CIRCUMCINCTA": {
+  "inci": "SARCOTHALIA CIRCUMCINCTA",
+  "job": "skin_conditioning",
+  "secondary": null,
+  "override": false,
+  "reason": "",
+  "confidence": "low",
+  "read_b": {
+   "inci": "SARCOTHALIA CIRCUMCINCTA",
+   "job": "skin_conditioning",
+   "secondary": null,
+   "override": false,
+   "reason": "Seaweed; plants are never skin_protecting; CosIng lists skin conditioning - humectant",
+   "confidence": "low"
+  }
+ },
+ "RIBES NIGRUM FRUIT EXTRACT": {
+  "inci": "RIBES NIGRUM FRUIT EXTRACT",
+  "job": "skin_conditioning",
+  "secondary": null,
+  "override": false,
+  "reason": "",
+  "confidence": "high",
+  "read_b": {
+   "inci": "RIBES NIGRUM FRUIT EXTRACT",
+   "job": "skin_conditioning",
+   "secondary": null,
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "DECYL COCOATE": {
+  "inci": "DECYL COCOATE",
+  "job": "emollient",
+  "secondary": null,
+  "override": false,
+  "reason": "",
+  "confidence": "high",
+  "read_b": {
+   "inci": "DECYL COCOATE",
+   "job": "emollient",
+   "secondary": null,
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "COLLOIDAL DIAMOND": {
+  "inci": "COLLOIDAL DIAMOND",
+  "job": "skin_protecting",
+  "secondary": null,
+  "override": false,
+  "reason": "",
+  "confidence": "low",
+  "read_b": {
+   "inci": "COLLOIDAL DIAMOND",
+   "job": "skin_protecting",
+   "secondary": null,
+   "override": false,
+   "reason": "Only CosIng function; marketing-type mineral powder",
+   "confidence": "low"
+  }
+ },
+ "PEG-9 STEARATE": {
+  "inci": "PEG-9 STEARATE",
+  "job": "emulsifier",
+  "secondary": null,
+  "override": false,
+  "reason": "",
+  "confidence": "high",
+  "read_b": {
+   "inci": "PEG-9 STEARATE",
+   "job": "emulsifier",
+   "secondary": null,
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "MYRISTOYL TETRAPEPTIDE-4": {
+  "inci": "MYRISTOYL TETRAPEPTIDE-4",
+  "job": "skin_conditioning",
+  "secondary": null,
+  "override": false,
+  "reason": "",
+  "confidence": "high",
+  "read_b": {
+   "inci": "MYRISTOYL TETRAPEPTIDE-4",
+   "job": "skin_conditioning",
+   "secondary": null,
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "POLYSILICONE-1 CROSSPOLYMER": {
+  "inci": "POLYSILICONE-1 CROSSPOLYMER",
+  "job": "thickener",
+  "secondary": "slip",
+  "override": false,
+  "reason": "",
+  "confidence": "low",
+  "read_b": {
+   "inci": "POLYSILICONE-1 CROSSPOLYMER",
+   "job": "thickener",
+   "secondary": "slip",
+   "override": false,
+   "reason": "Silicone elastomer gel: viscosity plus silky feel",
+   "confidence": "low"
+  }
+ }
+}

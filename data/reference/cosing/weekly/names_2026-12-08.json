@@ -1,0 +1,238 @@
+{
+ "accepted": {
+  "Myristoyl Octapeptide-2": {
+   "name": "Myristoyl Octapeptide-2",
+   "kind": "NO_COSING",
+   "inci": null,
+   "plant": null,
+   "category": "skin conditioning",
+   "confidence": "high",
+   "note": "Acylated peptide; CosIng has OCTAPEPTIDE-2 and MYRISTOYL OCTAPEPTIDE-1/-31 but not this one",
+   "read_b": {
+    "name": "Myristoyl Octapeptide-2",
+    "kind": "NO_COSING",
+    "inci": null,
+    "plant": null,
+    "category": "skin conditioning",
+    "confidence": "high",
+    "note": "Peptide; CosIng has OCTAPEPTIDE-2 and MYRISTOYL OCTAPEPTIDE-1/-31 but not the myristoyl ester of octapeptide-2"
+   }
+  },
+  "EDTA PEG-7 trimethylolpropane coconut ether": {
+   "name": "EDTA PEG-7 trimethylolpropane coconut ether",
+   "kind": "NOT_INGREDIENT",
+   "inci": null,
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Two ingredients run together (EDTA + PEG-7 TRIMETHYLOLPROPANE COCONUT ETHER)",
+   "read_b": {
+    "name": "EDTA PEG-7 trimethylolpropane coconut ether",
+    "kind": "NOT_INGREDIENT",
+    "inci": null,
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Two ingredients run together (an EDTA salt + PEG-7 TRIMETHYLOLPROPANE COCONUT ETHER)"
+   }
+  },
+  "polyacrulate crosspolymer-6 hydroxyethyl acrylate/sodium acryloyldimethyl taurate copolymer": {
+   "name": "polyacrulate crosspolymer-6 hydroxyethyl acrylate/sodium acryloyldimethyl taurate copolymer",
+   "kind": "NOT_INGREDIENT",
+   "inci": null,
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Two ingredients run together (POLYACRYLATE CROSSPOLYMER-6 + HYDROXYETHYL ACRYLATE/SODIUM ACRYLOYLDIMETHYL TAURATE COPOLYMER)",
+   "read_b": {
+    "name": "polyacrulate crosspolymer-6 hydroxyethyl acrylate/sodium acryloyldimethyl taurate copolymer",
+    "kind": "NOT_INGREDIENT",
+    "inci": null,
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Two polymers run together (POLYACRYLATE CROSSPOLYMER-6 + HYDROXYETHYL ACRYLATE/SODIUM ACRYLOYLDIMETHYL TAURATE COPOLYMER)"
+   }
+  },
+  "Polyglyceryl-6": {
+   "name": "Polyglyceryl-6",
+   "kind": "NOT_INGREDIENT",
+   "inci": null,
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Fragment of a polyglyceryl-6 ester name; not a complete INCI",
+   "read_b": {
+    "name": "Polyglyceryl-6",
+    "kind": "NOT_INGREDIENT",
+    "inci": null,
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Fragment of a polyglyceryl-6 ester name; ester part missing"
+   }
+  },
+  "Diisoproyl Adipate": {
+   "name": "Diisoproyl Adipate",
+   "kind": "INCI",
+   "inci": "DIISOPROPYL ADIPATE",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Typo",
+   "read_b": {
+    "name": "Diisoproyl Adipate",
+    "kind": "INCI",
+    "inci": "DIISOPROPYL ADIPATE",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Typo"
+   }
+  },
+  "Polyglycerol-3 Distearate": {
+   "name": "Polyglycerol-3 Distearate",
+   "kind": "INCI",
+   "inci": "POLYGLYCERYL-3 DISTEARATE",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Polyglycerol = polyglyceryl wording",
+   "read_b": {
+    "name": "Polyglycerol-3 Distearate",
+    "kind": "INCI",
+    "inci": "POLYGLYCERYL-3 DISTEARATE",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Polyglycerol vs polyglyceryl wording"
+   }
+  },
+  "Heliotrope": {
+   "name": "Heliotrope",
+   "kind": "NO_COSING",
+   "inci": null,
+   "plant": null,
+   "category": "fragrance",
+   "confidence": "low",
+   "note": "Likely a fragrance note name; no Heliotropium entry in CosIng; not necessarily HELIOTROPINE",
+   "read_b": {
+    "name": "Heliotrope",
+    "kind": "NO_COSING",
+    "inci": null,
+    "plant": null,
+    "category": "fragrance",
+    "confidence": "low",
+    "note": "Likely a heliotrope scent note; could be HELIOTROPINE (piperonal) or Heliotropium plant material, not certain"
+   }
+  },
+  "N6w Water": {
+   "name": "N6w Water",
+   "kind": "NOT_INGREDIENT",
+   "inci": null,
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Garbled OCR text, cannot identify",
+   "read_b": {
+    "name": "N6w Water",
+    "kind": "NOT_INGREDIENT",
+    "inci": null,
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "OCR garbage / marketing text"
+   }
+  },
+  "Organic Peppermint Oil": {
+   "name": "Organic Peppermint Oil",
+   "kind": "INCI",
+   "inci": "MENTHA PIPERITA (PEPPERMINT) OIL",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Peppermint oil; 'organic' ignored",
+   "read_b": {
+    "name": "Organic Peppermint Oil",
+    "kind": "INCI",
+    "inci": "MENTHA PIPERITA (PEPPERMINT) OIL",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Common name; 'organic' ignored"
+   }
+  },
+  "Sesquioleate": {
+   "name": "Sesquioleate",
+   "kind": "NOT_INGREDIENT",
+   "inci": null,
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Fragment of e.g. SORBITAN SESQUIOLEATE; several candidates",
+   "read_b": {
+    "name": "Sesquioleate",
+    "kind": "NOT_INGREDIENT",
+    "inci": null,
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Fragment (e.g. of SORBITAN SESQUIOLEATE); base missing"
+   }
+  },
+  "Ceteareth-25,1,2-Hexanediol": {
+   "name": "Ceteareth-25,1,2-Hexanediol",
+   "kind": "NOT_INGREDIENT",
+   "inci": null,
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Two ingredients run together (CETEARETH-25 + 1,2-HEXANEDIOL)",
+   "read_b": {
+    "name": "Ceteareth-25,1,2-Hexanediol",
+    "kind": "NOT_INGREDIENT",
+    "inci": null,
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Two ingredients run together (CETEARETH-25 + 1,2-HEXANEDIOL)"
+   }
+  },
+  "Ethyhexyl Cocoate": {
+   "name": "Ethyhexyl Cocoate",
+   "kind": "INCI",
+   "inci": "ETHYLHEXYL COCOATE",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Typo",
+   "read_b": {
+    "name": "Ethyhexyl Cocoate",
+    "kind": "INCI",
+    "inci": "ETHYLHEXYL COCOATE",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Typo"
+   }
+  },
+  "Thobroma Cacao (cocoa) Seed Butter": {
+   "name": "Thobroma Cacao (cocoa) Seed Butter",
+   "kind": "INCI",
+   "inci": "THEOBROMA CACAO SEED BUTTER",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Typo of Theobroma; readers chose the EU and US names of the same CosIng record",
+   "read_b": {
+    "name": "Thobroma Cacao (cocoa) Seed Butter",
+    "kind": "INCI",
+    "inci": "THEOBROMA CACAO (COCOA) SEED BUTTER",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Typo"
+   }
+  }
+ }
+}
