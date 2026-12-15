@@ -1,0 +1,50 @@
+{
+ "NICOTINAMIDE MONONUCLEOTIDE": {
+  "inci": "NICOTINAMIDE MONONUCLEOTIDE",
+  "job": "antioxidant",
+  "secondary": "skin_conditioning",
+  "override": false,
+  "reason": "Only CosIng function; also used as a general skin-conditioning active (niacinamide relative)",
+  "confidence": "low",
+  "read_b": {
+   "inci": "NICOTINAMIDE MONONUCLEOTIDE",
+   "job": "antioxidant",
+   "secondary": "skin_conditioning",
+   "override": false,
+   "reason": "Only CosIng function; in practice a niacinamide-related skin-care active, so some would call it skin conditioning",
+   "confidence": "low"
+  }
+ },
+ "HYDROLYZED PLUKENETIA VOLUBILIS SEED EXTRACT": {
+  "inci": "HYDROLYZED PLUKENETIA VOLUBILIS SEED EXTRACT",
+  "job": "skin_conditioning",
+  "secondary": "film_former",
+  "override": false,
+  "reason": "",
+  "confidence": "high",
+  "read_b": {
+   "inci": "HYDROLYZED PLUKENETIA VOLUBILIS SEED EXTRACT",
+   "job": "skin_conditioning",
+   "secondary": "film_former",
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "LIPPIA CITRODORA LEAF EXTRACT": {
+  "inci": "LIPPIA CITRODORA LEAF EXTRACT",
+  "job": "skin_conditioning",
+  "secondary": null,
+  "override": true,
+  "reason": "CosIng lists only astringent and perfuming; this is a leaf extract, not the essential oil, used as a botanical skin conditioner",
+  "confidence": "high",
+  "read_b": {
+   "inci": "LIPPIA CITRODORA LEAF EXTRACT",
+   "job": "skin_conditioning",
+   "secondary": null,
+   "override": true,
+   "reason": "CosIng lists only astringent and perfuming; this is a leaf extract, not the essential oil, and is used as a general skin-conditioning botanical",
+   "confidence": "high"
+  }
+ }
+}

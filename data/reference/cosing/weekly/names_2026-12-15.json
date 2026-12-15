@@ -1,0 +1,328 @@
+{
+ "accepted": {
+  "PERFLUOROOCTYL TRIETHOXYSILANE": {
+   "name": "PERFLUOROOCTYL TRIETHOXYSILANE",
+   "kind": "NO_COSING",
+   "inci": null,
+   "plant": null,
+   "category": "other",
+   "confidence": "low",
+   "note": "Pigment surface treatment (fluorinated silane). CosIng only has PERFLUOROOCTYLETHYL TRIETHOXYSILANE, which may be a different chain length; not mapped",
+   "read_b": {
+    "name": "PERFLUOROOCTYL TRIETHOXYSILANE",
+    "kind": "NO_COSING",
+    "inci": null,
+    "plant": null,
+    "category": "other",
+    "confidence": "low",
+    "note": "Surface-treatment silane. Ambiguous between PERFLUOROHEXYLETHYL TRIETHOXYSILANE (C6F13) and PERFLUOROOCTYLETHYL TRIETHOXYSILANE (C8F17), so neither assumed"
+   }
+  },
+  "acohol denat": {
+   "name": "acohol denat",
+   "kind": "INCI",
+   "inci": "ALCOHOL DENAT.",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "typo: acohol",
+   "read_b": {
+    "name": "acohol denat",
+    "kind": "INCI",
+    "inci": "ALCOHOL DENAT.",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "typo"
+   }
+  },
+  "Calendula Officinalis (Green Tea) Leaf Extract": {
+   "name": "Calendula Officinalis (Green Tea) Leaf Extract",
+   "kind": "NOT_INGREDIENT",
+   "inci": null,
+   "plant": null,
+   "category": null,
+   "confidence": "low",
+   "note": "Contradictory: Calendula officinalis is not green tea; looks like two ingredients run together",
+   "read_b": {
+    "name": "Calendula Officinalis (Green Tea) Leaf Extract",
+    "kind": "NOT_INGREDIENT",
+    "inci": null,
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Two plants run together (calendula / green tea); cannot tell which is meant"
+   }
+  },
+  "BENZIMIDAZOLE": {
+   "name": "BENZIMIDAZOLE",
+   "kind": "INCI",
+   "inci": "BENZIMIDAZOLE",
+   "plant": null,
+   "category": null,
+   "confidence": "low",
+   "note": "Exact CosIng entry, but on a sunscreen label may be a fragment of phenylbenzimidazole sulfonic acid",
+   "read_b": {
+    "name": "BENZIMIDAZOLE",
+    "kind": "INCI",
+    "inci": "BENZIMIDAZOLE",
+    "plant": null,
+    "category": null,
+    "confidence": "low",
+    "note": "Exact name exists, but on a sunscreen label it may be a piece of phenylbenzimidazole sulfonic acid"
+   }
+  },
+  "SIMMONDSIA CHINSIS (JOJOBA) SEED OIL": {
+   "name": "SIMMONDSIA CHINSIS (JOJOBA) SEED OIL",
+   "kind": "INCI",
+   "inci": "SIMMONDSIA CHINENSIS (JOJOBA) SEED OIL",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "typo: chinsis",
+   "read_b": {
+    "name": "SIMMONDSIA CHINSIS (JOJOBA) SEED OIL",
+    "kind": "INCI",
+    "inci": "SIMMONDSIA CHINENSIS (JOJOBA) SEED OIL",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "typo"
+   }
+  },
+  "Butylene GlycoI": {
+   "name": "Butylene GlycoI",
+   "kind": "INCI",
+   "inci": "BUTYLENE GLYCOL",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "OCR: capital I for l",
+   "read_b": {
+    "name": "Butylene GlycoI",
+    "kind": "INCI",
+    "inci": "BUTYLENE GLYCOL",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "OCR: capital I for l"
+   }
+  },
+  "Candida/Garcinia Cambogia Ferment": {
+   "name": "Candida/Garcinia Cambogia Ferment",
+   "kind": "INCI",
+   "inci": "CANDIDA/GARCINIA CAMBOGIA FERMENT",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "exact entry",
+   "read_b": {
+    "name": "Candida/Garcinia Cambogia Ferment",
+    "kind": "INCI",
+    "inci": "CANDIDA/GARCINIA CAMBOGIA FERMENT",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "exact"
+   }
+  },
+  "GANODERMA LUCIDUM STEM": {
+   "name": "GANODERMA LUCIDUM STEM",
+   "kind": "PLANT",
+   "inci": null,
+   "plant": "Ganoderma lucidum",
+   "category": null,
+   "confidence": "high",
+   "note": "Fungus stem; CosIng has both stem extract and stem powder, preparation not stated",
+   "read_b": {
+    "name": "GANODERMA LUCIDUM STEM",
+    "kind": "PLANT",
+    "inci": null,
+    "plant": "Ganoderma lucidum",
+    "category": null,
+    "confidence": "high",
+    "note": "Fungus stem; preparation not stated (CosIng has both STEM EXTRACT and STEM POWDER)"
+   }
+  },
+  "STEARYL ACRYLATE POLYMER (110000 MW)": {
+   "name": "STEARYL ACRYLATE POLYMER (110000 MW)",
+   "kind": "NO_COSING",
+   "inci": null,
+   "plant": null,
+   "category": "film former",
+   "confidence": "high",
+   "note": "Stearyl acrylate homopolymer; CosIng only has copolymers and Poly C10-30 Alkyl Acrylate, not the same",
+   "read_b": {
+    "name": "STEARYL ACRYLATE POLYMER (110000 MW)",
+    "kind": "NO_COSING",
+    "inci": null,
+    "plant": null,
+    "category": "film former",
+    "confidence": "high",
+    "note": "Stearyl acrylate homopolymer; CosIng has only copolymers and the methacrylate"
+   }
+  },
+  "DEHYDRATED ALCOHOL": {
+   "name": "DEHYDRATED ALCOHOL",
+   "kind": "INCI",
+   "inci": "ALCOHOL",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "USP name for anhydrous ethanol",
+   "read_b": {
+    "name": "DEHYDRATED ALCOHOL",
+    "kind": "INCI",
+    "inci": "ALCOHOL",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "USP name for anhydrous ethanol; not denatured"
+   }
+  },
+  "Karanja Seed Extract": {
+   "name": "Karanja Seed Extract",
+   "kind": "INCI",
+   "inci": "PONGAMIA PINNATA SEED EXTRACT",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "karanja = Pongamia pinnata (syn. P. glabra)",
+   "read_b": {
+    "name": "Karanja Seed Extract",
+    "kind": "INCI",
+    "inci": "PONGAMIA PINNATA SEED EXTRACT",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "karanja = Pongamia pinnata (syn. P. glabra)"
+   }
+  },
+  "Kakadu Plum Seed Oil": {
+   "name": "Kakadu Plum Seed Oil",
+   "kind": "INCI",
+   "inci": "TERMINALIA FERDINANDIANA SEED OIL",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "kakadu plum = Terminalia ferdinandiana",
+   "read_b": {
+    "name": "Kakadu Plum Seed Oil",
+    "kind": "INCI",
+    "inci": "TERMINALIA FERDINANDIANA SEED OIL",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Kakadu plum = Terminalia ferdinandiana"
+   }
+  },
+  "Organic Sea Buckthorn Seed Oil": {
+   "name": "Organic Sea Buckthorn Seed Oil",
+   "kind": "INCI",
+   "inci": "HIPPOPHAE RHAMNOIDES SEED OIL",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "sea buckthorn",
+   "read_b": {
+    "name": "Organic Sea Buckthorn Seed Oil",
+    "kind": "INCI",
+    "inci": "HIPPOPHAE RHAMNOIDES SEED OIL",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "common name"
+   }
+  },
+  "Organic Moringa Seed Oil": {
+   "name": "Organic Moringa Seed Oil",
+   "kind": "INCI",
+   "inci": "MORINGA OLEIFERA SEED OIL",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "moringa in commerce = M. oleifera",
+   "read_b": {
+    "name": "Organic Moringa Seed Oil",
+    "kind": "INCI",
+    "inci": "MORINGA OLEIFERA SEED OIL",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "common name; M. oleifera is the usual commercial species"
+   }
+  },
+  "Green Algae Extract": {
+   "name": "Green Algae Extract",
+   "kind": "PLANT",
+   "inci": null,
+   "plant": "green algae",
+   "category": null,
+   "confidence": "low",
+   "note": "Species not stated; many green algae have their own INCI",
+   "read_b": {
+    "name": "Green Algae Extract",
+    "kind": "PLANT",
+    "inci": null,
+    "plant": "Green algae",
+    "category": null,
+    "confidence": "low",
+    "note": "Species not stated"
+   }
+  },
+  "Organic Borage Seed Oil": {
+   "name": "Organic Borage Seed Oil",
+   "kind": "INCI",
+   "inci": "BORAGO OFFICINALIS SEED OIL",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "borage",
+   "read_b": {
+    "name": "Organic Borage Seed Oil",
+    "kind": "INCI",
+    "inci": "BORAGO OFFICINALIS SEED OIL",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "common name"
+   }
+  },
+  "Camellia Sinesis (Green Tea) Leaf Extract": {
+   "name": "Camellia Sinesis (Green Tea) Leaf Extract",
+   "kind": "INCI",
+   "inci": "CAMELLIA SINENSIS LEAF EXTRACT",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "typo: sinesis",
+   "read_b": {
+    "name": "Camellia Sinesis (Green Tea) Leaf Extract",
+    "kind": "INCI",
+    "inci": "CAMELLIA SINENSIS LEAF EXTRACT",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "typo"
+   }
+  },
+  "PEG-0 Dimethicone": {
+   "name": "PEG-0 Dimethicone",
+   "kind": "INCI",
+   "inci": "PEG-10 DIMETHICONE",
+   "plant": null,
+   "category": null,
+   "confidence": "low",
+   "note": "PEG-0 does not exist; probably PEG-10 with a dropped digit, but another grade is possible",
+   "read_b": {
+    "name": "PEG-0 Dimethicone",
+    "kind": "INCI",
+    "inci": "PEG-10 DIMETHICONE",
+    "plant": null,
+    "category": null,
+    "confidence": "low",
+    "note": "PEG-0 does not exist; probably PEG-10 with the 1 dropped, but another PEG number is possible"
+   }
+  }
+ }
+}
