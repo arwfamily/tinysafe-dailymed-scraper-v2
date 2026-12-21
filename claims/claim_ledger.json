@@ -682,10 +682,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-titanium-dioxide",
@@ -705,10 +705,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-bemotrizinol",
@@ -728,10 +728,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-avobenzone",
@@ -751,10 +751,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-oxybenzone",
@@ -774,10 +774,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-octinoxate",
@@ -797,10 +797,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-homosalate",
@@ -820,10 +820,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-octisalate",
@@ -843,10 +843,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-octocrylene",
@@ -866,10 +866,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-ensulizole",
@@ -889,10 +889,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-meradimate",
@@ -912,10 +912,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-dioxybenzone",
@@ -935,10 +935,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-sulisobenzone",
@@ -958,10 +958,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-cinoxate",
@@ -981,10 +981,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-padimate-o",
@@ -1004,10 +1004,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-paba",
@@ -1027,10 +1027,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-trolamine-salicylate",
@@ -1050,10 +1050,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-ecamsule",
@@ -1073,10 +1073,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-drometrizole-trisiloxane",
@@ -1096,10 +1096,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-ACTIVE-ethylhexyl-triazone",
@@ -1119,10 +1119,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-FDA-MORE-DATA",
@@ -1150,10 +1150,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-HOMOSALATE-EU",
@@ -1230,10 +1230,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-SAME-LIST",
@@ -2979,6 +2979,10 @@
                 "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=52f818f4-8485-b228-e063-6294a90a9fe3"
               ],
               [
+                "DAILY PROTECTION MINERAL SUNSCREEN (ZINC OXIDE) CREAM [SKIN MAGICIAN INC.]",
+                "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60ca01ee-6fe6-abaa-e063-6394a90a1c9a"
+              ],
+              [
                 "CLOVE HILL ACNE SAFE MINERAL SUNSCREEN SPF 40 (ZINC OXIDE) CREAM [CLOVE HILL LLC]",
                 "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a06e6393-13c5-48b9-909a-3bdf7d58cad3"
               ],
@@ -3186,10 +3190,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py (same_list_printed)",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-MINERAL-ZNO",
@@ -3209,10 +3213,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-HIDDEN-UV",
@@ -3233,10 +3237,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py + scripts/classify.py (two-tier absorber list)",
-      "verified_date": "2026-12-15",
+      "verified_date": "2026-12-21",
       "superseded_by": "US-BABY-BOOSTERS"
     },
     {
@@ -3262,10 +3266,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py (where_listed)",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-BOOSTERS",
@@ -4636,10 +4640,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py (BOOSTERS, full_ingredient_text)",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-EU-BANNED-PRESERVATIVES",
@@ -4922,10 +4926,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py (EU_BANNED, where_listed)",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-HAWAII",
@@ -4965,6 +4969,14 @@
           "url": "https://www.legiscan.com/HI/text/SB2571/2018"
         },
         "formulas": [
+          {
+            "title": "COPPERTONE KIDS TEAR FREE MINERAL SUNSCREEN SPF 50 (OCTINOXATE 7.5%, OCTISALATE 5%, ZINC OXIDE 14.5%) LOTION [BEIERSDORF INC]",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c054fd86-b0d9-24fc-e053-2a95a90aea2c",
+            "filters": [
+              "octinoxate"
+            ],
+            "label_date": "2026-12-09"
+          },
           {
             "title": "COPPERTONE KIDS SUNSCREEN SPF 70 (AVOBENZONE 3%, HOMOSALATE 13%, OCTISALATE 5%, OCTOCRYLENE 10%, OXYBENZONE 6%) LOTION [BEIERSDORF INC]",
             "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0552256-d8cb-5473-e053-2995a90ad0d5",
@@ -5030,14 +5042,6 @@
               "oxybenzone"
             ],
             "label_date": "2026-04-09"
-          },
-          {
-            "title": "COPPERTONE KIDS TEAR FREE MINERAL SUNSCREEN SPF 50 (OCTINOXATE 7.5%, OCTISALATE 5%, ZINC OXIDE 14.5%) LOTION [BEIERSDORF INC]",
-            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c054fd86-b0d9-24fc-e053-2a95a90aea2c",
-            "filters": [
-              "octinoxate"
-            ],
-            "label_date": "2025-12-31"
           },
           {
             "title": "COPPERTONE KIDS SPORT SUNSCREEN SPF 100 (AVOBENZONE 3%, HOMOSALATE 15%, OCTINOXATE 2% OCTISALATE 5%, OCTOCRYLENE 10%, OXYBENZONE 6%) SPRAY [BEIERSDORF INC]",
@@ -5720,10 +5724,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py (Hawaii)",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-SPRAYS",
@@ -6448,10 +6452,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py (sprays)",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-MINERAL-WORDING",
@@ -6584,10 +6588,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py (mineral wording)",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-HYPOALLERGENIC-FRAGRANCE",
@@ -6872,10 +6876,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py (hypoallergenic)",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-PARABENS",
@@ -7367,10 +7371,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py (PARABENS)",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     },
     {
       "id": "US-BABY-FRAGRANCE",
@@ -8545,10 +8549,10 @@
         "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
         "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
         "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-        "snapshot": "2026-12-15"
+        "snapshot": "2026-12-21"
       },
       "method": "claims/registry_stats.py (FRAGRANCE)",
-      "verified_date": "2026-12-15"
+      "verified_date": "2026-12-21"
     }
   ],
   "open_issues": [
@@ -8562,7 +8566,7 @@
     "formulations": 444,
     "mineral_only": 241,
     "review_file": "baby_decisions.csv",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-21"
   },
   "resolved_issues": [
     "2026-10-08 audit grade D (no registry number publishable): resolved 2026-10-12. The population now comes from recorded decisions (claims/baby_decisions.csv) instead of the company-name classifier, and ingredient counts follow the printed label (where_listed). An independent recount on 2026-10-12 reproduced every verified claim; two numbers it corrected (US-BABY-BOS 76 -> 78, US-BABY-SPRAYS labelers 52 -> 49) and one same-list member it removed (US-BABY-SAME-LIST 102 -> 101) are fixed in this version."

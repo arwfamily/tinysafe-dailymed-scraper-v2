@@ -1,10 +1,10 @@
-[UNII] 23 search seeds (resolved 2026-12-15)
+[UNII] 23 search seeds (resolved 2026-12-21)
 [UNII] 3 unresolved, NOT searched: DIOXYBENZONE, CINOXATE, TROLAMINE SALICYLATE
 package Broad Spectrum not shown (second reader disagrees): 34
 {
  "headline": {
-  "read": 9373,
-  "booster": 1269,
+  "read": 9371,
+  "booster": 1280,
   "recall": 34,
   "audit": {
    "date": "2026-12-02",
@@ -60,7 +60,7 @@ package Broad Spectrum not shown (second reader disagrees): 34
   }
  },
  "gate": {
-  "active_labels": 9373,
+  "active_labels": 9371,
   "active_labels_before": 9359,
   "left_by_reviewed_scope_rule": 1,
   "explained_labels_losing_other_warnings": 0,

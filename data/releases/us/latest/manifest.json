@@ -1,14 +1,14 @@
 {
- "release_id": "us-2026-12-15",
- "git_tag": "us-data-2026-12-15",
- "released": "2026-12-15T07:37:11+00:00",
+ "release_id": "us-2026-12-21",
+ "git_tag": "us-data-2026-12-21",
+ "released": "2026-12-21T20:05:02+00:00",
  "schema_version": "1.0.0",
  "rules_version": "v3.13 · 2026-10-25",
  "source": {
   "register": "FDA DailyMed (SPL)",
-  "collected": "2026-12-15",
-  "scraper_commit": "725e5669b8cd6eda4e8c8b8b24cf4164a6bb8c4b",
-  "run_id": "49476846288"
+  "collected": "2026-12-21",
+  "scraper_commit": "abe40adb06e97b144da0b30cc400f9c371e017c5",
+  "run_id": "50871325804"
  },
  "definitions": {
   "us_all": "Every label FDA DailyMed lists as a sunscreen drug. Out of scope, with the reason recorded in the master: SPF makeup (BB/CC creams, foundations, cushions, concealers, makeup powders, and primers or setting products not named as sunscreens; scripts/scope_rules.py), SPF lip products, diaper creams, calamine, and zinc-oxide products with no sun claim. Tinted sunscreens and tinted moisturizers are sunscreens. Labels that left DailyMed stay, with status 'discontinued'. A label DailyMed failed to serve this week keeps its last fully read record (fetch_status 'carried_forward').",
@@ -17,23 +17,23 @@
  },
  "counts": {
   "us_all": {
-   "labels": 9618,
+   "labels": 9636,
    "status": {
-    "active": 9373,
-    "discontinued": 245
+    "active": 9371,
+    "discontinued": 265
    },
    "filter_type": {
-    "mineral_only": 3824,
-    "chemical_only": 4293,
-    "hybrid_chemical_primary": 850,
+    "mineral_only": 3828,
+    "chemical_only": 4288,
+    "hybrid_chemical_primary": 849,
     "hybrid_mineral_primary": 382,
     "hybrid_equal": 19,
     "hybrid_pct_unknown": 5
    },
    "label_check": {
-    "confirmed": 1648,
-    "text_confirms_current": 6897,
-    "not_checked_yet": 572,
+    "confirmed": 1641,
+    "text_confirms_current": 6847,
+    "not_checked_yet": 627,
     "no_list_on_label_images": 204,
     "image_unreadable": 23,
     "partial": 8,
@@ -41,7 +41,7 @@
     "non_english_label": 4,
     "needs_review": 1
    },
-   "label_verified_share": 0.9125,
+   "label_verified_share": 0.9066,
    "inactives_7_or_fewer": 343,
    "recalls": {
     "labels_matched": 49,
@@ -49,29 +49,29 @@
    }
   },
   "us_mineral": {
-   "labels": 5232,
+   "labels": 5250,
    "status": {
-    "active": 5080,
-    "discontinued": 152
+    "active": 5083,
+    "discontinued": 167
    },
    "filter_type": {
-    "mineral_only": 3824,
-    "hybrid_chemical_primary": 850,
+    "mineral_only": 3828,
+    "hybrid_chemical_primary": 849,
     "hybrid_mineral_primary": 382,
     "hybrid_equal": 19,
     "hybrid_pct_unknown": 5
    },
    "label_check": {
-    "confirmed": 1168,
-    "text_confirms_current": 3396,
-    "not_checked_yet": 278,
+    "confirmed": 1162,
+    "text_confirms_current": 3354,
+    "not_checked_yet": 329,
     "no_list_on_label_images": 197,
     "image_unreadable": 19,
     "partial": 5,
     "label_image_mismatch": 13,
     "non_english_label": 4
    },
-   "label_verified_share": 0.8994,
+   "label_verified_share": 0.8894,
    "inactives_7_or_fewer": 106,
    "recalls": {
     "labels_matched": 17,
@@ -92,13 +92,13 @@
     "hybrid_mineral_primary": 9
    },
    "label_check": {
-    "text_confirms_current": 438,
-    "not_checked_yet": 50,
+    "text_confirms_current": 435,
+    "not_checked_yet": 53,
     "confirmed": 77,
     "no_list_on_label_images": 8,
     "label_image_mismatch": 2
    },
-   "label_verified_share": 0.8957,
+   "label_verified_share": 0.8904,
    "inactives_7_or_fewer": 32,
    "recalls": {
     "labels_matched": 12,
@@ -107,10 +107,10 @@
   }
  },
  "out_of_scope": {
-  "spf_makeup": 2713,
+  "spf_makeup": 2724,
   "diaper_cream": 214,
-  "spf_lip_balm": 1218,
-  "not_a_sunscreen": 619,
+  "spf_lip_balm": 1224,
+  "not_a_sunscreen": 627,
   "zinc_only_no_sun_claim": 50,
   "topical_analgesic": 37,
   "skin_lightener": 41,
@@ -118,20 +118,20 @@
  },
  "files": {
   "us_all.jsonl": {
-   "rows": 9618,
-   "sha256": "7b1245869a99a488be3b3064c534170b3e58865cb62f9b1f8157e865c04e6c6e"
+   "rows": 9636,
+   "sha256": "20d545fce83b986c5920c08168e5b228521e292d719e2925003bdc046c69d7d2"
   },
   "us_mineral.jsonl": {
-   "rows": 5232,
-   "sha256": "d57de1b88701880c19f0d3e6b9148e6f349b0290f760a42611719db5e29201ca"
+   "rows": 5250,
+   "sha256": "1ec1004f22625f37b9c79e4b056d3f96e0896d56f4b17a83f2de403eeebe147b"
   },
   "us_baby_kids.jsonl": {
    "rows": 588,
-   "sha256": "6524bd94bb2c85c082b87f17a6242f1736e177c8969fac75689e8a2d138b3265"
+   "sha256": "f364c4164e454c8e6a280dcdbc5af2c90cdea960adc21d9d623c7e8a243003a1"
   },
   "us_out_of_scope.jsonl": {
-   "rows": 4898,
-   "sha256": "9161c8fd6130a5a436436cd01082c1752da065d25cc8073f8e7beabbef5d4170"
+   "rows": 4923,
+   "sha256": "e22c32945eae95c5fe8e2848a30984b81523dc47562ea74589b369acdd24ba78"
   }
  }
 }

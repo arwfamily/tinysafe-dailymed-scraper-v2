@@ -1,6 +1,6 @@
 {
- "built_on": "2026-12-15",
- "products_examined": 14143,
+ "built_on": "2026-12-21",
+ "products_examined": 14146,
  "seeded_uniis": 23,
  "how_to_promote": "add the NAME to UV_FILTERS in scripts/resolve_uniis.py; the next run resolves it from DailyMed. Never paste the UNII by hand — let the resolver confirm it.",
  "candidates": [
@@ -22,11 +22,11 @@
     "Z11006CMUZ": 7
    },
    "example_setids": [
+    "219c68dc-1e74-4136-9065-85466008d445",
+    "ca931d1c-4df4-47ce-8d5c-cd8c3e38c02b",
+    "e2c23345-69df-47a1-8e6b-b6225080d363",
     "2c7b1165-4d43-40b9-a565-8b12dd3d5906",
-    "e2fd24f9-f517-4b21-812c-ad4d56c27bc4",
-    "b31837f7-721f-484e-89d5-4ad84ad0f400",
-    "9ddfd0ae-4ed6-48c0-80ef-a8e7b0e8b4ab",
-    "c67b0629-5529-412d-99ee-186df4ecad5a"
+    "e2fd24f9-f517-4b21-812c-ad4d56c27bc4"
    ]
   },
   {
@@ -168,8 +168,8 @@
     "19402859-2553-b06e-e063-6294a90ae4a0",
     "173a050f-1792-0468-e063-6294a90a264c",
     "17246ea4-733d-35e5-e063-6394a90a316f",
-    "14508f1c-bedf-c367-e063-6294a90a1c7c",
-    "148d43f8-68e0-eb89-e063-6394a90adce0"
+    "148d43f8-68e0-eb89-e063-6394a90adce0",
+    "14508f1c-bedf-c367-e063-6294a90a1c7c"
    ]
   },
   {
@@ -898,8 +898,8 @@
     "SD418S06XD": 2
    },
    "example_setids": [
-    "22fdad80-587c-a7e6-e063-6394a90a5f6e",
-    "22982b28-37df-ed81-e063-6394a90a77db"
+    "22982b28-37df-ed81-e063-6394a90a77db",
+    "22fdad80-587c-a7e6-e063-6394a90a5f6e"
    ]
   },
   {
@@ -2674,34 +2674,6 @@
    ]
   },
   {
-   "unii": "6DRV3D37XS",
-   "name": "SAURURUS CHINENSIS WHOLE",
-   "name_variants": [
-    "SAURURUS CHINENSIS WHOLE"
-   ],
-   "product_count": 1,
-   "co_occurs_with_seeds": {
-    "SD418S06XD": 1
-   },
-   "example_setids": [
-    "22fdad80-587c-a7e6-e063-6394a90a5f6e"
-   ]
-  },
-  {
-   "unii": "7C42E2D7B0",
-   "name": "TARAXACUM OFFICINALE WHOLE",
-   "name_variants": [
-    "TARAXACUM OFFICINALE WHOLE"
-   ],
-   "product_count": 1,
-   "co_occurs_with_seeds": {
-    "SD418S06XD": 1
-   },
-   "example_setids": [
-    "22fdad80-587c-a7e6-e063-6394a90a5f6e"
-   ]
-  },
-  {
    "unii": "LP618AV2EA",
    "name": ".BETA.-BISABOLOL",
    "name_variants": [
@@ -2769,6 +2741,34 @@
    },
    "example_setids": [
     "22982b28-37df-ed81-e063-6394a90a77db"
+   ]
+  },
+  {
+   "unii": "6DRV3D37XS",
+   "name": "SAURURUS CHINENSIS WHOLE",
+   "name_variants": [
+    "SAURURUS CHINENSIS WHOLE"
+   ],
+   "product_count": 1,
+   "co_occurs_with_seeds": {
+    "SD418S06XD": 1
+   },
+   "example_setids": [
+    "22fdad80-587c-a7e6-e063-6394a90a5f6e"
+   ]
+  },
+  {
+   "unii": "7C42E2D7B0",
+   "name": "TARAXACUM OFFICINALE WHOLE",
+   "name_variants": [
+    "TARAXACUM OFFICINALE WHOLE"
+   ],
+   "product_count": 1,
+   "co_occurs_with_seeds": {
+    "SD418S06XD": 1
+   },
+   "example_setids": [
+    "22fdad80-587c-a7e6-e063-6394a90a5f6e"
    ]
   }
  ],

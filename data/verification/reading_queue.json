@@ -1,9 +1,9 @@
 {
-"generated": "2026-12-15",
-"count": 572,
+"generated": "2026-12-21",
+"count": 627,
 "by_reason": {
-"label_changed": 412,
-"never_checked": 160
+"label_changed": 449,
+"never_checked": 178
 },
 "labels": [
 {
@@ -133,9 +133,23 @@
 "had_older_check": true
 },
 {
+"setid": "08134b95-1879-27e5-e063-6294a90a29af",
+"spl_version": "5",
+"name": "Coppertone Pure And Simple Baby Sunscreen SPF 50 Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "08147940-0e8b-c894-e063-6394a90af8ac",
 "spl_version": "4",
 "name": "Coppertone Pure And Simple Kids Suncreen SPF 50 Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "081484f8-58f5-f2a4-e063-6394a90a3379",
+"spl_version": "5",
+"name": "Coppertone Pure And Simple Sunscreen SPF 50 Lotion",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -392,6 +406,13 @@
 "had_older_check": true
 },
 {
+"setid": "0ff39ab1-e8d3-cad9-e063-6394a90af0eb",
+"spl_version": "6",
+"name": "Live Tinted Hueguard Skin Tint Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "10ca67ca-c372-44a9-8933-84cce9fb9934",
 "spl_version": "15",
 "name": "Neutrogena Clear Face Breakout Free Oil Free Sunscreen Broad Spectrum SPF 50 Lotion",
@@ -525,6 +546,20 @@
 "had_older_check": true
 },
 {
+"setid": "1be5ee36-3566-495c-aae2-4d0d7fc210ed",
+"spl_version": "4",
+"name": "Vivier Sheer SPF 30 Mineral Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "1c46d28d-9f8a-0166-e063-6394a90aa27a",
+"spl_version": "2",
+"name": "Daylight Radiance Tinted Moisturizer (light) Broad Spectrum Sunscreen SPF 32 With Lsr10 (moisturizer Broad Spectrum SPF 32) Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
 "setid": "1c4e7ba2-05e8-f949-e063-6394a90a699d",
 "spl_version": "5",
 "name": "Espoir Water Splash Sun Serum Lotion",
@@ -616,6 +651,13 @@
 "had_older_check": true
 },
 {
+"setid": "219c68dc-1e74-4136-9065-85466008d445",
+"spl_version": "4",
+"name": "Obagi Nu-derm System Normal-oily Skin Transformation Trial Kit",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "22717885-d06b-ed2d-e063-6294a90a2118",
 "spl_version": "5",
 "name": "Banana Boat Lotion",
@@ -703,6 +745,13 @@
 "setid": "247a323f-9a08-4717-8553-ebc9c519817b",
 "spl_version": "3",
 "name": "Kinesys Pro Sport Clear Mineral Sunscreen Stick Broad Spectrum SPF45 Stick",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "251566a1-0e21-4030-9d4e-52c4a8bd3330",
+"spl_version": "4",
+"name": "Silken Pore Perfecting Sunscreen Broad Spectrum SPF 35 Lotion",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -868,6 +917,13 @@
 "had_older_check": true
 },
 {
+"setid": "2e5315bf-39f4-401c-8207-18ef6a97e024",
+"spl_version": "4",
+"name": "Bluevado Sunfix Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "2e53defe-98a3-4689-8763-35d76b5701c3",
 "spl_version": "5",
 "name": "Tizo3 Cream",
@@ -917,6 +973,13 @@
 "had_older_check": true
 },
 {
+"setid": "2f9e2252-fb54-363f-e063-6294a90aa7c9",
+"spl_version": "2",
+"name": "Mineral Tinted SPF 30 Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "3029d6ed-a60b-4789-a567-d09b12d76bf4",
 "spl_version": "6",
 "name": "Eltamd Uv SPF35 Lotion",
@@ -955,6 +1018,20 @@
 "setid": "312a32a7-d253-f10c-e063-6294a90a803a",
 "spl_version": "3",
 "name": "Activated Mineral Sunscreen Tinted Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "31f1e961-3719-f70a-e063-6394a90a481e",
+"spl_version": "4",
+"name": "Bluevado Sunfix Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "321e58d0-9964-4da9-af6b-66ba81b60cf7",
+"spl_version": "4",
+"name": "Obagi-c Fx System Normal-oily Skin Brightening System With Arbutin Kit",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -1001,6 +1078,13 @@
 "had_older_check": true
 },
 {
+"setid": "33d1a5da-68c3-b16e-e063-6294a90a7006",
+"spl_version": "4",
+"name": "Abib Airy Clear Sunscreen Gel Smoothing Tube Gel",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "33ddaac7-925e-259c-e063-6294a90a120c",
 "spl_version": "2",
 "name": "Silk Mineral SPF 50 Sunscreen Face Lotion",
@@ -1022,9 +1106,9 @@
 "had_older_check": true
 },
 {
-"setid": "3443b456-530d-48d4-8baf-577af5445d1a",
-"spl_version": "5",
-"name": "Md Acne Oil Free SPF 30 Sunscreen Cream",
+"setid": "3491a921-44c3-ced9-e063-6294a90ac12c",
+"spl_version": "3",
+"name": "Pipette Mineral Sunscreen Broad Spectrum SPF 50 Water Resistant 80 Minutes Lotion",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -1127,6 +1211,13 @@
 "had_older_check": true
 },
 {
+"setid": "3d386cc9-e097-dacf-e063-6294a90a8fe2",
+"spl_version": "2",
+"name": "Rms Refresh Eye Brightener SPF 30 Broad Spectrum Sunscreen Adore Emulsion Rms Refresh Eye Brightener SPF 30 Broad Spectrum Sunscreen Cherish Emulsion Rms Refresh Eye Brightener SPF 30 Broad Spectrum Sunscreen Hush Emulsion Rms Refresh Eye Brightener SPF 30 Broad Spectrum Sunscreen Swoon Emulsion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "3dd711c1-7758-31da-e063-6294a90a4f38",
 "spl_version": "2",
 "name": "Sheer Guard Natural Mineral Sunscreen Broad Spectrum SPF 50 Cream",
@@ -1193,6 +1284,13 @@
 "setid": "42c8fd50-73c6-480b-9d7e-31157e586929",
 "spl_version": "3",
 "name": "Poolside Frostbite Sunscreen Watermelon Scented Lip Gloss Liquid",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "42d355c6-d2e2-4730-833a-a1955368a964",
+"spl_version": "2",
+"name": "Obagi-c Fx System Normal-dry Skin Brightening System With Arbutin Kit",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -1519,6 +1617,13 @@
 "had_older_check": true
 },
 {
+"setid": "484e92db-09a2-4e93-aa7e-d91dbda31555",
+"spl_version": "7",
+"name": "Mkmen Advanced Facial Hydrator Sunscreen SPF 30 Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "4873a262-a19b-555e-e063-6394a90a182a",
 "spl_version": "2",
 "name": "Strivectin Tl Advanced Tightening Neck And Chest Broad Spectrum SPF 35 Sunscreen Cream",
@@ -1587,6 +1692,13 @@
 "name": "Innisfree Daily Uv Defense Sunscreen Lotion",
 "reason": "never_checked",
 "had_older_check": false
+},
+{
+"setid": "4b116cc4-94d2-4bfc-b7f9-5f486a194c6c",
+"spl_version": "8",
+"name": "Total Eye 3-In-1 Renewal Therapy SPF 35 Liquid Total Eye 3-In-1 Renewal Therapy SPF 35 (Fair) Liquid Total Eye 3-In-1 Renewal Therapy SPF 35 (Tan) Liquid Total Eye 3-In-1 Renewal Therapy SPF 35 (Deep) Liquid",
+"reason": "label_changed",
+"had_older_check": true
 },
 {
 "setid": "4b18cc4a-fa41-4f6b-8c50-5885600414b9",
@@ -1711,6 +1823,13 @@
 "setid": "4f970778-97d6-40a9-e063-6394a90a6c89",
 "spl_version": "3",
 "name": "Zo Skin Health Daily Mineral Sunshade Broad-Spectrum Sunscreen SPF 45 (Deep) Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "4fa39b43-7a13-47de-88d6-6398a38c9de5",
+"spl_version": "3",
+"name": "Obagi 360 Kit",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -1907,6 +2026,13 @@
 "setid": "5b27d9e6-2a78-80c1-e063-6394a90aa3e7",
 "spl_version": "2",
 "name": "Jack Black Ointment",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "5b6f906e-6620-48b0-9c39-0eb1c8dc1c63",
+"spl_version": "3",
+"name": "Sunforgettable Total Protection Sheet Matte Sunscreen SPF 30 Powder",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -2436,6 +2562,13 @@
 "had_older_check": false
 },
 {
+"setid": "60ca01ee-6fe6-abaa-e063-6394a90a1c9a",
+"spl_version": "1",
+"name": "Daily Protection Mineral Sunscreen Cream",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
 "setid": "60ddc6ec-dd1e-a067-e063-6394a90a8b7a",
 "spl_version": "1",
 "name": "Cabanaglaze Hydrating Face Body Milk SPF 30 Lotion",
@@ -2605,7 +2738,7 @@
 },
 {
 "setid": "6179fcbc-e9e1-d9c3-e063-6294a90a516b",
-"spl_version": "1",
+"spl_version": "2",
 "name": "Catchyoung Rejuvenating Cream",
 "reason": "never_checked",
 "had_older_check": false
@@ -2800,6 +2933,111 @@
 "had_older_check": false
 },
 {
+"setid": "62134089-0b62-21cf-e063-6294a90aa71b",
+"spl_version": "2",
+"name": "Versed Multi Serum Skin Tint SPF 40 Light Medium Olive Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "62134640-929e-8bd2-e063-6394a90ababf",
+"spl_version": "1",
+"name": "Versed Multi Serum Skin Tint SPF 40 Light Wrm Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "6236f6f5-093f-1621-e063-6394a90a5cc5",
+"spl_version": "2",
+"name": "Versed Multi Serum Skin Tint SPF 40 Light Neutral Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "623e4032-4dfa-9b60-e063-6294a90a6e02",
+"spl_version": "1",
+"name": "Sheer Mineral Sunscreen SPF 30 Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "624d3f5a-3c7c-7a84-e063-6294a90a964d",
+"spl_version": "1",
+"name": "Cotz Flawless Complexion Richly Tinted Cream",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "624f4ace-e501-e2df-e063-6394a90aedfa",
+"spl_version": "1",
+"name": "Sheer Mineral Sunscreen SPF 50 Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "62502ccf-6344-4687-e063-6294a90aeff8",
+"spl_version": "1",
+"name": "Mineral Sunscreen Mist SPF 30 Spray",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "625115c4-0abb-4ee9-e063-6294a90afb51",
+"spl_version": "1",
+"name": "Sheer Mineral Sunstick SPF 50 Stick",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "628a01a1-4146-e6ef-e063-6394a90a5b67",
+"spl_version": "2",
+"name": "Versed Multi Serum Skin Tint SPF 40 Tan Neutral Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "628a149c-28e0-f52c-e063-6394a90ae9f9",
+"spl_version": "2",
+"name": "Versed Multi Serum Skin Tint SPF 40 Tan Deep Wrm Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "628a1b77-9a7d-fc06-e063-6394a90a5eb4",
+"spl_version": "2",
+"name": "Versed Multi Serum Skin Tint SPF 40 Tan Deep Cool Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "628a3177-ccbe-8946-e063-6294a90a73a3",
+"spl_version": "2",
+"name": "Versed Multi Serum Skin Tint SPF 40 Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "629daf37-da25-15a5-e063-6394a90afdef",
+"spl_version": "1",
+"name": "Daily Prevention Sun Serum Tinted Bs SPF 30 Cream",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "62a060f0-d005-9f1b-e063-6394a90aa329",
+"spl_version": "2",
+"name": "Versed Multi Serum Skin Tint SPF 40 Medium Peach Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "62a0619e-8bac-9f70-e063-6394a90accc7",
+"spl_version": "2",
+"name": "Versed Multi Serum Skin Tint SPF 40 Medium Cool Lotion",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
 "setid": "63e078a3-d5df-4458-a745-e306d734e6be",
 "spl_version": "2",
 "name": "Jafra Biolab Facial Fluid Broad Spectrum SPF 50 Sunscreen Liquid",
@@ -2849,6 +3087,13 @@
 "had_older_check": false
 },
 {
+"setid": "68b95e94-3686-4d11-9952-ec86394376ee",
+"spl_version": "8",
+"name": "All Calm Clinical Redness Corrector SPF 50 Liquid",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "6b27a508-8669-418f-bcb2-61a35b79a3a8",
 "spl_version": "3",
 "name": "Glo Skin Beauty Oil Free SPF 40 Lotion",
@@ -2875,6 +3120,13 @@
 "name": "Dermaka SPF 40 Mineral Sunscreen Untinted Cream",
 "reason": "never_checked",
 "had_older_check": false
+},
+{
+"setid": "7799042a-d2de-480e-a8a3-827b3dc27907",
+"spl_version": "4",
+"name": "Tatcha The Silk Sunscreen Lotion",
+"reason": "label_changed",
+"had_older_check": true
 },
 {
 "setid": "796f58f3-3008-4881-b075-a18292b64620",
@@ -3164,6 +3416,13 @@
 "had_older_check": true
 },
 {
+"setid": "ab70122f-bd68-4781-841f-dc83284e1403",
+"spl_version": "5",
+"name": "Mineral Corrector Palette SPF 20 Sunscreen Powder",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "ab7102ba-1020-3f51-e053-2995a90ae24d",
 "spl_version": "10",
 "name": "Banana Boat Sport Coolzone Clear Sunscreen Broad Spectrum SPF 30 Spray",
@@ -3318,6 +3577,13 @@
 "had_older_check": true
 },
 {
+"setid": "b82b8a46-8009-416e-8718-296a23106914",
+"spl_version": "4",
+"name": "Jacket SPF 50 Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "b89d687a-7b36-4643-9817-765d4710ca60",
 "spl_version": "2",
 "name": "I.C. Industrial Sunscreen Lotion",
@@ -3360,6 +3626,20 @@
 "had_older_check": false
 },
 {
+"setid": "ba864a08-e66d-d286-e053-2995a90a1854",
+"spl_version": "6",
+"name": "Alumier Md Moisture Matte Broad Spectrum SPF 40 Sunscreen Amber Lotion Alumier Md Moisture Matte Broad Spectrum SPF 40 Sunscreen Sand Lotion Alumier Md Moisture Matte Broad Spectrum SPF 40 Sunscreen Ivory Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "baaec6a9-2c60-2d11-e053-2a95a90abca7",
+"spl_version": "7",
+"name": "Coppertone Defend And Clear Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "bfce2865-8d7c-4586-b8a2-b9ea7c462af4",
 "spl_version": "3",
 "name": "No7 Future Renew Damage Reversal Day Cream Sunscreen Broad Spectrum SPF 25 Cream",
@@ -3370,6 +3650,13 @@
 "setid": "c05388dc-4282-ee79-e053-2a95a90a376a",
 "spl_version": "6",
 "name": "Coppertone Kids Sunscreen SPF 50 Spray",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "c054fd86-b0d9-24fc-e053-2a95a90aea2c",
+"spl_version": "6",
+"name": "Coppertone Kids Tear Free Mineral Sunscreen SPF 50 Lotion",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -3451,6 +3738,13 @@
 "had_older_check": true
 },
 {
+"setid": "c77357f1-7ada-4325-86f7-5ee801610f42",
+"spl_version": "5",
+"name": "Sunforgettable Total Protection Brush-on Shield SPF 50 Powder",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "c9fbbc6e-6284-4308-89a3-98300c3a0320",
 "spl_version": "2",
 "name": "Kovr Military Grade Sunscreen For Men Lotion",
@@ -3463,6 +3757,13 @@
 "name": "Skin Pharm Sheer Defense SPF 46 Cream",
 "reason": "never_checked",
 "had_older_check": false
+},
+{
+"setid": "ca931d1c-4df4-47ce-8d5c-cd8c3e38c02b",
+"spl_version": "4",
+"name": "Obagi-c C-rx System Normal-dry Skin Intervention Kit",
+"reason": "label_changed",
+"had_older_check": true
 },
 {
 "setid": "cb95c712-1680-4040-e053-2995a90af004",
@@ -3605,6 +3906,13 @@
 "had_older_check": true
 },
 {
+"setid": "d46359e7-b585-c43a-e053-2995a90a0863",
+"spl_version": "8",
+"name": "Coppertone Sunscreen SPF 50 Stick",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "d473113d-2fc3-6b1c-e053-2a95a90a88ed",
 "spl_version": "6",
 "name": "Coppertone Complete Sunscreen SPF 30 Lotion",
@@ -3626,6 +3934,13 @@
 "had_older_check": true
 },
 {
+"setid": "d4d82c41-01da-40af-a22c-d4d57af7a2f2",
+"spl_version": "2",
+"name": "Jacket Ultimate Performance Sunscreen SPF 30 Liquid",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "d4d9ad73-6394-2391-e053-2a95a90a2df6",
 "spl_version": "5",
 "name": "Coppertone Sport Sunscreen SPF 40 Stick",
@@ -3636,6 +3951,13 @@
 "setid": "d53e1253-f6a4-4f3d-e053-2a95a90a79ed",
 "spl_version": "5",
 "name": "Coppertone Waterbabies Sunscreen SPF 50 Aerosol, Spray",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "d61b0dc8-3864-d5e3-e053-2a95a90ac02f",
+"spl_version": "3",
+"name": "Badger Broad Spectrum SPF 35 Active Face Stick",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -3678,6 +4000,13 @@
 "setid": "d8c7b82d-6151-2199-e053-2a95a90a6c20",
 "spl_version": "6",
 "name": "Sunscreen Broad Spectrum SPF 30 Light Tropical Scent Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "d8d80a15-8282-a18e-e053-2a95a90a2c6c",
+"spl_version": "9",
+"name": "Coppertone Pure And Simple Sunscreen SPF 50 Lotion",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -3794,6 +4123,13 @@
 "had_older_check": true
 },
 {
+"setid": "e12e3bcb-4c3d-41be-8e2b-12a817c8b367",
+"spl_version": "6",
+"name": "Vivier Sheer SPF 30 Mineral Tinted Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "e17a8c35-2d49-4c99-b154-ea673c14753e",
 "spl_version": "3",
 "name": "Tizo Mineral Sun Defense SPF 50 Cream",
@@ -3811,6 +4147,13 @@
 "setid": "e1f4208b-3f24-4e01-b53f-c1778ea5c1b3",
 "spl_version": "7",
 "name": "Garnier Ombrelle SPF 60 UVA UVB Kids Wet N Protect Sunscreen Protection Even On Wet Skin Hypoallergenic Water/Sweat Resistant 80 Minutes Quick Absorption Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "e2c23345-69df-47a1-8e6b-b6225080d363",
+"spl_version": "4",
+"name": "Obagi Nu-derm System Normal-dry Skin Transformation Trial Kit",
 "reason": "label_changed",
 "had_older_check": true
 },
@@ -3906,6 +4249,20 @@
 "had_older_check": true
 },
 {
+"setid": "f2b7ea75-738e-54a8-e053-2995a90a00d5",
+"spl_version": "6",
+"name": "Brush On Block Mineral Powder Sunscreen Translucent Powder",
+"reason": "never_checked",
+"had_older_check": false
+},
+{
+"setid": "f3a8bb6b-f051-5d39-e053-2a95a90adafc",
+"spl_version": "5",
+"name": "Eucerin Sensitive Mineral Face Sunscreen SPF 35 Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "f3d163b4-6774-4c2e-e053-2a95a90afd59",
 "spl_version": "4",
 "name": "Coppertone Oil Free And Shine Control Face Sunscreen SPF 45 Lotion",
@@ -3962,6 +4319,20 @@
 "had_older_check": true
 },
 {
+"setid": "f5c79f1a-cecd-2409-e053-2995a90ad06f",
+"spl_version": "9",
+"name": "Essence Light Sunscreen SPF 50 Pa Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "f5c7b7ce-b3ed-3e96-e053-2995a90a8ea9",
+"spl_version": "5",
+"name": "Summary Everyday Mineral Sunscreen Broad Spectrum SPF 30 Lotion",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "f627ab5b-85d4-4c92-9412-4bab72828f3d",
 "spl_version": "4",
 "name": "Jafra Skin Glow Face Cream Broad Spectrum SPF 15 Sunscreen Cream",
@@ -3976,6 +4347,13 @@
 "had_older_check": false
 },
 {
+"setid": "f9d375af-3c8b-4462-b729-fdd4be929284",
+"spl_version": "8",
+"name": "Even Up Sunscreen SPF 50 Liquid",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
 "setid": "faecc95e-4a1a-46e8-b813-a3106be4caea",
 "spl_version": "1",
 "name": "Dmge Extremolyte Daily Face Sunscreen SPF 50 Lotion",
@@ -3986,6 +4364,13 @@
 "setid": "fbafa468-fce0-4597-bcb0-a816dc71ec7c",
 "spl_version": "4",
 "name": "Tizo Photoceutical Am Replenish - Tinted Cream",
+"reason": "label_changed",
+"had_older_check": true
+},
+{
+"setid": "fcc45edd-098c-4f27-9712-0db36cfa0fdc",
+"spl_version": "4",
+"name": "Jacket SPF-50 Broad Spectrum Sunscreen Lotion",
 "reason": "label_changed",
 "had_older_check": true
 },

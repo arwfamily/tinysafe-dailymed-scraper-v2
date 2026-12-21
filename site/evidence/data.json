@@ -1,7 +1,7 @@
 {
- "built_on": "2026-12-15",
- "generated_at": "2026-12-15T07:18:01Z",
- "commit": "725e566",
+ "built_on": "2026-12-21",
+ "generated_at": "2026-12-21T19:38:21Z",
+ "commit": "abe40ad",
  "contract": "docs/SITE_DATA_CONTRACT.md",
  "jurisdictions": [
   "US",
@@ -27,7 +27,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -41,7 +41,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -54,7 +54,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -72,7 +72,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     },
     {
@@ -88,7 +88,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -111,7 +111,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -125,7 +125,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -138,7 +138,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -156,7 +156,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -182,7 +182,7 @@
       "title": "FDA Final Administrative Order OTC000039 (issued 2026-06-10, corrected 2026-08-10)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/Order/OTC000039_Final_Administrative_Order.pdf",
       "version": "final order; effective 2026-08-09",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -196,7 +196,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -209,7 +209,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -227,7 +227,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -252,7 +252,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -266,7 +266,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -279,7 +279,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -297,7 +297,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -322,7 +322,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -349,7 +349,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -362,7 +362,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -380,7 +380,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     },
     {
@@ -396,7 +396,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      },
      "legal_framing": "Both ingredients are permitted under the FDA sunscreen monograph. Hawaii's law applies to sales in Hawaii only, and a DailyMed listing does not show where, or whether, a product is sold.",
      "ingredient_source": {
@@ -422,6 +422,14 @@
        "url": "https://www.legiscan.com/HI/text/SB2571/2018"
       },
       "formulas": [
+       {
+        "title": "COPPERTONE KIDS TEAR FREE MINERAL SUNSCREEN SPF 50 (OCTINOXATE 7.5%, OCTISALATE 5%, ZINC OXIDE 14.5%) LOTION [BEIERSDORF INC]",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c054fd86-b0d9-24fc-e053-2a95a90aea2c",
+        "filters": [
+         "octinoxate"
+        ],
+        "label_date": "2026-12-09"
+       },
        {
         "title": "COPPERTONE KIDS SUNSCREEN SPF 70 (AVOBENZONE 3%, HOMOSALATE 13%, OCTISALATE 5%, OCTOCRYLENE 10%, OXYBENZONE 6%) LOTION [BEIERSDORF INC]",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0552256-d8cb-5473-e053-2995a90ad0d5",
@@ -487,14 +495,6 @@
          "oxybenzone"
         ],
         "label_date": "2026-04-09"
-       },
-       {
-        "title": "COPPERTONE KIDS TEAR FREE MINERAL SUNSCREEN SPF 50 (OCTINOXATE 7.5%, OCTISALATE 5%, ZINC OXIDE 14.5%) LOTION [BEIERSDORF INC]",
-        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c054fd86-b0d9-24fc-e053-2a95a90aea2c",
-        "filters": [
-         "octinoxate"
-        ],
-        "label_date": "2025-12-31"
        },
        {
         "title": "COPPERTONE KIDS SPORT SUNSCREEN SPF 100 (AVOBENZONE 3%, HOMOSALATE 15%, OCTINOXATE 2% OCTISALATE 5%, OCTOCRYLENE 10%, OXYBENZONE 6%) SPRAY [BEIERSDORF INC]",
@@ -1195,7 +1195,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -1209,7 +1209,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -1222,7 +1222,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -1240,7 +1240,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     },
     {
@@ -1256,7 +1256,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      },
      "legal_framing": "Both ingredients are permitted under the FDA sunscreen monograph. Hawaii's law applies to sales in Hawaii only, and a DailyMed listing does not show where, or whether, a product is sold.",
      "ingredient_source": {
@@ -1282,6 +1282,14 @@
        "url": "https://www.legiscan.com/HI/text/SB2571/2018"
       },
       "formulas": [
+       {
+        "title": "COPPERTONE KIDS TEAR FREE MINERAL SUNSCREEN SPF 50 (OCTINOXATE 7.5%, OCTISALATE 5%, ZINC OXIDE 14.5%) LOTION [BEIERSDORF INC]",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c054fd86-b0d9-24fc-e053-2a95a90aea2c",
+        "filters": [
+         "octinoxate"
+        ],
+        "label_date": "2026-12-09"
+       },
        {
         "title": "COPPERTONE KIDS SUNSCREEN SPF 70 (AVOBENZONE 3%, HOMOSALATE 13%, OCTISALATE 5%, OCTOCRYLENE 10%, OXYBENZONE 6%) LOTION [BEIERSDORF INC]",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0552256-d8cb-5473-e053-2995a90ad0d5",
@@ -1347,14 +1355,6 @@
          "oxybenzone"
         ],
         "label_date": "2026-04-09"
-       },
-       {
-        "title": "COPPERTONE KIDS TEAR FREE MINERAL SUNSCREEN SPF 50 (OCTINOXATE 7.5%, OCTISALATE 5%, ZINC OXIDE 14.5%) LOTION [BEIERSDORF INC]",
-        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c054fd86-b0d9-24fc-e053-2a95a90aea2c",
-        "filters": [
-         "octinoxate"
-        ],
-        "label_date": "2025-12-31"
        },
        {
         "title": "COPPERTONE KIDS SPORT SUNSCREEN SPF 100 (AVOBENZONE 3%, HOMOSALATE 15%, OCTINOXATE 2% OCTISALATE 5%, OCTOCRYLENE 10%, OXYBENZONE 6%) SPRAY [BEIERSDORF INC]",
@@ -2052,7 +2052,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -2071,7 +2071,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2084,7 +2084,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -2102,7 +2102,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     },
     {
@@ -2118,7 +2118,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      },
      "legal_framing": "Legal in the US: the US monograph allows homosalate up to 15%. The EU and the US set different limits; this finding compares them. It does not say any product breaks a rule where it is sold.",
      "ingredient_source": {
@@ -2200,7 +2200,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -2214,7 +2214,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2227,7 +2227,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -2245,7 +2245,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -2268,7 +2268,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -2291,7 +2291,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2304,7 +2304,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -2322,7 +2322,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -2347,7 +2347,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -2361,7 +2361,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2374,7 +2374,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -2392,7 +2392,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -2417,7 +2417,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -2430,7 +2430,7 @@
       "title": "Regulation (EC) No 1223/2009, Annex VI (UV filters)",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "consolidated text 02009R1223, 038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2443,7 +2443,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -2461,7 +2461,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -2486,7 +2486,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -2499,7 +2499,7 @@
       "title": "Regulation (EC) No 1223/2009, Annex VI (UV filters)",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "consolidated text 02009R1223, 038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2512,7 +2512,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -2530,7 +2530,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -2557,7 +2557,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -2571,7 +2571,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2584,7 +2584,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -2602,7 +2602,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -2625,7 +2625,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -2638,7 +2638,7 @@
       "title": "Regulation (EC) No 1223/2009, Annex VI (UV filters)",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "consolidated text 02009R1223, 038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2651,7 +2651,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -2669,7 +2669,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -2694,7 +2694,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -2708,7 +2708,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2721,7 +2721,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -2739,7 +2739,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -2764,7 +2764,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      },
      "effective_date": "2027-09-11",
@@ -2779,7 +2779,7 @@
       "title": "Regulation (EC) No 1223/2009, Annex VI (UV filters)",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "consolidated text 02009R1223, 038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2791,7 +2791,7 @@
       "title": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -2809,7 +2809,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -2832,7 +2832,7 @@
       "title": "FDA OTC Monograph M020, Sunscreen Drug Products for OTC Human Use, § M020.10",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, deemed effective 2020-03-27 (CARES Act); posted 2021-09-24",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      },
      "effective_date": "2027-09-11",
@@ -2847,7 +2847,7 @@
       "title": "Regulation (EC) No 1223/2009, Annex VI (UV filters)",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "consolidated text 02009R1223, 038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2860,7 +2860,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -2878,7 +2878,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -2904,7 +2904,7 @@
       "title": "FDA approval letter, NDA 21-502 (Anthelios SX), L'Oreal USA Products, Inc.",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2006/021502ltr.pdf",
       "version": "signed 2006-07-21; Drugs@FDA original approval date 07/21/2006",
-      "data_as_of": "2026-12-15",
+      "data_as_of": "2026-12-21",
       "status": "VERIFIED_PRIMARY"
      }
     },
@@ -2918,7 +2918,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2931,7 +2931,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -2949,7 +2949,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -2971,7 +2971,7 @@
       "title": "FDA OTC Monograph M020 (Sunscreen Drug Products for OTC Human Use)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, posted 2021-09-24, as amended by OTC000039",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2984,7 +2984,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -2997,7 +2997,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -3015,7 +3015,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -3039,7 +3039,7 @@
       "title": "FDA OTC Monograph M020 (Sunscreen Drug Products for OTC Human Use)",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/monographs/OTCMonograph_M020-SunscreenDrugProductsforOTCHumanUse09242021.pdf",
       "version": "Final Administrative Order OTC000006, posted 2021-09-24, as amended by OTC000039",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -3052,7 +3052,7 @@
       "title": "EU Regulation (EC) No 1223/2009, Annex VI — consolidated text 02009R1223 — EN — 01.05.2025 — 038.001",
       "url": "https://webgate.ec.europa.eu/reqs2/public/v2/requirement/auxi/eu/32009R1223_spcosmet_annex_6.pdf",
       "version": "038.001 (2025-05-01)",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     },
     {
@@ -3065,7 +3065,7 @@
       "title": "TGA Permissible Ingredients Determination",
       "url": "https://www.legislation.gov.au/F2026L00707/asmade",
       "version": "Therapeutic Goods (Permissible Ingredients) Determination (No. 2) 2026, F2026L00707, commenced 2026-06-12",
-      "data_as_of": "2026-12-15"
+      "data_as_of": "2026-12-21"
      }
     }
    ],
@@ -3083,7 +3083,7 @@
       "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
       "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
       "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-      "snapshot": "2026-12-15"
+      "snapshot": "2026-12-21"
      }
     }
    ]
@@ -3104,7 +3104,7 @@
     "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
     "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
     "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-21"
    },
    "legal_framing": "Legal today: all 12 ingredients are permitted under the current US sunscreen monograph. The FDA has proposed that they need more data before they can be recognized as safe and effective. The finding is about what labels contain, not about any brand.",
    "ingredient_source": {
@@ -3130,7 +3130,7 @@
     "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
     "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
     "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-21"
    },
    "legal_framing": "Legal in the US: the US monograph allows homosalate up to 15%. The EU and the US set different limits; this finding compares them. It does not say any product breaks a rule where it is sold.",
    "ingredient_source": {
@@ -3203,7 +3203,7 @@
     "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
     "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
     "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-21"
    },
    "legal_framing": "Not a violation: nothing requires a baby or kids sunscreen to have a different formula. The finding compares what the label records state; it does not show how the products are made.",
    "detail": {
@@ -4938,6 +4938,10 @@
         "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=52f818f4-8485-b228-e063-6294a90a9fe3"
        ],
        [
+        "DAILY PROTECTION MINERAL SUNSCREEN (ZINC OXIDE) CREAM [SKIN MAGICIAN INC.]",
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60ca01ee-6fe6-abaa-e063-6394a90a1c9a"
+       ],
+       [
         "CLOVE HILL ACNE SAFE MINERAL SUNSCREEN SPF 40 (ZINC OXIDE) CREAM [CLOVE HILL LLC]",
         "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a06e6393-13c5-48b9-909a-3bdf7d58cad3"
        ],
@@ -5154,7 +5158,7 @@
     "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
     "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
     "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-21"
    },
    "legal_framing": "Not a violation: none of these ingredients is an FDA sunscreen active, so they belong with the inactive ingredients, as the rules require. The finding is about how labels work, not about any brand.",
    "detail": {
@@ -6523,7 +6527,7 @@
     "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
     "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
     "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-21"
    },
    "legal_framing": "Not a violation in the US: neither preservative is banned in US sunscreens. In the EU a sunscreen is a cosmetic, so EU cosmetics law applies to it. The finding compares label records with EU law; it is not about any brand.",
    "ingredient_source": {
@@ -6804,7 +6808,7 @@
     "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
     "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
     "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-21"
    },
    "legal_framing": "Both ingredients are permitted under the FDA sunscreen monograph. Hawaii's law applies to sales in Hawaii only, and a DailyMed listing does not show where, or whether, a product is sold.",
    "ingredient_source": {
@@ -6830,6 +6834,14 @@
      "url": "https://www.legiscan.com/HI/text/SB2571/2018"
     },
     "formulas": [
+     {
+      "title": "COPPERTONE KIDS TEAR FREE MINERAL SUNSCREEN SPF 50 (OCTINOXATE 7.5%, OCTISALATE 5%, ZINC OXIDE 14.5%) LOTION [BEIERSDORF INC]",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c054fd86-b0d9-24fc-e053-2a95a90aea2c",
+      "filters": [
+       "octinoxate"
+      ],
+      "label_date": "2026-12-09"
+     },
      {
       "title": "COPPERTONE KIDS SUNSCREEN SPF 70 (AVOBENZONE 3%, HOMOSALATE 13%, OCTISALATE 5%, OCTOCRYLENE 10%, OXYBENZONE 6%) LOTION [BEIERSDORF INC]",
       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c0552256-d8cb-5473-e053-2995a90ad0d5",
@@ -6895,14 +6907,6 @@
        "oxybenzone"
       ],
       "label_date": "2026-04-09"
-     },
-     {
-      "title": "COPPERTONE KIDS TEAR FREE MINERAL SUNSCREEN SPF 50 (OCTINOXATE 7.5%, OCTISALATE 5%, ZINC OXIDE 14.5%) LOTION [BEIERSDORF INC]",
-      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c054fd86-b0d9-24fc-e053-2a95a90aea2c",
-      "filters": [
-       "octinoxate"
-      ],
-      "label_date": "2025-12-31"
      },
      {
       "title": "COPPERTONE KIDS SPORT SUNSCREEN SPF 100 (AVOBENZONE 3%, HOMOSALATE 15%, OCTINOXATE 2% OCTISALATE 5%, OCTOCRYLENE 10%, OXYBENZONE 6%) SPRAY [BEIERSDORF INC]",
@@ -7594,7 +7598,7 @@
     "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
     "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
     "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-21"
    },
    "legal_framing": "Not a violation: spray is a permitted sunscreen form in the US. The FDA has proposed that spray sunscreens remain generally recognized as safe and effective subject to testing and labeling requirements.",
    "ingredient_source": {
@@ -8317,7 +8321,7 @@
     "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
     "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
     "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-21"
    },
    "legal_framing": "Not a violation: no US rule defines “mineral” on a sunscreen label, and each of these products contains zinc oxide or titanium dioxide. Every active ingredient is listed in the Drug Facts box, as the law requires. The finding compares the front of the package with the Drug Facts; it is not about any brand.",
    "ingredient_source": {
@@ -8448,7 +8452,7 @@
     "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
     "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
     "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-21"
    },
    "legal_framing": "Not a violation: there is no federal standard or definition for “hypoallergenic”, and fragrance is allowed in US sunscreens. The finding compares the wording on the label with the label's own ingredient list; it is not about any brand.",
    "ingredient_source": {
@@ -8731,7 +8735,7 @@
     "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
     "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
     "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-21"
    },
    "legal_framing": "Not a violation in the US: parabens are allowed in US sunscreens. In the EU, isobutylparaben is banned from all cosmetics, and propylparaben and butylparaben are limited to 0.14% combined and may not be used in leave-on products designed for the nappy area of children under three. Labels do not state paraben percentages, so the 0.14% limit cannot be checked from them.",
    "ingredient_source": {
@@ -9221,7 +9225,7 @@
     "url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/data/canonical/us_sunscreens.jsonl",
     "list_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/baby_decisions.csv",
     "method_url": "https://github.com/arwfamily/tinysafe-dailymed-scraper-v2/blob/main/claims/registry_stats.py",
-    "snapshot": "2026-12-15"
+    "snapshot": "2026-12-21"
    },
    "legal_framing": "Not a violation: fragrance is allowed in US sunscreens. The finding counts what the ingredient lists say; it is not about any brand.",
    "ingredient_source": {
@@ -10386,6 +10390,6 @@
   "formulations": 444,
   "mineral_only": 241,
   "review_file": "baby_decisions.csv",
-  "snapshot": "2026-12-15"
+  "snapshot": "2026-12-21"
  }
 }
