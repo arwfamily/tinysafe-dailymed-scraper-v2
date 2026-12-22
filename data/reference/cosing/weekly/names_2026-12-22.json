@@ -1,0 +1,166 @@
+{
+ "accepted": {
+  "Candida/Garcinia Cambogia Ferment": {
+   "name": "Candida/Garcinia Cambogia Ferment",
+   "kind": "INCI",
+   "inci": "CANDIDA/GARCINIA CAMBOGIA FERMENT",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "exact CosIng name, case only",
+   "read_b": {
+    "name": "Candida/Garcinia Cambogia Ferment",
+    "kind": "INCI",
+    "inci": "CANDIDA/GARCINIA CAMBOGIA FERMENT",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Exact match, case only"
+   }
+  },
+  "LIMONIA ACIDISSIMA WOOD": {
+   "name": "LIMONIA ACIDISSIMA WOOD",
+   "kind": "INCI",
+   "inci": "LIMONIA ACIDISSIMA WOOD POWDER",
+   "plant": null,
+   "category": null,
+   "confidence": "low",
+   "note": "thanaka wood; only wood entry in CosIng is the powder, preparation not stated",
+   "read_b": {
+    "name": "LIMONIA ACIDISSIMA WOOD",
+    "kind": "INCI",
+    "inci": "LIMONIA ACIDISSIMA WOOD POWDER",
+    "plant": null,
+    "category": null,
+    "confidence": "low",
+    "note": "Thanaka wood; only wood entry in CosIng is the powder, preparation not stated on label"
+   }
+  },
+  "Water. *Indicates Certified Organic": {
+   "name": "Water. *Indicates Certified Organic",
+   "kind": "INCI",
+   "inci": "WATER",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "water followed by organic-certification footnote text",
+   "read_b": {
+    "name": "Water. *Indicates Certified Organic",
+    "kind": "INCI",
+    "inci": "WATER",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Water with trailing organic footnote text"
+   }
+  },
+  "Phantheol": {
+   "name": "Phantheol",
+   "kind": "INCI",
+   "inci": "PANTHENOL",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "typo of panthenol",
+   "read_b": {
+    "name": "Phantheol",
+    "kind": "INCI",
+    "inci": "PANTHENOL",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Typo of panthenol"
+   }
+  },
+  "Sodium Sulphate": {
+   "name": "Sodium Sulphate",
+   "kind": "INCI",
+   "inci": "SODIUM SULFATE",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "UK spelling",
+   "read_b": {
+    "name": "Sodium Sulphate",
+    "kind": "INCI",
+    "inci": "SODIUM SULFATE",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "UK spelling"
+   }
+  },
+  "acrylates/c10": {
+   "name": "acrylates/c10",
+   "kind": "INCI",
+   "inci": "ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER",
+   "plant": null,
+   "category": null,
+   "confidence": "low",
+   "note": "truncated fragment; most likely the crosspolymer but ACRYLATES/C10-30 ALKYL METHACRYLATE COPOLYMER also possible",
+   "read_b": {
+    "name": "acrylates/c10",
+    "kind": "INCI",
+    "inci": "ACRYLATES/C10-30 ALKYL ACRYLATE CROSSPOLYMER",
+    "plant": null,
+    "category": null,
+    "confidence": "low",
+    "note": "Truncated; most common match, but ACRYLATES/C10-30 ALKYL METHACRYLATE COPOLYMER also possible"
+   }
+  },
+  "2 - = Extra Virgin Olive OilOlea Europaea ( Olive) Fruit Oil": {
+   "name": "2 - = Extra Virgin Olive OilOlea Europaea ( Olive) Fruit Oil",
+   "kind": "INCI",
+   "inci": "OLEA EUROPAEA (OLIVE) FRUIT OIL",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "olive fruit oil with list-marker garbage and duplicated common name",
+   "read_b": {
+    "name": "2 - = Extra Virgin Olive OilOlea Europaea ( Olive) Fruit Oil",
+    "kind": "INCI",
+    "inci": "OLEA EUROPAEA (OLIVE) FRUIT OIL",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Olive oil with list numbering/garbled prefix"
+   }
+  },
+  "Theobroma Cacao ( Cocoa) Butter": {
+   "name": "Theobroma Cacao ( Cocoa) Butter",
+   "kind": "INCI",
+   "inci": "THEOBROMA CACAO (COCOA) SEED BUTTER",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "cocoa butter; seed part unambiguous",
+   "read_b": {
+    "name": "Theobroma Cacao ( Cocoa) Butter",
+    "kind": "INCI",
+    "inci": "THEOBROMA CACAO (COCOA) SEED BUTTER",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Cocoa butter; seed part implied"
+   }
+  },
+  "Acorbic Acid": {
+   "name": "Acorbic Acid",
+   "kind": "INCI",
+   "inci": "ASCORBIC ACID",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "typo of ascorbic acid",
+   "read_b": {
+    "name": "Acorbic Acid",
+    "kind": "INCI",
+    "inci": "ASCORBIC ACID",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "Typo of ascorbic acid"
+   }
+  }
+ }
+}
