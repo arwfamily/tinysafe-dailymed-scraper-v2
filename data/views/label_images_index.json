@@ -12,12 +12,7 @@
  "035f2500-7b38-4391-ad49-ded3eb8f2d56": {
   "title": "PUTTO SECRET UV FACE (TITANIUM DIOXIDE) CREAM [AGABANG & COMPANY ]",
   "spl_version": "1",
-  "images": [
-   {
-    "name": "label.jpg",
-    "sha1_original": "f0a86c4c0c8b4c97e78363354d7edfa3213e0998"
-   }
-  ]
+  "images": []
  },
  "05bbe530-df26-e598-e063-6394a90a0c59": {
   "title": "BANANA BOAT (ZINC OXIDE) STICK [EDGEWELL PERSONAL CARE BRANDS LLC]",
@@ -79,7 +74,7 @@
  },
  "0a5a42a3-6fe4-2980-e063-6394a90a54fe": {
   "title": "COPPERTONE KIDS SUNSCREEN SPF 50 ((TO DELIVER) AVOBENZONE 3%, HOMOSALATE 5%, OCTISALATE 10%, OCTOCRYLENE 5%) SPRAY [BEIERSDORF INC]",
-  "spl_version": "2",
+  "spl_version": "3",
   "images": [
    {
     "name": "Coppertone_Kids_Spray_SPF50.jpg",
@@ -89,7 +84,7 @@
  },
  "0a5a4d0e-8ab2-3d79-e063-6394a90a7006": {
   "title": "COPPERTONE KIDS SUNSCREEN SPF 50 ((TO DELIVER) AVOBENZONE 3%, HOMOSALATE 10%, OCTISALATE 5%, OCTOCRYLENE 5%) AEROSOL, SPRAY [BEIERSDORF INC]",
-  "spl_version": "2",
+  "spl_version": "3",
   "images": [
    {
     "name": "Kids Sport Spray.jpg",
@@ -1615,7 +1610,7 @@
  },
  "c0421c97-72bd-fcac-e053-2995a90aac28": {
   "title": "COPPERTONE KIDS SPORT SUNSCREEN SPF 50 (AVOBENZONE 3%, HOMOSALATE 10%, OCTISALATE 5%, OCTOCRYLENE 5%) SPRAY [BEIERSDORF INC]",
-  "spl_version": "4",
+  "spl_version": "5",
   "images": [
    {
     "name": "Kids Sport Spray SPF 50 cropped.jpg",
@@ -1739,7 +1734,7 @@
  },
  "cbf9a785-f218-76fb-e053-2995a90a8e03": {
   "title": "COPPERTONE KIDS SPF 50 SUNSCREEN (AVOBENZONE 3%, HOMOSALATE 10%, OCTISALATE 5%, OCTOCRYLENE 5%) AEROSOL, SPRAY [BEIERSDORF INC]",
-  "spl_version": "6",
+  "spl_version": "7",
   "images": [
    {
     "name": "Kids 50 Spray.jpg",
@@ -2566,11 +2561,7 @@
   "spl_version": null,
   "images": [
    {
-    "name": "IK UV SUN PRO 365 sheer mineral face_Bottle_241104.jpg",
-    "sha1_original": "f201f668973006511cee84ee1bc5c0d73a9961b7"
-   },
-   {
-    "name": "IK UV SUN PRO 365 sheer mineral face_Carton_241115 (1).jpg",
+    "name": "53208-003_ISA KNOX UV SUN PRO 365 Sheer Mineral Face_Carton.jpg",
     "sha1_original": "a6e885341a782112a0fa6e6d30a197e30e798fef"
    }
   ]
@@ -2598,16 +2589,7 @@
  "31fdee4c-eec5-4359-a285-236a951d88fd": {
   "title": "",
   "spl_version": null,
-  "images": [
-   {
-    "name": "No7 PPIA Duo Image 1.jpg",
-    "sha1_original": "92b5459aa9b0200451d03e7181fbb79a6604054c"
-   },
-   {
-    "name": "No7 PPIA Duo Image 2.jpg",
-    "sha1_original": "107cf0a32b6b825f961f598bef09880ee0be98ef"
-   }
-  ]
+  "images": []
  },
  "324e8ddb-89d2-08ca-e063-6294a90ab6c1": {
   "title": "",
@@ -3296,12 +3278,7 @@
  "9641364f-68e3-4b1a-9408-6c4f67ccc6ef": {
   "title": "",
   "spl_version": null,
-  "images": [
-   {
-    "name": "No7 Beautiful Skin.jpg",
-    "sha1_original": "db271405c49a3e351f958d947c51d47519f5715b"
-   }
-  ]
+  "images": []
  },
  "98a2ef13-052d-450a-b1ef-f95ac422b9c5": {
   "title": "",
