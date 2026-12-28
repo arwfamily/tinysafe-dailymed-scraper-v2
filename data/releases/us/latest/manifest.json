@@ -1,14 +1,14 @@
 {
  "release_id": "us-2026-12-28",
  "git_tag": "us-data-2026-12-28",
- "released": "2026-12-28T20:51:17+00:00",
+ "released": "2026-12-28T21:45:16+00:00",
  "schema_version": "1.0.0",
  "rules_version": "v3.13 · 2026-10-25",
  "source": {
   "register": "FDA DailyMed (SPL)",
   "collected": "2026-12-28",
-  "scraper_commit": "f451ba31e48b08607b9e469b7568aca6d24e6b40",
-  "run_id": "52371807419"
+  "scraper_commit": null,
+  "run_id": null
  },
  "definitions": {
   "us_all": "Every label FDA DailyMed lists as a sunscreen drug. Out of scope, with the reason recorded in the master: SPF makeup (BB/CC creams, foundations, cushions, concealers, makeup powders, and primers or setting products not named as sunscreens; scripts/scope_rules.py), SPF lip products, diaper creams, calamine, and zinc-oxide products with no sun claim. Tinted sunscreens and tinted moisturizers are sunscreens. Labels that left DailyMed stay, with status 'discontinued'. A label DailyMed failed to serve this week keeps its last fully read record (fetch_status 'carried_forward').",
@@ -119,15 +119,15 @@
  "files": {
   "us_all.jsonl": {
    "rows": 9664,
-   "sha256": "46b08beca768208bec574ae5621f517705da1c309b98d668864cb69a4f4ce0cc"
+   "sha256": "7b94ccfbde9480afce9368242198fef69e5fcc2eb481f2a38a2243ac64a75a9e"
   },
   "us_mineral.jsonl": {
    "rows": 5267,
-   "sha256": "771cdbef9dfefbc07eb495406894e6777904d0e0eb38cb01cad127888e251447"
+   "sha256": "6b629ba30c0dbb783a91ca182f3e6971a0c37976888b939d25387794398f30f2"
   },
   "us_baby_kids.jsonl": {
    "rows": 588,
-   "sha256": "0588d85c1bad8d668a0dce5362f7b0db7bea72de4b0269fcb3eab235e774665e"
+   "sha256": "3565f8a28b5c0b4a1e90db9a537703fc9b2b1deb5378ba91b70ccce518dc8f59"
   },
   "us_out_of_scope.jsonl": {
    "rows": 4935,
