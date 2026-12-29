@@ -1,0 +1,166 @@
+{
+ "accepted": {
+  "Colorescience Total Protection No Show Mineral Sunscreen NDC: 68078-066": {
+   "name": "Colorescience Total Protection No Show Mineral Sunscreen NDC: 68078-066",
+   "kind": "NOT_INGREDIENT",
+   "inci": null,
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Product name and NDC code, not an ingredient",
+   "read_b": {
+    "name": "Colorescience Total Protection No Show Mineral Sunscreen NDC: 68078-066",
+    "kind": "NOT_INGREDIENT",
+    "inci": null,
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "product name and NDC code"
+   }
+  },
+  "BENZIMIDAZOLE": {
+   "name": "BENZIMIDAZOLE",
+   "kind": "INCI",
+   "inci": "BENZIMIDAZOLE",
+   "plant": null,
+   "category": null,
+   "confidence": "low",
+   "note": "Exact CosIng name, but on a sunscreen label this is likely a split fragment of PHENYLBENZIMIDAZOLE SULFONIC ACID",
+   "read_b": {
+    "name": "BENZIMIDAZOLE",
+    "kind": "INCI",
+    "inci": "BENZIMIDAZOLE",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "exact CosIng name"
+   }
+  },
+  "PADINA PAVONICA": {
+   "name": "PADINA PAVONICA",
+   "kind": "PLANT",
+   "inci": null,
+   "plant": "Padina pavonica",
+   "category": null,
+   "confidence": "high",
+   "note": "Brown alga; CosIng has extract and thallus extract, preparation not stated",
+   "read_b": {
+    "name": "PADINA PAVONICA",
+    "kind": "PLANT",
+    "inci": null,
+    "plant": "Padina pavonica",
+    "category": null,
+    "confidence": "high",
+    "note": "brown alga; preparation not stated (extract vs thallus extract)"
+   }
+  },
+  "Candida/Garcinia Cambogia Ferment": {
+   "name": "Candida/Garcinia Cambogia Ferment",
+   "kind": "INCI",
+   "inci": "CANDIDA/GARCINIA CAMBOGIA FERMENT",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Case difference only",
+   "read_b": {
+    "name": "Candida/Garcinia Cambogia Ferment",
+    "kind": "INCI",
+    "inci": "CANDIDA/GARCINIA CAMBOGIA FERMENT",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "exact CosIng name, case differs"
+   }
+  },
+  "Ethylene Vinyl Acetate (EVA) Copolymer": {
+   "name": "Ethylene Vinyl Acetate (EVA) Copolymer",
+   "kind": "INCI",
+   "inci": "ETHYLENE/VA COPOLYMER",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Ethylene-vinyl acetate copolymer = ETHYLENE/VA COPOLYMER",
+   "read_b": {
+    "name": "Ethylene Vinyl Acetate (EVA) Copolymer",
+    "kind": "INCI",
+    "inci": "ETHYLENE/VA COPOLYMER",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "VA = vinyl acetate"
+   }
+  },
+  "SPF 30 Sunscreen Lotion": {
+   "name": "SPF 30 Sunscreen Lotion",
+   "kind": "NOT_INGREDIENT",
+   "inci": null,
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Product name",
+   "read_b": {
+    "name": "SPF 30 Sunscreen Lotion",
+    "kind": "NOT_INGREDIENT",
+    "inci": null,
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "product name"
+   }
+  },
+  "SPF 50 Sunscreen Spray": {
+   "name": "SPF 50 Sunscreen Spray",
+   "kind": "NOT_INGREDIENT",
+   "inci": null,
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Product name",
+   "read_b": {
+    "name": "SPF 50 Sunscreen Spray",
+    "kind": "NOT_INGREDIENT",
+    "inci": null,
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "product name"
+   }
+  },
+  "SPF 50 Broadspectrum Sunscreen Lotion": {
+   "name": "SPF 50 Broadspectrum Sunscreen Lotion",
+   "kind": "NOT_INGREDIENT",
+   "inci": null,
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "Product name",
+   "read_b": {
+    "name": "SPF 50 Broadspectrum Sunscreen Lotion",
+    "kind": "NOT_INGREDIENT",
+    "inci": null,
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "product name"
+   }
+  },
+  "ALPHA.-TOCOPHEROL SUCCINATE, D-": {
+   "name": "ALPHA.-TOCOPHEROL SUCCINATE, D-",
+   "kind": "INCI",
+   "inci": "TOCOPHERYL SUCCINATE",
+   "plant": null,
+   "category": null,
+   "confidence": "high",
+   "note": "UNII name for d-alpha-tocopheryl succinate",
+   "read_b": {
+    "name": "ALPHA.-TOCOPHEROL SUCCINATE, D-",
+    "kind": "INCI",
+    "inci": "TOCOPHERYL SUCCINATE",
+    "plant": null,
+    "category": null,
+    "confidence": "high",
+    "note": "USAN/UNII name for d-alpha-tocopheryl succinate"
+   }
+  }
+ }
+}

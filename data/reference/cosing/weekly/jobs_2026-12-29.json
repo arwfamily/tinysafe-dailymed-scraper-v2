@@ -1,0 +1,106 @@
+{
+ "LIMONIA ACIDISSIMA WOOD POWDER": {
+  "inci": "LIMONIA ACIDISSIMA WOOD POWDER",
+  "job": "absorbent",
+  "secondary": null,
+  "override": false,
+  "reason": "",
+  "confidence": "high",
+  "read_b": {
+   "inci": "LIMONIA ACIDISSIMA WOOD POWDER",
+   "job": "absorbent",
+   "secondary": null,
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "BETULIN": {
+  "inci": "BETULIN",
+  "job": "skin_conditioning",
+  "secondary": null,
+  "override": false,
+  "reason": "",
+  "confidence": "high",
+  "read_b": {
+   "inci": "BETULIN",
+   "job": "skin_conditioning",
+   "secondary": null,
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "GLYCOL PALMITATE": {
+  "inci": "GLYCOL PALMITATE",
+  "job": "opacifier",
+  "secondary": "emollient",
+  "override": false,
+  "reason": "Audit fix: glycol mono-ester like glycol stearate; main role opacifying (CosIng OPACIFYING), weak co-emulsifier only",
+  "confidence": "low",
+  "read_b": {
+   "inci": "GLYCOL PALMITATE",
+   "job": "emulsifier",
+   "secondary": "opacifier",
+   "override": false,
+   "reason": "",
+   "confidence": "low"
+  }
+ },
+ "GYNOSTEMMA PENTAPHYLLUM EXTRACT": {
+  "inci": "GYNOSTEMMA PENTAPHYLLUM EXTRACT",
+  "job": "skin_conditioning",
+  "secondary": null,
+  "override": false,
+  "reason": "",
+  "confidence": "high",
+  "read_b": {
+   "inci": "GYNOSTEMMA PENTAPHYLLUM EXTRACT",
+   "job": "skin_conditioning",
+   "secondary": null,
+   "override": false,
+   "reason": "",
+   "confidence": "high"
+  }
+ },
+ "CANDIDA/GARCINIA CAMBOGIA FERMENT": {
+  "inci": "CANDIDA/GARCINIA CAMBOGIA FERMENT",
+  "job": "skin_conditioning",
+  "secondary": null,
+  "override": true,
+  "reason": "CosIng lists no function; plant ferments are used as skin conditioning agents",
+  "confidence": "high",
+  "read_b": {
+   "inci": "CANDIDA/GARCINIA CAMBOGIA FERMENT",
+   "job": "skin_conditioning",
+   "secondary": null,
+   "override": true,
+   "reason": "CosIng lists no function; plant ferments are used as skin conditioning agents",
+   "confidence": "high"
+  }
+ },
+ "BENZIMIDAZOLE": {
+  "inci": "BENZIMIDAZOLE",
+  "job": "other",
+  "secondary": null,
+  "override": true,
+  "reason": "CosIng lists no function; bare benzimidazole has no cosmetic role. Readers split uv_filter/other; product actives are only TiO2/ZnO, so not a UV filter here (decided by weekly rule)",
+  "confidence": "low",
+  "read_a": {
+   "inci": "BENZIMIDAZOLE",
+   "job": "uv_filter",
+   "secondary": null,
+   "override": true,
+   "reason": "CosIng lists no function; on a sunscreen label this is almost certainly a truncated listing of phenylbenzimidazole sulfonic acid (ensulizole)",
+   "confidence": "low"
+  },
+  "read_b": {
+   "inci": "BENZIMIDAZOLE",
+   "job": "other",
+   "secondary": null,
+   "override": true,
+   "reason": "CosIng lists no function; plain benzimidazole has no cosmetic role, likely a truncated label entry for phenylbenzimidazole sulfonic acid (ensulizole, a UV filter)",
+   "confidence": "low"
+  }
+ }
+}
